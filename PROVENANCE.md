@@ -6,3 +6,9 @@
   itself adapted from LeanAutoformalizationSkills, CC-BY 4.0).
 
 No code has been copied from the dependency.
+
+## Imported (not copied) from the dependency
+
+- `QuantumZipper.Proofs.Thm18.G4CMeasLusin` (Suslin-scheme cylinder lemmas `lusinCyl`, `lusinSeq`,
+  `lusinLim`, `lusin_iInter_closure_subset`; Mathlib-only, 1 module) is imported by
+  `LQGMetricKPZ/Infrastructure/Frostman/Capacitability.lean` (packet FR-S).
