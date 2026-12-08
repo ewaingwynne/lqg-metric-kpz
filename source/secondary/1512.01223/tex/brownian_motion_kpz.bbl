@@ -1,0 +1,593 @@
+\def\cprime{$'$} \def\cprime{$'$}
+\begin{thebibliography}{GKMW18}
+
+\bibitem[ABJ15]{abv-bdy-spec}
+T.~{Alberts}, I.~{Binder}, and F.~{Johansson Viklund}.
+\newblock {A Dimension Spectrum for SLE Boundary Collisions}.
+\newblock {\em ArXiv e-prints}, January 2015, \arxiv{1501.06212}.
+
+\bibitem[Aru15]{aru-kpz}
+J.~Aru.
+\newblock K{PZ} relation does not hold for the level lines and {SLE$_\kappa$}
+  flow lines of the {G}aussian free field.
+\newblock {\em Probab. Theory Related Fields}, 163(3-4):465--526, 2015,
+  \arxiv{1312.1324}. \MR{3418748}
+
+\bibitem[AS08]{alberts-shef-bdy-dim}
+T.~Alberts and S.~Sheffield.
+\newblock Hausdorff dimension of the {SLE} curve intersected with the real
+  line.
+\newblock {\em Electron. J. Probab.}, 13:no. 40, 1166--1188, 2008,
+  \arxiv{0711.4070}. \MR{2430703 (2009e:60025)}
+
+\bibitem[Bef08]{beffara-dim}
+V.~Beffara.
+\newblock The dimension of the {SLE} curves.
+\newblock {\em Ann. Probab.}, 36(4):1421--1452, 2008, \arxiv{math/0211322}.
+  \MR{2435854 (2009e:60026)}
+
+\bibitem[Ber96]{bertoin-book}
+J.~Bertoin.
+\newblock {\em L\'evy processes}, volume 121 of {\em Cambridge Tracts in
+  Mathematics}.
+\newblock Cambridge University Press, Cambridge, 1996. \MR{1406564 (98e:60117)}
+
+\bibitem[Ber99]{bertoin-sub}
+J.~Bertoin.
+\newblock Subordinators: examples and applications.
+\newblock In {\em Lectures on probability theory and statistics
+  ({S}aint-{F}lour, 1997)}, volume 1717 of {\em Lecture Notes in Math.}, pages
+  1--91. Springer, Berlin, 1999. \MR{1746300 (2002a:60001)}
+
+\bibitem[Ber15]{berestycki-lbm}
+N.~Berestycki.
+\newblock Diffusion in planar {L}iouville quantum gravity.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 51(3):947--964,
+  2015, \arxiv{1301.3356}. \MR{3365969}
+
+\bibitem[BGRV16]{grv-kpz}
+N.~Berestycki, C.~Garban, R.~Rhodes, and V.~Vargas.
+\newblock K{PZ} formula derived from {L}iouville heat kernel.
+\newblock {\em J. Lond. Math. Soc. (2)}, 94(1):186--208, 2016,
+  \arxiv{1406.7280}. \MR{3532169}
+
+\bibitem[BJRV13]{bjrv-gmt-duality}
+J.~Barral, X.~Jin, R.~Rhodes, and V.~Vargas.
+\newblock Gaussian multiplicative chaos and {KPZ} duality.
+\newblock {\em Comm. Math. Phys.}, 323(2):451--485, 2013, \arxiv{1202.5296}.
+  \MR{3096527}
+
+\bibitem[BP15]{peres-fractal}
+C.~J. Bishop and Y.~Peres.
+\newblock {Fractal sets in Probability and Analysis}.
+\newblock In preparation, 2015.
+
+\bibitem[BS09a]{bel-smirnov-hm-sle}
+D.~Beliaev and S.~Smirnov.
+\newblock Harmonic measure and {SLE}.
+\newblock {\em Comm. Math. Phys.}, 290(2):577--595, 2009, \arxiv{0801.1792}.
+  \MR{2525631 (2011c:60265)}
+
+\bibitem[BS09b]{benjamini-schramm-cascades}
+I.~Benjamini and O.~Schramm.
+\newblock K{PZ} in one dimensional random geometry of multiplicative cascades.
+\newblock {\em Comm. Math. Phys.}, 289(2):653--662, 2009, \arxiv{0806.1347}.
+  \MR{2506765 (2010c:60151)}
+
+\bibitem[DB02]{binder-dup-winding1}
+B.~Duplantier and I.~Binder.
+\newblock {Harmonic measure and winding of conformally invariant curves}.
+\newblock {\em Phys. Rev. Lett.}, 89(264101), 2002, \arxiv{cond-mat/0208045}.
+
+\bibitem[DB08]{binder-dup-winding2}
+B.~Duplantier and I.~Binder.
+\newblock {Harmonic measure and winding of random conformal paths: A Coulomb
+  gas perspective}.
+\newblock {\em Nucl.Phys. B}, 802:494--513, 2008, \arxiv{0802.2280}.
+
+\bibitem[DK88]{duplantier-kwon-brownian}
+B.~Duplantier and K.-H. Kwon.
+\newblock Conformal invariance and intersections of random walks.
+\newblock {\em Phys.\ Rev.\ Lett.}, 61:2514--2517, Nov 1988.
+
+\bibitem[DMS14]{wedges}
+B.~{Duplantier}, J.~{Miller}, and S.~{Sheffield}.
+\newblock {Liouville quantum gravity as a mating of trees}.
+\newblock {\em ArXiv e-prints}, September 2014, \arxiv{1409.7055}.
+
+\bibitem[DRSV14]{shef-renormalization}
+B.~Duplantier, R.~Rhodes, S.~Sheffield, and V.~Vargas.
+\newblock Renormalization of critical {G}aussian multiplicative chaos and {KPZ}
+  relation.
+\newblock {\em Comm. Math. Phys.}, 330(1):283--330, 2014, \arxiv{1212.0529}.
+  \MR{3215583}
+
+\bibitem[DS11]{shef-kpz}
+B.~Duplantier and S.~Sheffield.
+\newblock Liouville quantum gravity and {KPZ}.
+\newblock {\em Invent. Math.}, 185(2):333--393, 2011, \arxiv{1206.0212}.
+  \MR{2819163 (2012f:81251)}
+
+\bibitem[Dub09]{dubedat-duality}
+J.~Dub{\'e}dat.
+\newblock Duality of {S}chramm-{L}oewner evolutions.
+\newblock {\em Ann. Sci. \'Ec. Norm. Sup\'er. (4)}, 42(5):697--724, 2009,
+  \arxiv{0711.1884}. \MR{2571956 (2011g:60151)}
+
+\bibitem[Dup98]{duplantier-brownian}
+B.~Duplantier.
+\newblock Random walks and quantum gravity in two dimensions.
+\newblock {\em Phys.\ Rev.\ Lett.}, 81(25):5489--5492, 1998. \MR{1666816
+  (99j:83034)}
+
+\bibitem[Dup00]{dup-mf-spec-bulk}
+B.~Duplantier.
+\newblock {Conformally invariant fractals and potential theory}.
+\newblock {\em Phys. Rev. Lett.}, 84(7):1363--1367, 2000,
+  \arxiv{cond-mat/9908314}.
+
+\bibitem[Dup03]{dup-higher-mf}
+B.~Duplantier.
+\newblock {Higher conformal multifractality}.
+\newblock {\em J. Stat. Phys.}, 110(3--6):691--738, 2003,
+  \arxiv{cond-mat/0207743}.
+
+\bibitem[Eva85]{evans-cone}
+S.~N. Evans.
+\newblock On the {H}ausdorff dimension of {B}rownian cone points.
+\newblock {\em Math. Proc. Cambridge Philos. Soc.}, 98(2):343--353, 1985.
+  \MR{795899 (86j:60185)}
+
+\bibitem[GHM16]{ghm-conformal-dim}
+E.~{Gwynne}, N.~{Holden}, and J.~{Miller}.
+\newblock {Dimension transformation formula for conformal maps into the
+  complement of an SLE curve}.
+\newblock {\em ArXiv e-prints}, March 2016, \arxiv{1603.05161}.
+
+\bibitem[GHMS17]{kappa8-cov}
+E.~Gwynne, N.~Holden, J.~Miller, and X.~Sun.
+\newblock Brownian motion correlation in the peanosphere for {$\kappa>8$}.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 53(4):1866--1889,
+  2017, \arxiv{1510.04687}. \MR{3729638}
+
+\bibitem[GHS16]{ghs-bipolar}
+E.~{Gwynne}, N.~{Holden}, and X.~{Sun}.
+\newblock {Joint scaling limit of a bipolar-oriented triangulation and its dual
+  in the peanosphere sense}.
+\newblock {\em ArXiv e-prints}, March 2016, \arxiv{1603.01194}.
+
+\bibitem[GKMW18]{gkmw-burger}
+E.~Gwynne, A.~Kassel, J.~Miller, and D.~B. Wilson.
+\newblock Active {S}panning {T}rees with {B}ending {E}nergy on {P}lanar {M}aps
+  and {SLE}-{D}ecorated {L}iouville {Q}uantum {G}ravity for {$\kappa > 8$}.
+\newblock {\em Comm. Math. Phys.}, 358(3):1065--1115, 2018, \arxiv{1603.09722}.
+  \MR{3778352}
+
+\bibitem[GM16]{gwynne-miller-saw}
+E.~{Gwynne} and J.~{Miller}.
+\newblock {Convergence of the self-avoiding walk on random quadrangulations to
+  SLE$_{8/3}$ on $\sqrt{8/3}$-Liouville quantum gravity}.
+\newblock {\em ArXiv e-prints}, August 2016, \arxiv{1608.00956}.
+
+\bibitem[GM17a]{gwynne-miller-perc}
+E.~{Gwynne} and J.~{Miller}.
+\newblock {Convergence of percolation on uniform quadrangulations with boundary
+  to SLE$_{6}$ on $\sqrt{8/3}$-Liouville quantum gravity}.
+\newblock {\em ArXiv e-prints}, January 2017, \arxiv{1701.05175}.
+
+\bibitem[GM17b]{gwynne-miller-uihpq}
+E.~Gwynne and J.~Miller.
+\newblock Scaling limit of the uniform infinite half-plane quadrangulation in
+  the {G}romov-{H}ausdorff-{P}rokhorov-uniform topology.
+\newblock {\em Electron. J. Probab.}, 22:1--47, 2017, \arxiv{1608.00954}.
+
+\bibitem[GM18]{gwynne-miller-cle}
+E.~Gwynne and J.~Miller.
+\newblock Convergence of the topology of critical {Fortuin-Kasteleyn} planar
+  maps to that of {CLE$_\kappa$} on a {Liouville} quantum surface.
+\newblock In preparation, 2018.
+
+\bibitem[GM19]{gm-uniqueness}
+E.~Gwynne and J.~Miller.
+\newblock Existence and uniqueness of the {L}iouville quantum gravity metric
+  for {$\gamma \in (0,2)$}.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.00383}.
+
+\bibitem[GMS17a]{gms-tutte}
+E.~{Gwynne}, J.~{Miller}, and S.~{Sheffield}.
+\newblock {The Tutte embedding of the mated-CRT map converges to Liouville
+  quantum gravity}.
+\newblock {\em ArXiv e-prints}, May 2017, \arxiv{1705.11161}.
+
+\bibitem[GMS17b]{gms-mf-spec}
+E.~{Gwynne}, J.~{Miller}, and X.~{Sun}.
+\newblock {Almost sure multifractal spectrum of SLE}.
+\newblock {\em Duke Mathematical Journal}, to appear, 2017, \arxiv{1412.8764}.
+
+\bibitem[GMS18]{gms-poisson-voronoi}
+E.~{Gwynne}, J.~{Miller}, and S.~{Sheffield}.
+\newblock {The Tutte embedding of the Poisson-Voronoi tessellation of the
+  Brownian disk converges to $\sqrt{8/3}$-Liouville quantum gravity}.
+\newblock {\em ArXiv e-prints}, September 2018, \arxiv{1809.02091}.
+
+\bibitem[GMS19]{gms-burger-cone}
+E.~Gwynne, C.~Mao, and X.~Sun.
+\newblock Scaling limits for the critical {F}ortuin--{K}asteleyn model on a
+  random planar map {I}: {C}one times.
+\newblock {\em Ann. Inst. Henri Poincar\'{e} Probab. Stat.}, 55(1):1--60, 2019,
+  \arxiv{1502.00546}. \MR{3901640}
+
+\bibitem[GP19]{gp-kpz}
+E.~{Gwynne} and J.~{Pfeffer}.
+\newblock {KPZ formulas for the Liouville quantum gravity metric}.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.11790}.
+
+\bibitem[GRV14]{grv-heat-kernel}
+C.~Garban, R.~Rhodes, and V.~Vargas.
+\newblock On the heat kernel and the {D}irichlet form of {L}iouville {B}rownian
+  motion.
+\newblock {\em Electron. J. Probab.}, 19:no. 96, 25, 2014, \arxiv{1302.6050}.
+  \MR{3272329}
+
+\bibitem[GRV16]{grv-lbm}
+C.~Garban, R.~Rhodes, and V.~Vargas.
+\newblock Liouville {B}rownian motion.
+\newblock {\em Ann. Probab.}, 44(4):3076--3110, 2016, \arxiv{1301.2876}.
+  \MR{3531686}
+
+\bibitem[GS15]{gms-burger-finite}
+E.~{Gwynne} and X.~{Sun}.
+\newblock {Scaling limits for the critical Fortuin-Kasteleyn model on a random
+  planar map III: finite volume case}.
+\newblock {\em ArXiv e-prints}, October 2015, \arxiv{1510.06346}.
+
+\bibitem[GS17]{gms-burger-local}
+E.~Gwynne and X.~Sun.
+\newblock Scaling limits for the critical {F}ortuin-{K}asteleyn model on a
+  random planar map {II}: local estimates and empty reduced word exponent.
+\newblock {\em Electron. J. Probab.}, 22:Paper No. 45, 56, 2017,
+  \arxiv{1505.03375}. \MR{3661659}
+
+\bibitem[HMP10]{hmp-thick-pts}
+X.~Hu, J.~Miller, and Y.~Peres.
+\newblock Thick points of the {G}aussian free field.
+\newblock {\em Ann. Probab.}, 38(2):896--926, 2010, \arxiv{0902.3842}.
+  \MR{2642894 (2011c:60117)}
+
+\bibitem[HP74]{hawkes-uniform}
+J.~Hawkes and W.~E. Pruitt.
+\newblock Uniform dimension results for processes with independent increments.
+\newblock {\em Z. Wahrscheinlichkeitstheorie und Verw. Gebiete}, 28:277--288,
+  1973/74. \MR{0362508 (50 \#14948)}
+
+\bibitem[HS18]{hs-euclidean}
+N.~Holden and X.~Sun.
+\newblock S{LE} as a mating of trees in {E}uclidean geometry.
+\newblock {\em Comm. Math. Phys.}, 364(1):171--201, 2018, \arxiv{1610.05272}.
+  \MR{3861296}
+
+\bibitem[HS19]{hs-cardy-embedding}
+N.~{Holden} and X.~{Sun}.
+\newblock {Convergence of uniform triangulations under the Cardy embedding}.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.13207}.
+
+\bibitem[{Jac}14]{jackson-lbm}
+H.~{Jackson}.
+\newblock {Liouville Brownian Motion and Thick Points of the Gaussian Free
+  Field}.
+\newblock {\em ArXiv e-prints}, December 2014, \arxiv{1412.1705}.
+
+\bibitem[JVL11]{lawler-viklund-holder}
+F.~Johansson~Viklund and G.~F. Lawler.
+\newblock Optimal {H}\"older exponent for the {SLE} path.
+\newblock {\em Duke Math. J.}, 159(3):351--383, 2011, \arxiv{0904.1180}.
+  \MR{2831873}
+
+\bibitem[JVL12]{lawler-viklund-tip}
+F.~Johansson~Viklund and G.~F. Lawler.
+\newblock Almost sure multifractal spectrum for the tip of an {SLE} curve.
+\newblock {\em Acta Math.}, 209(2):265--322, 2012, \arxiv{0911.3983}.
+  \MR{3001607}
+
+\bibitem[KMSW15]{kmsw-bipolar}
+R.~{Kenyon}, J.~{Miller}, S.~{Sheffield}, and D.~B. {Wilson}.
+\newblock {Bipolar orientations on planar maps and {SLE}$_{12}$}.
+\newblock {\em Annals of {P}robability}, to appear, 2015, \arxiv{1511.04068}.
+
+\bibitem[KPZ88]{kpz-scaling}
+V.~Knizhnik, A.~Polyakov, and A.~Zamolodchikov.
+\newblock {Fractal structure of 2D-quantum gravity}.
+\newblock {\em {Modern Phys. Lett A}}, 3(8):819--826, 1988.
+
+\bibitem[{Le }13]{legall-uniqueness}
+J.-F. {Le Gall}.
+\newblock Uniqueness and universality of the {B}rownian map.
+\newblock {\em Ann. Probab.}, 41(4):2880--2960, 2013, \arxiv{1105.4842}.
+  \MR{3112934}
+
+\bibitem[Lin08]{lind-holder}
+J.~R. Lind.
+\newblock H\"older regularity of the {SLE} trace.
+\newblock {\em Trans. Amer. Math. Soc.}, 360(7):3557--3578, 2008. \MR{2386236
+  (2009f:60048)}
+
+\bibitem[LSW01a]{lsw-brownian1}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Values of {B}rownian intersection exponents. {I}. {H}alf-plane
+  exponents.
+\newblock {\em Acta Math.}, 187(2):237--273, 2001. \MR{1879850 (2002m:60159a)}
+
+\bibitem[LSW01b]{lsw-brownian2}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Values of {B}rownian intersection exponents. {II}. {P}lane exponents.
+\newblock {\em Acta Math.}, 187(2):275--308, 2001. \MR{1879851 (2002m:60159b)}
+
+\bibitem[LSW02]{lsw-brownian3}
+G.~F. Lawler, O.~Schramm, and W.~Werner.
+\newblock Values of {B}rownian intersection exponents. {III}. {T}wo-sided
+  exponents.
+\newblock {\em Ann.\ Inst.\ H. Poincar\'e Probab.\ Statist.}, 38(1):109--123,
+  2002. \MR{1899232 (2003d:60163)}
+
+\bibitem[LSW03]{lsw-restriction}
+G.~Lawler, O.~Schramm, and W.~Werner.
+\newblock Conformal restriction: the chordal case.
+\newblock {\em J. Amer. Math. Soc.}, 16(4):917--955 (electronic), 2003,
+  \arxiv{math/0209343v2}. \MR{1992830 (2004g:60130)}
+
+\bibitem[LSW17]{lsw-schnyder-wood}
+Y.~{Li}, X.~{Sun}, and S.~S. {Watson}.
+\newblock {Schnyder woods, SLE(16), and Liouville quantum gravity}.
+\newblock {\em ArXiv e-prints}, May 2017, \arxiv{1705.03573}.
+
+\bibitem[Mie13]{miermont-brownian-map}
+G.~Miermont.
+\newblock The {B}rownian map is the scaling limit of uniform random plane
+  quadrangulations.
+\newblock {\em Acta Math.}, 210(2):319--401, 2013, \arxiv{1104.1606}.
+  \MR{3070569}
+
+\bibitem[Moo28]{moo25}
+R.~L. Moore.
+\newblock Concerning upper semi-continuous collections of continua.
+\newblock {\em Trans. Amer. Math. Soc.}, 27(4):416--428, 1928.
+
+\bibitem[MP10]{peres-bm}
+P.~M{\"o}rters and Y.~Peres.
+\newblock {\em Brownian motion}.
+\newblock Cambridge Series in Statistical and Probabilistic Mathematics.
+  Cambridge University Press, Cambridge, 2010.
+\newblock With an appendix by Oded Schramm and Wendelin Werner. \MR{2604525
+  (2011i:60152)}
+
+\bibitem[MS15a]{tbm-characterization}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {An axiomatic characterization of the Brownian map}.
+\newblock {\em ArXiv e-prints}, June 2015, \arxiv{1506.03806}.
+
+\bibitem[MS15b]{lqg-tbm1}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map I: The QLE(8/3,0)
+  metric}.
+\newblock {\em ArXiv e-prints}, July 2015, \arxiv{1507.00719}.
+
+\bibitem[MS15c]{sphere-constructions}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity spheres as matings of finite-diameter
+  trees}.
+\newblock {\em ArXiv e-prints}, June 2015, \arxiv{1506.03804}.
+
+\bibitem[MS16a]{ig3}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Imaginary geometry III: reversibility of SLE$_\kappa$ for $\kappa
+  \in (4,8)$}.
+\newblock {\em Ann. Math.}, 184(2):455--486, 2016, \arxiv{1201.1498}.
+
+\bibitem[MS16b]{lqg-tbm2}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map II: geodesics and
+  continuity of the embedding}.
+\newblock {\em ArXiv e-prints}, May 2016, \arxiv{1605.03563}.
+
+\bibitem[MS16c]{lqg-tbm3}
+J.~{Miller} and S.~{Sheffield}.
+\newblock {Liouville quantum gravity and the Brownian map III: the conformal
+  structure is determined}.
+\newblock {\em ArXiv e-prints}, August 2016, \arxiv{1608.05391}.
+
+\bibitem[MS16d]{ig1}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {I}: interacting {SLE}s.
+\newblock {\em Probab. Theory Related Fields}, 164(3-4):553--705, 2016,
+  \arxiv{1201.1496}. \MR{3477777}
+
+\bibitem[MS16e]{ig2}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {II}: {R}eversibility of {$\operatorname{SLE}\sb
+  \kappa(\rho\sb 1;\rho\sb 2)$} for {$\kappa\in(0,4)$}.
+\newblock {\em Ann. Probab.}, 44(3):1647--1722, 2016, \arxiv{1201.1497}.
+  \MR{3502592}
+
+\bibitem[MS16f]{qle}
+J.~Miller and S.~Sheffield.
+\newblock Quantum {L}oewner evolution.
+\newblock {\em Duke Math. J.}, 165(17):3241--3378, 2016, \arxiv{1312.5745}.
+  \MR{3572845}
+
+\bibitem[MS17]{ig4}
+J.~Miller and S.~Sheffield.
+\newblock Imaginary geometry {IV}: interior rays, whole-plane reversibility,
+  and space-filling trees.
+\newblock {\em Probab. Theory Related Fields}, 169(3-4):729--869, 2017,
+  \arxiv{1302.4738}. \MR{3719057}
+
+\bibitem[MSW14]{msw-gasket}
+J.~Miller, N.~Sun, and D.~B. Wilson.
+\newblock The {H}ausdorff dimension of the {CLE} gasket.
+\newblock {\em Ann. Probab.}, 42(4):1644--1665, 2014, \arxiv{1403.6076}.
+  \MR{3262488}
+
+\bibitem[MSW17]{cle-percolations}
+J.~Miller, S.~Sheffield, and W.~Werner.
+\newblock C{LE} {P}ercolations.
+\newblock {\em Forum Math. Pi}, 5:e4, 102, 2017, \arxiv{1602.03884}.
+  \MR{3708206}
+
+\bibitem[MW17]{miller-wu-dim}
+J.~Miller and H.~Wu.
+\newblock Intersections of {SLE} {P}aths: the double and cut point dimension of
+  {SLE}.
+\newblock {\em Probab. Theory Related Fields}, 167(1-2):45--105, 2017,
+  \arxiv{1303.4725}. \MR{3602842}
+
+\bibitem[MWW15]{mww-extremes}
+J.~Miller, S.~S. Watson, and D.~B. Wilson.
+\newblock The conformal loop ensemble nesting field.
+\newblock {\em Probab. Theory Related Fields}, 163(3-4):769--801, 2015,
+  \arxiv{1401.0217}. \MR{3418755}
+
+\bibitem[MWW16]{mww-nesting}
+J.~Miller, S.~S. Watson, and D.~B. Wilson.
+\newblock Extreme nesting in the conformal loop ensemble.
+\newblock {\em Ann. Probab.}, 44(2):1013--1052, 2016, \arxiv{1401.0218}.
+  \MR{3474466}
+
+\bibitem[NW11]{nacu-werner11}
+S.~Nacu and W.~Werner.
+\newblock Random soups, carpets and fractal dimensions.
+\newblock {\em J. Lond. Math. Soc.}, 83(2):789--809, 2011.
+
+\bibitem[PT69]{pt69}
+W.~E. Pruitt and S.~J. Taylor.
+\newblock Sample path properties of processes with stable components.
+\newblock {\em Z. Wahrscheinlichkeitstheorie verw. Geb.}, 12:267--289, 1969.
+
+\bibitem[RS05]{schramm-sle}
+S.~Rohde and O.~Schramm.
+\newblock Basic properties of {SLE}.
+\newblock {\em Ann. of Math. (2)}, 161(2):883--924, 2005, \arxiv{math/0106036}.
+  \MR{2153402 (2006f:60093)}
+
+\bibitem[RV11]{rhodes-vargas-log-kpz}
+R.~Rhodes and V.~Vargas.
+\newblock K{PZ} formula for log-infinitely divisible multifractal random
+  measures.
+\newblock {\em ESAIM Probab. Stat.}, 15:358--371, 2011, \arxiv{0807.1036}.
+  \MR{2870520}
+
+\bibitem[RV14]{rhodes-vargas-review}
+R.~Rhodes and V.~Vargas.
+\newblock Gaussian multiplicative chaos and applications: {A} review.
+\newblock {\em Probab. Surv.}, 11:315--392, 2014, \arxiv{1305.6221}.
+  \MR{3274356}
+
+\bibitem[RV15]{rhodes-vargas-criticality}
+R.~Rhodes and V.~Vargas.
+\newblock Liouville {B}rownian motion at criticality.
+\newblock {\em Potential Anal.}, 43(2):149--197, 2015, \arxiv{1311.5847}.
+  \MR{3374108}
+
+\bibitem[Sch00]{schramm0}
+O.~Schramm.
+\newblock Scaling limits of loop-erased random walks and uniform spanning
+  trees.
+\newblock {\em Israel J. Math.}, 118:221--288, 2000, \arxiv{math/9904022}.
+  \MR{1776084 (2001m:60227)}
+
+\bibitem[{Sch}19]{schoug-boundary-spec}
+L.~{Schoug}.
+\newblock {A multifractal boundary spectrum for SLE$_\kappa(\rho)$}.
+\newblock {\em ArXiv e-prints}, May 2019, \arxiv{1905.11307}.
+
+\bibitem[She09]{shef-cle}
+S.~Sheffield.
+\newblock Exploration trees and conformal loop ensembles.
+\newblock {\em Duke Math. J.}, 147(1):79--129, 2009, \arxiv{math/0609167}.
+  \MR{2494457 (2010g:60184)}
+
+\bibitem[She16a]{shef-zipper}
+S.~Sheffield.
+\newblock Conformal weldings of random surfaces: {SLE} and the quantum gravity
+  zipper.
+\newblock {\em Ann. Probab.}, 44(5):3474--3545, 2016, \arxiv{1012.4797}.
+  \MR{3551203}
+
+\bibitem[She16b]{shef-burger}
+S.~Sheffield.
+\newblock Quantum gravity and inventory accumulation.
+\newblock {\em Ann. Probab.}, 44(6):3804--3848, 2016, \arxiv{1108.2241}.
+  \MR{3572324}
+
+\bibitem[Shi85]{shimura-cone}
+M.~Shimura.
+\newblock Excursions in a cone for two-dimensional {B}rownian motion.
+\newblock {\em J. Math. Kyoto Univ.}, 25(3):433--443, 1985. \MR{807490
+  (87a:60095)}
+
+\bibitem[Shi88]{shimura88}
+M.~Shimura.
+\newblock Meandering points of two-dimensional {B}rownian motion.
+\newblock {\em Kodai Math. J.}, 11:169--176, 1988.
+
+\bibitem[SS13]{ss-contour}
+O.~Schramm and S.~Sheffield.
+\newblock A contour line of the continuum {G}aussian free field.
+\newblock {\em Probab. Theory Related Fields}, 157(1-2):47--80, 2013,
+  \arxiv{math/0605337}. \MR{3101840}
+
+\bibitem[SSW09]{ssw09}
+O.~Schramm, S.~Sheffield, and D.~B. Wilson.
+\newblock Conformal radii for conformal loop ensembles.
+\newblock {\em Comm. Math. Phys.}, 288:43--53, 2009.
+
+\bibitem[SW05]{sw-coord}
+O.~Schramm and D.~B. Wilson.
+\newblock S{LE} coordinate changes.
+\newblock {\em New York J. Math.}, 11:659--669 (electronic), 2005,
+  \arxiv{math/0505368}. \MR{2188260 (2007e:82019)}
+
+\bibitem[SW12]{shef-werner-cle}
+S.~Sheffield and W.~Werner.
+\newblock Conformal loop ensembles: the {M}arkovian characterization and the
+  loop-soup construction.
+\newblock {\em Ann. of Math. (2)}, 176(3):1827--1917, 2012, \arxiv{1006.2374}.
+  \MR{2979861}
+
+\bibitem[Wu18a]{wu-alt-arm-exponent}
+H.~Wu.
+\newblock Alternating arm exponents for the critical planar {I}sing model.
+\newblock {\em Ann. Probab.}, 46(5):2863--2907, 2018, \arxiv{1605.00985}.
+  \MR{3846840}
+
+\bibitem[Wu18b]{wu-poly-arm-exponent}
+H.~Wu.
+\newblock Polychromatic arm exponents for the critical planar {FK}-{I}sing
+  model.
+\newblock {\em J. Stat. Phys.}, 170(6):1177--1196, 2018, \arxiv{1604.06639}.
+  \MR{3768961}
+
+\bibitem[WW15]{wang-wu-sle-bdy}
+M.~{Wang} and H.~{Wu}.
+\newblock {Remarks on the intersection of {SLE$_\kappa(\rho)$} curve with the
+  real line}.
+\newblock {\em ArXiv e-prints}, July 2015, \arxiv{1507.00218}.
+
+\bibitem[WZ17]{wu-zhan-arm-exponent}
+H.~Wu and D.~Zhan.
+\newblock Boundary arm exponents for {SLE}.
+\newblock {\em Electron. J. Probab.}, 22:Paper No. 89, 26, 2017,
+  \arxiv{1606.05998}. \MR{3718717}
+
+\bibitem[Zha08]{zhan-duality1}
+D.~Zhan.
+\newblock Duality of chordal {SLE}.
+\newblock {\em Invent. Math.}, 174(2):309--353, 2008, \arxiv{0712.0332}.
+  \MR{2439609 (2010f:60239)}
+
+\bibitem[Zha10]{zhan-duality2}
+D.~Zhan.
+\newblock Duality of chordal {SLE}, {II}.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 46(3):740--759,
+  2010, \arxiv{0803.2223}. \MR{2682265 (2011i:60155)}
+
+\end{thebibliography}

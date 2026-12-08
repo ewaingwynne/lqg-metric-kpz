@@ -1,0 +1,1647 @@
+                                                    KPZ formulas for the Liouville quantum gravity metric
+
+                                                                              Ewain Gwynne           Joshua Pfeffer
+                                                                                 Cambridge                 MIT
+arXiv:1905.11790v3 [math.PR] 28 Dec 2019
+
+
+
+
+                                                                                             Abstract
+                                                    Let γ ∈ (0, 2), let h be the planar Gaussian free field, and let Dh be the associated γ-Liouville
+                                                quantum gravity (LQG) metric. We prove that for any random Borel set X ⊂ C which is
+                                                independent from h, the Hausdorff dimensions of X with respect to the Euclidean metric and
+                                                with respect to the γ-LQG metric Dh are a.s. related by the (geometric) KPZ formula. As a
+                                                corollary, we deduce that the Hausdorff dimension of the continuum γ-LQG metric is equal to
+                                                the exponent dγ > 2 studied by Ding and Gwynne (2018), which describes distances in discrete
+                                                approximations of γ-LQG such as random planar maps.
+                                                    We also derive “worst-case” bounds relating the Euclidean and γ-LQG dimensions of X
+                                                when X and h are not necessarily independent, which answers a question posed by Aru (2015).
+                                                Using these bounds, we obtain an upper bound for      p the Euclidean Hausdorff dimension of a
+                                                γ-LQG geodesic which equals 1.312 . . . when γ = 8/3; and an upper bound of 1.9428       p . . . for
+                                                the Euclidean Hausdorff dimension of a connected component of the boundary of a 8/3-LQG
+                                                metric ball.
+                                                    We use the axiomatic definition of the γ-LQG metric, so the paper can be understood by
+                                                readers with minimal background knowledge beyond a basic level of familiarity with the Gaussian
+                                                free field.
+
+
+                                           Contents
+                                           1 Introduction                                                                                       2
+                                             1.1 Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+                                             1.2 The definition of the LQG metric . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+                                             1.3 Main results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+                                             1.4 Outline and basic notation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+
+                                           2 Quantum dimension of the α-thick points                                                        11
+                                             2.1 Estimates for the circle average process . . . . . . . . . . . . . . . . . . . . . . . . . 11
+                                             2.2 Upper bound for quantum dimension . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+                                             2.3 Lower bound for quantum dimension . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+
+                                           3 Proof of the KPZ formula for sets independent from h                                                       18
+
+                                           4 Proof of the worst-case KPZ formula                                                         19
+                                             4.1 Upper bound for quantum dimension . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+                                             4.2 Upper bound for Euclidean dimension . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+
+
+
+
+                                                                                                 1
+1       Introduction
+1.1     Overview
+Since the 1980s, physicists and mathematicians have studied a family of random surfaces known
+as γ-Liouville quantum gravity (LQG) surfaces with parameter γ ∈ (0, 2). Heuristically, a γ-LQG
+surface is the random two-dimensional Riemannian manifold parametrized by a planar domain
+U ⊂ C with Riemannian metric tensor
+
+                                                 eγh (dx2 + dy 2 ),                                            (1.1)
+
+where h is the Gaussian free field (GFF) on U , or some minor variant thereof, and dx2 + dy 2 denotes
+the Euclidean metric tensor. Since the GFF is a distribution (generalized function), not a function,
+the formula (1.1) does not make literal sense and various regularization procedures are needed to
+define LQG surfaces rigorously.
+    LQG surfaces were first introduced by Polyakov [Pol81a, Pol81b] as a canonical model of random
+two-dimensional Riemannian manifolds. Such surfaces arise as the scaling limits of random
+                                                                                        p       planar
+maps, one of the most natural discrete random surface models. The case when γ = 8/3 (“pure
+gravity”) corresponds to uniform random planar maps. Other values of γ (“gravity coupled to
+matter”) correspond to random planar maps sampled with probability proportional to the partition   √
+function of a statistical mechanics
+                            √        model on the  map, such as the uniform   spanning tree  (γ =    2)
+or the Ising model (γ = 3). LQG surfaces are also closely related to Liouville conformal field
+theory (LCFT); see [DKRV16, GRV16] for rigorous works on LCFT.
+    An early breakthrough in the study of LQG surfaces in the physics literature — and still one of the
+key tools for understanding their geometry — is the (geometric) Knizhnik-Polyakov-Zamolodchikov
+(KPZ) formula.1 This formula relates the Euclidean Hausdorff (or Minkowski) dimension of a
+random fractal set X ⊂ U sampled independently from h to its “quantum dimension”, i.e., its
+dimension with respect to the γ-LQG metric tensor (1.1). If the quantum dimension is normalized
+to lie in [0, 1], then the KPZ formula reads
+
+                                                γ2        γ2
+                                                  
+                                     ∆0 = 2 +        ∆γ − ∆2γ ,                                   (1.2)
+                                                 2         2
+
+where ∆0 ∈ [0, 2] and ∆γ ∈ [0, 1] denote the Euclidean and quantum dimensions of X, respectively.
+Historically, the KPZ formula has been an important tool for computing dimensions and exponents
+associated with random fractals, both rigorously and non-rigorously. For example, it was used by
+Duplantier to derive non-rigorously the values of the so-called Brownian intersection exponents.2
+These values were later verified mathematically by Lawler, Schramm, and Werner in [LSW01a,
+LSW01b, LSW02] using Schramm-Loewner evolution (SLE) techniques. As another example, the
+paper [GHM15] uses a rigorous version of the KPZ formula to compute the dimensions of several
+sets associated with SLE.
+    1
+     The original KPZ formula in [KPZ88] described what the primary fields of the matter field CFT become when
+they are coupled to quantum gravity. A rigorous proof of this formula seems to be mathematically out of reach so
+far. In this paper, we instead consider a weaker formulation which relates the fractal dimension of a set sampled
+independently from the GFF as measured with the Euclidean metric to the fractal dimension of the same set as
+measured by the random distance function corresponding to (1.1). This weaker version also goes under the name KPZ
+formula and is sometimes called the geometric KPZ formula. The first rigorous versions of the weaker formulation
+appeared in [DS11, RV11]. In this paper we use the terms KPZ formula and geometric KPZ formula interchangeably
+and we are only concerned with the formula that relates the two notions of dimension for random fractals.
+   2
+     The Brownian intersection exponents were derived earlier using a different method by Duplantier and Kwon [DK88].
+
+
+
+                                                         2
+    An important difficulty in making rigorous sense of the KPZ formula is defining what is meant
+by “quantum dimension”. This is non-trivial since a priori (1.1) is ill-defined. The most natural
+approach would be to define a γ-LQG surface as a metric space, i.e., to construct a metric Dh on U
+corresponding to (1.1) and define the quantum dimension of X to be the Hausdorff dimension of
+the metric space (X, Dh |X ) (if we want the quantum dimension to lie in [0, 1], as in (1.2), we can
+divide by the Hausdorff dimension of the whole space (U, Dh )). However, until very recently it was
+not known how to rigorously construct such a metric Dh . Consequently, the rigorous versions of the
+KPZ relation in previous literature use different geometric objects that can be constructed in the
+LQG context to define some reasonable notion of quantum dimension.
+    The first rigorous versions of the KPZ formula were proven by Duplantier and Sheffield [DS11]
+and Rhodes and Vargas [RV11]. Both of these papers defined the quantum dimension in terms of
+the γ-LQG area measure µh , a random measure on U which can be defined as a limit of regularized
+versions of eγh dx dy, where dx dy denotes Lebesgue measure. See [Kah85, RV14] for a more general
+theory of random measures of this type, called Gaussian multiplicative chaos; the result of [RV11]
+in fact applies at this level of generality. In [DS11], the authors define the “quantum dimension”
+of X as (roughly speaking) the scaling exponent for the number of dyadic squares with γ-LQG
+mass approximately ε which intersect X, and showed that this exponent is related to the Euclidean
+Minkowski dimension of X via the KPZ formula. The authors of [RV11] prove a similar result but
+for Hausdorff dimension instead of Minkowski dimension (the “quantum Hausdorff dimension” is
+defined using the µh -masses of Euclidean balls). Many other versions of the KPZ formula have
+since been established using different notions of quantum dimension [DS11, Aru15, GHS19, GHM15,
+BGRV16, GM17a, BJRV13, BS09, DMS14, DRSV14, DS11].
+    The recent works [DDDF19, GM19d, DFG+ 19, GM19a, GM19c, GM19b] rigorously constructed
+the Riemannian distance function associated with (1.1) for each γ ∈ (0, 2). This distance function is
+a random metric on the planar domain U which induces the same topology as the                       3
+                                                                                p Euclidean metric.
+We will review the definition of this metric in Section 1.2. The metric for γ = 8/3 was previously
+constructed (in an entirely different
+                                p manner) by Miller and Sheffield [MS15,MS16a,MS16b], who also
+proved that a certain special 8/3-LQG surface — the so-called quantum sphere — is equivalent,
+as a metric space, to the Brownian map [Le 13, Mie13].
+    Hence, it is now possible to state the most natural formulation of the KPZ formula, i.e., a
+relation between the Hausdorff dimensions of a subset of the complex plane measured with respect
+to the Euclidean metric and the γ-LQG metric. This formula is the first main result of this paper
+(Theorem 1.4).
+    As a corollary (Corollary 1.7), we prove that the Hausdorff dimension of the continuum γ-LQG
+metric is given by the LQG dimension exponent dγ > 2 from [DG18] (see also [DZZ18, GHS17]).
+The exponent dγ describes several different exponents related to discrete approximations of γ-LQG.
+One possible definition of dγ is as the ball volume growth exponent for certain random planar
+maps in the γ-LQG universality class. More precisely, it is shown in [DG18, Theorem 1.6], building
+on [DZZ18, GHS17], that for certain infinite-volume random planar maps (M, v) which are expected
+to converge to γ-LQG in the scaling limit (including the uniform infinite planar triangulation [AS03],
+infinite spanning-tree weighted maps [DS11, Che17], and mated-CRT maps [GMS17]), the limit
+                                                           log |Br (v)|
+                                              dγ := lim                                                          (1.3)
+                                                     r→∞      log r
+exists and depends only on γ, where |Br (v)| is the number of vertices in the M -graph distance ball
+   3
+   Here and throughout the paper by “metric” we mean in the sense of “metric space” rather than “Riemannian
+metric”. There will be no risk of confusion since our results and proofs do not make any direct reference to Riemannian
+metrics.
+
+
+                                                          3
+of radius r centered at v. There are several other exponents which can be described in terms of
+dγ , which lead to equivalent definitions of dγ . For example, the exponent for the graph-distance
+speed of random walk on the same random planar maps discussed above is 1/dγ [GM17b, GH18]
+and the distance exponents for Liouville first passage percolation and Liouville graph distance are
+1 − (γ/dγ )(2/γ + γ/2) and 1/dγ , respectively [DG18, DZZ18].
+     The exponent dγ was proposed in [DG18] as a reasonable interpretation of the notion of “dimen-
+sion of γ-LQG” that has been heuristically studied in the physics literature, e.g., by Watabiki [Wat93],
+who predicted the value of this dimension as a function of γ. Our corollary rigorously justifies this
+interpretation in the context of the continuum γ-LQG metric. We note that Watabiki’s prediction
+is known to be false at least
+                        p for small γ [DG16]. It is a major open problem to determine the value
+of dγ except when γ = 8/3, in which case it is known that d√8/3 = 4. See [DG18, GP19, Ang19]
+for upper and lower bounds on dγ and [DG18, GP19] for discussion about its possible value.
+    Our next set of results considers the more general context in which the fractal being considered
+is not necessarily independent from the field. Recall that the KPZ formula only applies when the
+random fractal X is sampled independently from h. However, there are many random fractals which
+are not independent from X which one might be interested in — such as γ-LQG geodesics and the
+boundaries of γ-LQG metric balls. To allow us to say something about such fractals, we will also
+prove a “worst-case” variant of the KPZ formula which gives bounds relating the Euclidean and
+quantum dimensions of X for an arbitrary random Borel set X (Theorem 1.8). This answers a
+question posed by Aru [Aru15]. As we will explain below, our bounds are the best possible without
+additional assumptions on X. As applications of our bounds, we prove an     pupper bound for the
+Euclidean dimension of γ-LQG geodesics and for the outer boundary of a 8/3-LQG metric ball
+(Corollaries 1.10 and 1.11).
+    Before stating our main results, we will review the axioms from [GM19c, GM19b] that uniquely
+characterize the LQG metric. Because the LQG metric is defined axiomatically, our proofs do not
+require any outside input except some results from [GHM15] and [DFG+ 19]. All of these results
+are themselves proved using only basic properties of the GFF, and we re-state them as needed. To
+understand our paper, the reader needs only to be familiar with basic properties of the GFF, as
+reviewed, e.g., in [She07], the introductory sections of [SS13, MS16c, MS17], or the notes [Ber].
+Acknowledgments. We thank an anonymous referee for helpful comments on an earlier version of
+this paper. Part of the project was carried out during J. Pfeffer’s visit to the Isaac Newton Institute
+in Cambridge, UK in Summer 2018. We thank the institute for its hospitality. E. Gwynne was
+supported by a Herchel Smith fellowship and a Trinity College junior research fellowship. J. Pfeffer
+was partially supported by the National Science Foundation Graduate Research Fellowship under
+Grant No. 1122374.
+
+1.2   The definition of the LQG metric
+It is shown in [GM19c] that for each γ ∈ (0, 2), there is a unique metric associated with γ-LQG
+which satisfies a certain list of axioms. This metric can be constructed explicitly as the limit of
+appropriate regularizations — defined by exponentiating a mollified version of the GFF [DDDF19,
+DFG+ 19, GM19c] — but we will only need the axiomatic definition here. In order to make our
+results as general as possible we will state the axioms for the γ-LQG metric on a general domain
+U ⊂ C, which were established in [GM19b] (the paper [GM19c] only gives the list of axioms in
+the whole-plane case). In order to state these axioms we will need some elementary metric space
+definitions.
+
+Definition 1.1. Let (X, D) be a metric space.
+
+                                                   4
+   • For a curve P : [a, b] → X, the D-length of P is defined by
+                                                          #T
+                                                          X
+                                  len(P ; D) := sup             D(P (ti ), P (ti−1 ))
+                                                  T       i=1
+
+      where the supremum is over all partitions T : a = t0 < · · · < t#T = b of [a, b]. Note that the
+      D-length of a curve may be infinite.
+
+   • We say that (X, D) is a length space if for each x, y ∈ X and each ε > 0, there exists a curve
+     of D-length at most D(x, y) + ε from x to y.
+
+   • For Y ⊂ X, the internal metric of D on Y is defined by
+
+                                D(x, y; Y ) := inf len(P ; D),             ∀x, y ∈ Y            (1.4)
+                                               P ⊂Y
+
+      where the infimum is over all paths P in Y from x to y. Note that D(·, ·; Y ) is a metric on Y ,
+      except that it is allowed to take infinite values.
+
+   • If X is an open subset of C, we say that D is a continuous metric if it induces the Euclidean
+     topology on X. We equip the set of continuous metrics on X with the local uniform topology
+     on X × X and the associated Borel σ-algebra.
+
+The defining properties of the γ-LQG metric involve the parameters
+                                          2 γ                                 γ
+                              Q = Qγ =      +         and ξ = ξγ :=              ,              (1.5)
+                                          γ   2                               dγ
+
+where dγ > 2 is the LQG dimension exponent from [DG18, DZZ18, GHS17], as mentioned above.
+We will show in this paper (Corollary 1.7) that dγ is the Hausdorff dimension of the γ-LQG metric.
+The parameter Q appears in the conformal coordinate change formula for LQG. The relevance of
+the parameter ξ is that the LQG metric is in some sense constructed from eξh instead of eγh ; see,
+e.g., [DDDF19, DFG+ 19, GM19c]. This was in fact pointed out in earlier work [DG16, Footnote 2].
+
+Definition 1.2 (The LQG metric). For an open set U ⊂ C, let D0 (U ) be the space of distributions
+(generalized functions) on C, equipped with the usual weak topology. A γ-LQG metric is a collection
+of measurable functions h 7→ Dh , one for each open set U ⊂ C, from D0 (U ) to the space of continuous
+metrics on U with the following properties. Let U ⊂ C be open and let h be a GFF plus a continuous
+function on U : i.e., h is a random distribution on U which can be coupled with a random continuous
+function f in such a way that h − f has the law of the (zero-boundary or whole-plane, as appropriate)
+GFF on U . Then the associated metric Dh satisfies the following axioms, where here we take U to
+be fixed when we say “almost surely”.
+
+  I. Length space. Almost surely, (U, Dh ) is a length space, i.e., the Dh -distance between any two
+     points of U is the infimum of the Dh -lengths of Dh -continuous paths (equivalently, Euclidean
+     continuous paths) in U between the two points.
+
+  II. Locality. Let V ⊂ U be a deterministic open set. The Dh -internal metric Dh (·, ·; V ) is a.s.
+      equal to Dh|V , so in particular it is a.s. given by a measurable function of h|V .
+
+
+
+
+                                                      5
+III. Weyl scaling. With ξ defined in (1.5) and for a continuous function f : U → R, define
+                                             Z len(P ;Dh )
+                     ξf
+                   (e · Dh )(z, w) := inf                  eξf (P (t)) dt, ∀z, w ∈ U,      (1.6)
+                                           P :z→w   0
+
+      where the infimum is over all continuous paths from z to w in U parametrized by Dh -length.
+      Then a.s. eξf · Dh = Dh+f for every continuous function f : U → R.
+
+ IV. Conformal coordinate change. Let U     e ⊂ C and let φ : U → U
+                                                                  e be a deterministic conformal
+     map. Then, with Q defined in (1.5), a.s.
+                        Dh (z, w) = Dh◦φ−1 +Q log |(φ−1 )0 | (φ(z), φ(w)),   ∀z, w ∈ U.           (1.7)
+
+   From [DDDF19, GM19d, DFG+ 19, GM19a, GM19c, GM19b], we have the following existence and
+uniqueness result.
+Theorem 1.3. For each γ ∈ (0, 2), a γ-LQG metric exists and is unique up to a deterministic
+global multiplicative scaling factor.
+    More precisely, it is shown in [GM19c, Theorem 1.2], building on [DDDF19, GM19d, DFG+ 19,
+GM19a], that for each γ ∈ (0, 2), there is a unique (up to a deterministic global multiplicative
+constant) function h 7→ Dh from D0 (C) to the space of continuous metrics on C which satisfies the
+conditions of Definition 1.2 for U = C (note that this means φ in Axiom IV is required to be a
+complex affine map). As explained in [GM19c, Remark 1.5], this gives a way to define Dh whenever
+h is a GFF plus a continuous function on an open domain U ⊂ C in such a way that Axioms I
+through III hold. Note that the metric in the whole-plane case determines the metric on other
+domains due to Axiom II. It is shown in [GM19b, Theorem 1.1] that with the above definition,
+Axiom IV holds for general conformal maps.
+    Because of Theorem 1.3, we may refer to the unique metric satisfying Definition 1.2 as the γ-LQG
+metric. Technically, the metric is unique only up to a global deterministic multiplicative constant.
+When referring to the γ-LQG metric, we are implicitly fixing the constant in some arbitrary way.
+For example, we could require that the median distance between the left and right sides of [0, 1]2
+is 1 when h is a whole-plane GFF normalized so that its average over the unit circle is zero. The
+choice of constant will not play any role in our results or proofs.
+
+1.3    Main results
+Recall that for ∆ > 0, the ∆-Hausdorff content of a metric space (X, D) is the number
+                                                                                      
+                           X∞                                                         
+             ∆                  ∆
+          C (X, D) := inf      rj : there is a cover of X by D-balls of radii {rj }j≥0            (1.8)
+                                                                                      
+                              j=1
+
+and the Hausdorff dimension of (X, D) is defined to be inf{∆ > 0 : C ∆ (X, D) = 0}.
+    Let h be a GFF plus a continuous function on an open domain U ⊂ C (as in Definition 1.2), and
+let Dh be the associated γ-LQG metric on U . For a set X ⊂ C, let dim0H X and dimγH X denote the
+Hausdorff dimensions of the metric spaces (X, | · |) and (X, Dh ), respectively. We will refer to these
+quantities as the Euclidean dimension and quantum dimension of the set X, respectively. Note that
+the quantum dimension, like Dh , depends on the choice of parameter γ.
+    With ξ and Q as in (1.5), we have the following KPZ relation between the Euclidean and
+quantum dimensions of a deterministic Borel set X—or, equivalently, of a random Borel set X that
+is independent from h.
+
+                                                    6
+Theorem 1.4. Let X ⊂ U be a deterministic Borel set or a random Borel set independent from h.
+Then a.s.
+                                                   ξ2
+                         dim0H X = ξQ dimγH X − (dimγH X)2 .                             (1.9)
+                                                   2
+
+
+    Observe that (1.9) matches the KPZ formula (1.2) if we define the Euclidean dimensionp        ∆0 =
+dim0H X and the re-scaled quantum dimension ∆γ = d1γ dimγH X. Since the Miller-Sheffield 8/3-
+                                                       p
+LQG metric [MS15, MS16a, MS16b] agrees with the 8/3-LQG metric of Definition 1.2 [GM19c,
+Corollary 1.4], Theorem 1.4 answers in the affirmative
+                                                     p the problem posed in [MS16a, Problem 9.5]
+(which asks for a proof of the KPZ formula for the 8/3-LQG metric).
+    Throughout this paper, for z ∈ U and ε > 0 such that Bε (z) ⊂ U , we write hε (z) for the
+average of the GFF h over the circle ∂Bε (z); see [DS11, Section 3.1] for the basic properties of circle
+averages. In the course of proving Theorem 1.4, we also establish for each α ∈ [−2, 2] a formula for
+the quantum dimension of the intersection of X with the set Thα of α-thick points of the field h,
+defined in [HMP10] as                                            
+                                   α                   hε (z)
+                                 Th := z ∈ U : lim            =α .                               (1.10)
+                                                  ε→0 log ε−1
+
+It is known4 [GHM15, Theorem 4.1] that if X ⊂ U is a deterministic Borel set or a random Borel
+set independent from h, the Euclidean dimension of X ∩ Thα is given by
+                                                                    2
+                                                                         
+                                                                α
+                           dim0H (X ∩ Thα ) = max     dim0H X −         ,0    a.s.                  (1.11)
+                                                                 2
+
+We prove the analogue of this for quantum dimension.
+
+Theorem 1.5. Let X ⊂ U be a deterministic Borel set or a random Borel set independent from h.
+Then, in the notation (1.10), for each α ∈ [−2, 2] a.s.
+
+                                                                 α2
+                                                                     
+                           γ         α       1             0
+                       dimH (X ∩ Th ) =             max dimH X −    ,0 .                (1.12)
+                                          ξ(Q − α)               2
+
+
+       As an immediately corollary of Theorems 1.4 and 1.5, we have the following.
+
+Corollary 1.6. Let X ⊂ U be a deterministic Borel set or a random Borel set independent from h.
+Then, in the notation (1.10), a.s.
+                                                           q
+                   dimγH X = dimγH (X ∩ Thα ) for α = Q − Q2 − 2 dim0H X.                 (1.13)
+
+  By Corollary 1.6 applied with X = U , we get that the γ-LQG dimension exponent dγ from [DZZ18,
+DG18], as discussed in Section 1.1, is the Hausdorff dimension of the γ-LQG metric.
+
+Corollary 1.7. Almost surely, dimγH (U ) = dimγH Thγ = dγ .
+                                                      
+
+   4
+     The result [GHM15, Theorem 4.1] is stated for a zero-boundary GFF; the statement for a whole-plane GFF
+follows from local absolute continuity.
+
+
+
+
+                                                      7
+                                                                   p
+Figure 1: Graphs of the bounds of Theorem 1.8 in the case γ = 8/3 (for which dγ = 4). The
+graph on the left shows the upper bound (1.14) for dimγH X as a function of dim0H X (solid red and
+blue) and the KPZ relation between these two dimensions in the case when X is independent from
+h (dashed green). The graph on the right shows the upper bound (1.15) for dim0H X as a function
+of dimγH X (solid red and blue) and the KPZ relation in the case when X is independent from h
+(dashed green). In both graphs, the segment where the slope of the upper curve is positive (colored
+in red) corresponds to the range of values for which the bound is nontrivial.
+
+
+    The fact that the set of γ-thick points has full dimension in the setting of Corollary 1.7 is in
+some sense a metric analogue of the fact that the γ-LQG measure assigns full mass to Thγ [Kah85];
+see, e.g., [DS11, Section 3.3] for a related discussion in English.
+    Theorem 1.4 only applies when the set X is independent from h. But there are also many sets
+which are not independent from h whose dimensions we might be interested in, for example γ-LQG
+geodesics, the boundaries of γ-LQG metric balls, and quantum Loewner evolution processes as
+considered in [MS16d]. To deal with such sets, we prove the following “worst-case” KPZ bounds
+relating dim0H X and dimγH X which hold a.s. for every Borel set X ⊂ U .
+
+Theorem 1.8. Almost surely, for every Borel set X ⊂ U one has
+
+                                    dim0H X                              γ2
+                        
+                                                               0
+                        
+                                                ,    if dim H X < 2 −
+                                                                         2
+                        
+                                  q
+                           ξ Q − 4 − 2 dim0H X
+                        
+                 γ
+              dimH X ≤                                                                       (1.14)
+                        
+                                                                         γ2
+                        
+                        
+                                                        if dim0H X ≥ 2 −
+                        
+                        d ,
+                            γ
+                                                                         2
+and
+
+  dim0H X
+                                                              
+                                                                                        2
+                                 q
+            γ              γ                 γ       2 (dimγ X)2 ,
+    
+      ξ dimH X   Q − ξ dimH X +  4 − 2Qξ dimH X + ξ       H               if dimγH X <
+                                                                                       ξQ
+    
+  ≤                                                                                       (1.15)
+                                                                                 γ      2
+                                                                           if dimH X ≥
+    
+    2,
+    
+                                                                                       ξQ
+
+
+    See Figure 1 for a plot of the formulas from Theorems 1.4 and 1.8. The bound (1.14) is optimal
+in the case when X = Thα is the set of α-thick points for any α ∈ [γ, 2]. Indeed, by [HMP10]
+(or (1.11) with X = U ) and Corollary 1.7, the upper bound for dimγH X coincides with dimγH (Thα )
+in this case. Note that every value of dim0H X for which the bound (1.14) on dimγH X is nontrivial
+
+                                                 8
+is achieved by X = Thα for some α ∈ [γ, 2]. Similarly, the bound (1.15) is optimal in the case when
+X = Thα for α ∈ [−2, 0], and this covers the entire range of quantum dimensions for which the
+bound (1.15) is nontrivial. Hence the bounds of Theorem 1.8 cannot be improved anywhere on their
+respective domains without additional hypotheses on X.
+    Theorem 1.8 is proven via a “worst-case” analysis whereby we start with a covering of X by
+squares with a given Euclidean (resp. quantum) size and assume that the squares in our covering are
+the ones with the largest possible quantum (resp. Euclidean) sizes. We then deduce the theorem by
+bounding the number of squares with a given Euclidean and quantum size. See Section 4 for details.
+    KPZ-type relations for random sets which are not required to be independent from h were
+previously considered by Aru [Aru15] (using a notion of “quantum dimension” defined in terms of
+Euclidean balls of a given LQG area). He computed the quantum dimension of an SLEκ flow line
+of the GFF (in the sense of [MS16c]) and observed that this dimension does not satisfy the KPZ
+relation. We expect that, in our notation, for a flow line η one has that d1γ dimγH η is given by the
+same formula as in [Aru15].
+    Theorem 1.8 solves a variant of [Aru15, Question 7.4], which asks for the optimal bounds relating
+Euclidean and quantum dimension for sets which are not independent from the GFF.
+
+Remark 1.9. It is shown in [DFG+ 19, Theorem 1.7] that Dh is a.s. locally bi-Hölder continuous
+with respect to the Euclidean metric, in the sense that the identity map from U , equipped with the
+Euclidean metric, to (U, Dh ) is locally Hölder continuous with any exponent less than ξ(Q − 2), and
+the inverse of this map is locally Hölder continuous with any exponent less than ξ −1 (Q + 2)−1 . This
+implies that that a.s. for any Borel set X ⊂ C,
+
+                                  dim0H X              dim0H X
+                                           ≤ dimγH X ≤          .                               (1.16)
+                                  ξ(Q + 2)             ξ(Q − 2)
+
+The bounds of Theorem 1.8 are strictly better than (1.16) except in degenerate cases. Hence
+Theorem 1.8 provides more refined bounds relating the Euclidean metric and the LQG metric than
+the optimal Hölder exponents.
+
+    The bound (1.15) is closest to optimal when h is likely to be “small” on X. An example of a set
+on which h is likely to be small is a γ-LQG geodesic, since larger values of h correspond to larger
+γ-LQG distances. It was shown in [MQ18] that γ-LQG geodesics have Euclidean dimension strictly
+less than 2. Using Theorem 1.8, we substantially improve on this bound.
+
+Corollary 1.10. Almost surely, the Euclidean Hausdorff dimension of every Dh -geodesic is at most
+                                           p              
+                                 ξ Q − ξ + ξ 2 − 2Qξ + 4 .                                 (1.17)
+
+In fact, it is a.s. the case that the Euclidean Hausdorff dimension of every Dh -rectifiable path is at
+most (1.17).
+
+Proof. The Dh -Hausdorff dimension of a Dh -rectifiable curve is 1, so the result follows from (1.15).
+
+
+    The upper bound (1.17) coincides with the upper bound for the “Euclidean dimension” of
+Liouville first passage percolation geodesics obtained in [GP19, Corollary 2.7]. This is to be expected
+sincep
+     Theorem 1.8 and [GP19, Corollary 2.7] are proven via√a similar “worst-case” analysis. When
+γ = 8/3, we know that d√8/3 = 4 (equivalently, ξ = 1/ 6), so Corollary 1.10 yields an upper
+              √
+bound of 4+6 15 ≈ 1.31216 for the Euclidean Hausdorff dimension of 8/3-LQG geodesics. For
+                                                                          p
+
+
+                                                  9
+general γ ∈ (0, 2), one can plug in the bounds for dγ from [DG18, GP19, Ang19] to obtain an explicit
+non-trivial upper bound for the dimension of γ-LQG-geodesics.
+    Another interesting random fractal associated with Dh is the boundary of a γ-LQG metric ball.
+Typically, this boundary is not connected since the metric ball has “holes”. Currently, the quantum
+                                                                                              p
+dimension of a boundary component of a γ-LQG metric ball is not known except when γ = 8/3,
+and pthe Euclidean dimension of such a component is not known for any γ ∈ (0, 2). In the case when
+γ = 8/3, the complementary connected components of an LQG metric ball on the quantum sphere
+(equivalently, the Brownian map), viewed as metric spaces equipped with their internal metrics,
+are Brownian disks [MS15, LG19]. Hence, it follows from [Bet15, Theorem 3] that the quantum
+dimension of the boundary of each of these components is at most5 2. From this and Theorem 1.8,
+we get a non-trivial upper bound for the corresponding Euclidean dimension.
+Corollary 1.11. Let γ = 8/3 and fix z ∈ C and s > 0. Almost surely, the Euclidean
+                            p
+                                                                                  p        Hausdorff
+dimension of the boundary of each complementary   √  connected  component  of the  8/3-LQG    metric
+                                          1
+ball of radius s centered at z is at most 3 (3 + 2 2) ≈ 1.9428.
+Remark 1.12. The more recent paper [Gwy19] computes the essential supremum of the Euclidean
+Hausdorff dimension of the whole boundary (not just a boundary component) of an LQG metric
+ball for each γ ∈ (0, 2). The results
+                                  p of [Gwy19] show in particular that the Euclidean Hausdorff
+dimension of the boundary of a 8/3-LQG metric ball is a.s. at most 5/4. This gives a better
+upper bound for the Euclidean dimension of a connected component of the boundary than the one
+of Corollary 1.11. However, we still do not expect this bound is optimal since we expect that the
+Hausdorff dimension of the whole ball boundary is strictly larger than the Hausdorff dimension of a
+single connected component of the ball boundary.
+    Another potential application of Theorem 1.8 involves the so-called quantum Loewner evolution
+(QLE) processes constructed in [MS16d] by “re-shuffling” Schramm-Loewner evolution (SLEκ )
+curves on a γ-LQG surface for κ ∈ {γ 2 , 16/γ 2 }. At least when κ = γ 2 ∈ (0, 4), we expect that the
+γ-LQG dimension of a QLE is the same as the γ-LQG dimension of the corresponding SLEκ curve,
+which is dγ /2. However, the Euclidean dimension of the QLE is unknown. Theorem 1.4 can be used
+to get a non-trivial upper bound for this Euclidean dimension.
+
+1.4    Outline and basic notation
+Since part of Theorem 1.4 follows immediately from Theorem 1.5, we present first the proof of
+Theorem 1.5 in Section 2, and then the proof of Theorem 1.4 in Section 3. The proofs of these
+theorems are somewhat similar to arguments used in [GHM15, Section 5], but we use estimates
+for the γ-LQG metric from [DFG+ 19] instead of estimates for space-filling SLE. Finally, we prove
+Theorem 1.8 in Section 4.
+Throughout the paper, we use the following basic notation:
+We write N = {1, 2, 3, . . . }.
+For a < b, we define the discrete interval [a, b]Z := [a, b] ∩ Z.
+If f : (0, ∞) → R and g : (0, ∞) → (0, ∞), we say that f (ε) = Oε (g(ε)) (resp. f (ε) = oε (g(ε))) as
+ε → 0 if f (ε)/g(ε) remains bounded (resp. tends to zero) as ε → 0. We similarly define O(·) and
+o(·) errors as a parameter goes to infinity.
+   5
+    We know from [Bet15, Theorem 3] that the quantum dimension of the boundary of each component w.r.t. the
+Dh -internal metric on the component is 2. This implies that the dimensions of these boundaries w.r.t. Dh itself are at
+most 2. It is expected that these dimensions are in fact equal to 2 as well, but a proof of the lower bound has not
+been written down.
+
+
+                                                          10
+For a subset X of C, we let Br (X) denote the r-Euclidean neighborhood of the set X; i.e., the set
+of points in C which lie at Euclidean distance strictly less than r from X. In the case in which
+X = {x} is a single point, we write Br (x) = Br ({x}).
+
+
+2     Quantum dimension of the α-thick points
+In this section we will prove Theorem 1.5.
+
+2.1     Estimates for the circle average process
+Let h be a whole-plane GFF with the additive constant chosen so that h1 (0) = 0. To analyze thick
+points of h, we will need some results from [GHM15] that we now describe. Recall from (1.10) that
+hε (z) denotes the average of h over ∂Bε (z) and Thα denotes the set of α-thick points of h. For our
+purposes, we will need a set of points for which hε (z)/ log(ε−1 ) is uniformly close to α (note that
+the rate of convergence in (1.10) can depend on z). The following lemma, which is very similar to
+the statement of [GHM15, Lemma 4.3] (and is proven in essentially the same way), asserts that we
+can find such a set whose Euclidean and quantum dimensions are not too much different from those
+of X ∩ Thα .
+Lemma 2.1. Let α ∈ R and ζ > 0. Almost surely, for each bounded Borel set X ⊂ C there exists
+a random ε > 0 depending on α, ζ, and X such that the following is true. If we set
+                                                                           
+                      α,ζ              hε (z)
+                    X     := z ∈ X :           ∈ [α − ζ, α + ζ], ∀ε ∈ (0, ε]           (2.1)
+                                     log(ε−1 )
+then dim0H X α,ζ ≥ dim0H (X ∩ Thα ) − ζ and dimγH X α,ζ ≥ dimγH (X ∩ Thα ) − ζ.
+     We emphasize that the conclusion of Lemma 2.1 holds a.s. for every bounded Borel set X ⊂ C,
+i.e., we do not need to fix X (although ε is allowed to depend on X). A similar comment applies to
+Lemma 2.2 below.
+Proof of Lemma 2.1. By definition,
+                          ∞                                                       
+                     α
+                         [                  hε (z)
+               X ∩ Th ⊂        z∈X:                 ∈ [α − ζ, α + ζ], ∀ε ∈ (0, 1/n] .           (2.2)
+                                          log(ε−1 )
+                            n=1
+
+By the countable stability of Hausdorff dimension, for each large enough n ∈ N, the set inside the
+union on the right side of (2.2) has dim0H -dimension at least dim0H (X ∩ Thα ) − ζ, and the same is
+true with dimγH in place of dim0H .
+   Next, we would like to convert the bounds of (2.1) to bounds on the circle average process
+centered at deterministic points. The following lemma asserts that (2.1) yields bounds on the circle
+averages at centers of Euclidean or quantum balls of sufficiently small radii which intersect X α,ζ .
+Lemma 2.2. Let α ∈ R and ζ ∈ (0, 1). Almost surely, for each bounded Borel set X ⊂ C, there
+exists a δ > 0 (depending on α, ζ, and X) such that for each r ∈ (0, δ) and each z ∈ C which lies at
+(Euclidean) distance at most r from a point in X α,ζ ,
+                                         hr (z)
+                                                 ∈ [mα,ζ , Mα,ζ ],
+                                       log(r−1 )
+where
+                                       √                                                √
+          mα,ζ := (1 − ζ 2 )(α − ζ) − 3 10ζ      and       Mα,ζ := (1 − ζ 2 )(α + ζ) + 3 10ζ.   (2.3)
+
+                                                   11
+   The proof of Lemma 2.2 uses the following continuity estimate for the circle average process,
+which is an immediate consequence of [GHM15, Lemma 3.15].
+
+Lemma 2.3 ([GHM15]). Almost surely, for each bounded Borel set X ⊂ C and each ρ ∈ (0, 1/2),
+there exists δ = δ(ρ, X) > 0 such that for each r ∈ (0, δ) and each z, w ∈ X with |z − w| ≤ 2r,
+
+                                |hr (w) − hr1−ρ (z)| ≤ 3 10ρ log(r−1 )
+                                                        p
+
+
+Proof of Lemma 2.2. By Lemma 2.1, it is a.s. the case that for each bounded Borel set X ⊂ C,
+there exists δ1 = δ1 (α, ζ, X) > 0 such that
+
+                           hr (z)
+                                   ∈ [α − ζ, α + ζ]              ∀z ∈ X α,ζ ,   ∀r ∈ (0, δ1 ).       (2.4)
+                         log(r−1 )
+
+Also, by Lemma 2.3 applied with B1 (X) in place of X and with ρ = ζ 2 , there exists δ2 = δ2 (α, ζ, X) ∈
+(0, 1) such that
+                              √
+    |hr (z) − hr1−ζ 2 (w)| ≤ 3 10ζ log(r−1 ) ∀z, w ∈ B1 (X) with |z − w| ≤ 2r ∀r ∈ (0, δ2 ). (2.5)
+
+                     1/(1−ζ 2 )
+If we choose δ < δ1          ∧ δ2 , then combining (2.4) and (2.5) yields, for all r ∈ (0, δ) and each
+z ∈ C at (Euclidean) distance at most r from a point w ∈ X α,ζ ,
+                                 √                                               √
+         hr (z) ≤ hr1−ζ 2 (w) + 3 10ζ log(r−1 ) ≤ (1 − ζ 2 )(α + ζ) log(r−1 ) + 3 10ζ log(r−1 )
+
+and                              √                                               √
+         hr (z) ≥ hr1−ζ 2 (w) − 3 10ζ log(r−1 ) ≥ (1 − ζ 2 )(α − ζ) log(r−1 ) − 3 10ζ log(r−1 ),
+as desired.
+
+2.2    Upper bound for quantum dimension
+In this subsection we prove the upper bound for dimγH (X ∩ Thα ) in Theorem 1.5. We first make
+some reductions. Since X is independent from h, by conditioning on X we can assume without loss
+of generality that X is deterministic. By the countable stability of Hausdorff dimension, we can also
+assume without loss of generality that X is contained in a compact subset of U . By the Markov
+property of the whole-plane GFF (see, e.g., [MS17, Proposition 2.8]), if h is a whole-plane GFF
+normalized so that h1 (0) = 0, then h can be coupled with the zero-boundary GFF on U in such a
+way that the two distributions a.s. differ by a random harmonic (hence continuous) function on
+U . By Weyl scaling (Axiom III), we may therefore assume without loss of generality that h is a
+whole-plane GFF normalized so that h1 (0) = 0. We make all of these assumptions throughout this
+section.
+    The proof of the upper bound for dimγH (X ∩ Thα ) in Theorem 1.5 uses the following lemma,
+which is an immediate consequence of [DFG+ 19, Proposition 3.9].
+
+Lemma 2.4. For each p ∈ (0, 4dγ /γ 2 ) and each z ∈ C, we have
+              "                                      !p #
+                 E      e−ξh2r (z)     sup        Dh (u, v; B2r (z))      ≤ Or (rξQp )    as r → 0   (2.6)
+                                     u,v∈Br (z)
+
+
+where the rate of convergence of the Or (rξQp ) as r → 0 depends only on p.
+
+
+                                                            12
+Proof. The estimate for z = 0 is [DFG+ 19, Proposition 3.9] with cr = rξQ , U = B2 (0), and
+K = B1 (0). The estimate for general z ∈ C then follows from the translation invariance of the law
+                                                                                         d
+of h, modulo additive constant (which implies that h(· + z) − h2r (z) = h − h2r (0)) and Axiom IV
+(applied with φ(w) = w − z).
+
+Proof of Theorem 1.5, upper bound. Let ζ > 0 and define the set X α,ζ as in (2.1). Also let mα,ζ
+and Mα,ζ be defined as in (2.3), so that mα,ζ and Mα,ζ each converge to α as ζ → 0. Let ` ∈ [0, dγ ]
+satisfy
+                                 dim0H X − (m2α,ζ ∧ Mα,ζ
+                                                     2 )/2
+                              
+                                                                if α 6= 0
+                              
+                              
+                                                          ,
+                                       ξ(Q − Mα,ζ )
+                          `>                                                                 (2.7)
+                                  dim0H X
+                                              ,                 if α = 0
+                              
+                              
+                                 ξ(Q − M0,ζ )
+                              
+
+We claim that a.s.
+                                                  dimγH X α,ζ ≤ `.                                       (2.8)
+Since dimγH (X ∩ Thα ) ≤ dimγH X α,ζ + ζ, once (2.8) is established we can let` decrease to the right
+side of (2.7) and then ζ → 0 to get that a.s. dimγH (X ∩ Thα ) ≤ ξ(Q−α)
+                                                                     1
+                                                                         max dim0H X − α2 /2, 0 , as
+required.
+     We will now prove (2.8). Since ` satisfies (2.7), we can choose x ∈ (dim0H X, ξ(Q − Mα,ζ )` +
+   2       2 )/2) when α 6= 0, or x ∈ (dim0 X, ξ(Q − M )`) when α = 0. By (1.11) and the
+(mα,ζ ∧ Mα,ζ                                  H             0,ζ
+definition of Euclidean Hausdorff dimension, for such a choice of x, the following is true: for each
+δ > 0, we can choose a covering of X by Euclidean balls {Bri (zi )}i∈N (depending on δ) which
+satisfies                                    X
+                                                 rix < δ.                                       (2.9)
+                                                      i∈N
+Since X is assumed to be deterministic, we can choose {Bri (zi )}i∈N in a deterministic manner. Let
+
+                                 I α,ζ := {i ∈ N : Bri (zi ) ∩ X α,ζ 6= ∅}.
+
+Then {Bri (zi )}i∈I α,ζ is a covering of X α,ζ . We will show that, for each ε > 0 and any covering
+{Bri (zi )}i∈N of X satisfying (2.9) with δ = ε2 ,
+                                                           !`   
+
+                               P
+                                   X
+                                            sup Dh (u, v) > ε < 2ε.                         (2.10)
+                                             u,v∈Bri (zi )
+                                 i∈I α,ζ
+
+We will then deduce (2.8) by applying the Borel-Cantelli lemma (recall that the balls Bri (zi ) depend
+on ε).
+   In order to bound the sum in (2.10), we will prove an upper bound for the expectation of each
+term in the sum truncated on a global regularity event of probability at least 1 − ε. This upper
+bound will yield (2.10) by Markov’s inequality. We now outline how we will derive this upper bound.
+
+   • We write each term of the sum in (2.10) as
+                                                                                !`
+                            e−ξh2ri (zi )       sup         Dh (u, v; B2ri (zi ))    × eξ`h2ri (zi ) .
+                                            u,v∈Bri (zi )
+
+
+   • We use Lemma 2.4 to bound the first factor in this product.
+
+
+                                                             13
+    • To handle the eξ`h2ri (zi ) term, we will use Lemma 2.2 to show that, since Bri (zi ) ∩ X α,ζ 6= ∅,
+      the circle average eξ`h2ri (zi ) is bounded from above by (2ri )−ξMα,ζ .
+
+    • Finally, when α =   6 0, we use the fact that for each fixed i ∈ N, the ball Bri (zi ) is unlikely to
+      intersect X α,ζ  at all, since — again, by Lemma 2.2 — if Bri (zi ) intersects X α,ζ then the circle
+                ξ`h2ri (zi )
+      average e              must deviate from its typical value. The probability that this is the case
+      can be bounded above using the Gaussian tail bound.
+   Having outlined our strategy for proving (2.10), we now proceed with the proof itself. By (2.9),
+we have ri < δ 1/x for each i ∈ N. Thus, by Lemma 2.2, if we choose δ sufficiently small, then it
+holds with probability at least 1 − ε that
+                                            h2ri (z)
+                                                        ∈ [mα,ζ , Mα,ζ ]                   ∀i ∈ I α,ζ .
+                                         log((2ri )−1 )
+By Markov’s inequality,
+                                                                !`        
+
+      P
+          X
+                   sup                  Dh (u, v; B2ri (zi ))         > ε
+                      u,v∈Bri (zi )
+            i∈I α,ζ
+                                                                                        !`                                       
+
+                                      E                                                      1
+                             X
+               < ε + ε−1                         sup          Dh (u, v; B2ri (zi ))                  h2r (z)
+                                                                                                                                  .     (2.11)
+                                  N
+                                                                                                        i        ∈[mα,ζ ,Mα,ζ ]
+                             i∈              u,v∈Bri (zi )                                        log((2ri )−1 )
+
+
+
+To bound the summand
+                                                                           !`                                          
+
+                          E              sup         Dh (u, v; B2ri (zi ))          1 h2ri (z)                                         (2.12)
+                                      u,v∈Bri (zi )                                                    ∈[mα,ζ ,Mα,ζ ]
+                                                                                       log(2ri )−1
+
+
+
+in the latter expression, we first decompose the summand into a product of expectations. The
+random variable h2ri (zi ) is independent from (h − h2ri (z))|B2ri (zi ) [DS11, Section 3.1]. By Axioms II
+and III, the internal metric
+
+                           e−ξh2ri (zi ) Dh (u, v; B2ri (zi )) = Dh−h2ri (zi ) (u, v; B2ri (zi ))
+
+is a.s. given by a measurable function of (h − h2ri (zi ))|B2ri (zi ) , so is also independent from h2ri (zi ).
+Thus, (2.12) equals
+                                                     ! "                     `                  #
+           E e   −ξh2ri (zi )
+                                       sup       Dh (u, v; B2ri (zi ))             E e`ξh2ri (zi ) 1 h2r (z)
+                                                                                                                 i
+                                 u,v∈Bri (zi )                                                                          ∈[mα,ζ ,Mα,ζ ]
+                                                                                                            log(2ri )−1
+
+
+
+We now treat each of the two expectations separately. On the one hand, Lemma 2.4 gives
+                                                          !                                     `
+                        E e−ξh2ri (zi )                sup      Dh (u, v; B2ri (zi ))                 ≤ rξQ`+oδ (1) ,
+                                                                                                             i                           (2.13)
+                                                 u,v∈Bri (zi )
+
+
+where here we recall that ri ≤ δ 1/x , so ori (1) ≤ oδ (1). On the other hand,
+        "                                          #                                              
+                                                                          h2ri (z)
+      E e  `ξh2ri (zi )
+                        1 h2ri (z)                   ≤ (2ri )−`ξMα,ζ P              ∈ [mα,ζ , Mα,ζ ;
+                                                                                                  ]                                      (2.14)
+                         log(2r )−1
+                                    ∈[mα,ζ ,Mα,ζ ]                      log(2ri )−1
+                                  i
+
+
+
+                                                                      14
+and, by the Gaussian tail bound,
+                                              
+                    h2ri (z)
+               P
+                                                          2     2
+
+                            −1
+                               ∈ [mα,ζ , Mα,ζ ] ≤ (2ri )(mα,ζ ∧Mα,ζ )/2    when α 6= 0.            (2.15)
+                  log(2ri )
+
+Combining (2.13), (2.14) and (2.15), we deduce that (2.12) is at most
+                                           2    2
+                          r`ξ(Q−Mα,ζ )+(mα,ζ ∧Mα,ζ )/2+oδ (1) , if α 6= 0
+                            i
+                           `ξ(Q−M0,ζ )+oδ (1)
+                           ri                  ,                 if α = 0
+
+which (in either case) is strictly less than rix by the choice of x. Thus, (2.11) is at most
+                                                      X
+                                             ε + ε−1      rix
+                                                      i∈   N
+for δ sufficiently small. By (2.9), this last quantity is at most 2ε provided δ ≤ ε2 . This proves (2.10).
+    We deduce (2.8) by setting ε = 2−k and applying the Borel-Cantelli lemma.
+
+2.3   Lower bound for quantum dimension
+In this subsection we prove the lower bound for dimγH X ∩ Thα in Theorem 1.5. In fact, we will prove
+the following stronger statement which does not require that X is independent from h.
+
+Proposition 2.5. Assume that we are in the setting of Theorem 1.5. Almost surely, for every
+Borel set X ⊂ U ,
+                                               dim0H (X ∩ Thα )
+                            dimγH (X ∩ Thα ) ≥                  .                    (2.16)
+                                                  ξ(Q − α)
+   The lower bound for dimγH (X∩Thα ) in Theorem 1.5 is an immediate consequence of Proposition 2.5
+and (1.11).
+   As in Section 2.2, it suffices to prove Proposition 2.5 only in the special case when h is a
+whole-plane GFF and X is contained in some deterministic bounded open subset U of C. The key
+ingredient for the proof of Proposition 2.5 is a uniform lower bound for the Dh -distance between
+two concentric Euclidean balls in terms of the circle average. The fact that this holds uniformly
+over all possible Euclidean balls is the reason why we do not need to require that X is independent
+from h in Proposition 2.5.
+
+Lemma 2.6. Let U ⊂ C be a bounded open set and let ζ > 0. It holds with probability tending to 1
+as ε → 0 that
+
+               Dh ∂Br (z), ∂Br/2 (z) ≥ rξQ+ζ eξhr (z) , ∀z ∈ U, ∀r ∈ (0, ε].
+                                    
+                                                                                          (2.17)
+
+   To prove Lemma 2.6, we will use the following lower bound for the Dh -distance between two
+concentric Euclidean balls that follows directly from [DFG+ 19, Proposition 3.1], together with a
+union bound argument.
+
+Lemma 2.7. For each ζ > 0 and each z ∈ C, it holds with superpolynomially high probability as
+r → 0 (i.e., with probability 1 − Or (r−p ) for every p > 0), at a rate which depends on ζ but not on
+z, that
+                              Dh ∂B7r/8 (z), ∂B5r/8 (z) ≥ rξQ+ζ eξhr (z) .
+                                                        
+                                                                                               (2.18)
+
+
+                                                    15
+Proof. The estimate for z = 0 is an application of [DFG+ 19, Proposition 3.1] with cr = rξQ ,
+A = r−ζ , K1 = ∂B7/8 (0), and K2 = ∂B5/8 (0). The estimate for general z ∈ C then follows from
+the translation invariance of the law of h (modulo additive constant) and Axiom IV.
+
+Proof of Lemma 2.6. By Lemma 2.7 and a union bound, it holds with superpolynomially high
+probability as r → 0 that
+                Dh ∂B7r/8 (z), ∂B5r/8 (z) ≥ rξQ+ζ/2 eξhr (z) , ∀z ∈ B1 (U ) ∩ (r2 Z2 ).
+                                         
+                                                                                        (2.19)
+Setting r = 1/n and taking a union bound over all n ∈ N with n ≥ (2ε)−1 shows that with
+superpolynomially high probability as ε → 0,
+                                                                                
+                                                                             1 2
+                                      −(ξQ+ζ/2) ξh1/n (z)
+                                                                                Z , ∀n ≥ (2ε)−1 .
+                                 
+    Dh ∂B7/(8n) (z), ∂B5/(8n) (z) ≥ n          e          , ∀z ∈ B1 (U ) ∩
+                                                                             n2
+                                                                                             (2.20)
+By a standard circle average continuity estimate (see, e.g., [GHM15, Lemma 3.13], which itself
+follows from [HMP10, Proposition 2.1]), it holds with probability tending to 1 as ε → 0 that
+                           |(z, r) − (z 0 , r0 )|99/200
+ |hr (z) − hr0 (z 0 )| ≤                                ,    ∀z, z 0 ∈ U,      ∀r, r0 ∈ (0, ε] with r/r0 ∈ [1/2, 2]. (2.21)
+                                     r1/2
+    Henceforth assume that (2.20) and (2.21) both hold, which happens with probability tending to
+1 as ε → 0. If ε is sufficiently small, then for each r ∈ (0, ε] and each z ∈ U we can find n ∈ N such
+that |1/n − r| ≤ 4r and z ∈ B1 (U ) ∩ n2 Z such that |z − z 0 | ≤ 4r2 . By (2.21) with r0 = 1/n,
+                     2       0              1 2
+                                                 
+
+                                                                     (8r2 )99/200
+                                    |hr (z) − h1/n (z 0 )| ≤                      ≤ Cr49/100 ,                                (2.22)
+                                                                        r1/2
+where C is a universal constant. By our choice of z 0 , if ε is sufficiently small then B7/(8n) (z 0 ) \
+B5/(8n) (z 0 ) ⊂ Br (z) \ Br/2 (z). By (2.20) with z 0 in place of z, followed by (2.22), we obtain
+                                                                                           0
+        Dh ∂Br (z), ∂Br/2 (z) ≥ Dh ∂B7/(8n) (z 0 ), ∂B5/(8n) (z 0 ) ≥ n−(ξQ+ζ/2) eξh1/n (z )
+                                                                   
+                                                                                                        49/100
+                                                                                     ≥ 2rξQ+ζ/2 e−Cξr            eξhr (z) ,
+
+which is at least rξQ+ζ eξhr (z) provided ε (and hence also r) is made to be sufficiently small.
+
+Proof of Theorem 1.5, lower bound. As noted above, we can assume without loss of generality that
+h is a whole-plane GFF and we can restrict attention to Borel sets X which are contained in some
+deterministic bounded open subset U of C. Let ζ > 0 be a small parameter which we will eventually
+send to zero, and for each Borel set X ⊂ U define X α,ζ as in Lemma 2.1.
+    We claim that with  mα,ζ as in (2.3), it is a.s. the case that for every Borel set X ⊂ U and every
+` ∈ dimγH X α,ζ , dγ ,
+                    
+
+                                 (ξ(Q − mα,ζ ) + ζ)` ≥ dim0H X α,ζ .                            (2.23)
+Once (2.23) is established, we send ` → dimγH X α,ζ and then send ζ → 0 and recall that dim0H X α,ζ ≥
+dim0H (X ∩ Thα ) − ζ to obtain (2.16).
+    We will now prove (2.23). For re > 0 and z ∈ C, write B   ere(z) for the Dh -metric ball of radius
+re centered at z. By  the definition of quantum dimension, for any Borel set X ⊂ U and any
+` ∈ dimγH X α,ζ , dγ the following is true: for each δ > 0, we can choose a covering of X α,ζ by
+Dh -metric balls {Bere (zi )}i∈N whose Dh -radii satisfy
+                      i
+                                               X
+                                                   rei` < δ.                                    (2.24)
+                                                            i∈   N
+                                                                     16
+For each i ∈ N, define the Euclidean radius
+                                           ri :=       sup        |u − zi |.                     (2.25)
+                                                    u∈B
+                                                      ere (zi )
+                                                         i
+
+We will show that it is a.s. the case that, for each ε > 0 and each Borel set X ⊂ U , there exists
+δ = δ(ε, X) > 0 such that for any covering {Bere (zi )}i∈N of X α,ζ by quantum balls satisfying (2.24),
+                                                i
+                                      X (ξ(Q−mα,ζ )−ζ)`
+                                          ri                < ε.                                 (2.26)
+                                          i∈ N
+We will then send ε → 0 to obtain (2.23).
+   Roughly speaking, our strategy for proving (2.26) is as follows. By the definition (2.25) of ri ,
+                                                               ∀i ∈ N.
+                                                        
+                            Dh ∂Bri (zi ), ∂Bri /2 (zi ) ≤ rei                               (2.27)
+Moreover, Lemma 2.6 allows us to bound from below the quantum distances Dh (Bri (z), Bri /2 (z))
+for i ∈ N in terms of ri and hri (zi ). Finally, to convert this bound to an upper bound on ri in terms
+of rei , we use Lemma 2.2 to lower-bound hri (zi ). The application of Lemma 2.2 is slightly more
+subtle here than in the proof of the upper bound in the previous subsection, since here we know a
+priori that the centers zi for i ∈ N are close to points in X α,ζ in the Dh metric, not in the Euclidean
+metric. This is not a problem, however, since the Euclidean metric is a.s. locally bi-Hölder with
+respect to Dh [DFG+ 19, Theorem 1.7], so pairs of points which are close w.r.t. Dh are also close
+w.r.t. the Euclidean metric, in a sense which is sufficiently strong for our purposes.
+     Having described our strategy for proving (2.26), we now proceed with the proof itself. By (2.24),
+we have rei < δ 1/` for each i ∈ N. As noted in Remark 1.9, [DFG+ 19, Theorem 1.7] asserts that
+the identity map from (U, Dh ) to U , equipped with the Euclidean metric is a.s. locally Hölder
+continuous with any exponent χ < ξ −1 (Q + 2)−1 . Thus, if we fix such a χ, then a.s. for each δ > 0
+smaller than some threshold independent of which set X we consider,
+                                        ri < reiχ < δ χ/`              ∀i ∈ N.
+By Lemma 2.2, this implies that a.s. for each δ > 0 smaller than some threshold (that may depend
+on X),
+                                    hri (z)
+                                            ≥ mα,ζ     ∀i ∈ N.                             (2.28)
+                                   log ri−1
+By Lemma 2.6, it is a.s. the case that for each small enough δ > 0,
+                       Dh ∂Bri (z), ∂Bri /2 (z) ≥ riξQ+ζ eξhri (zi ) ∀i ∈ N.
+                                               
+
+Applying (2.27), we deduce that it is a.s. the case that for each small enough δ > 0,
+
+                                      rei ≥ riξQ+ζ eξhri (zi )          ∀i ∈ N.
+By (2.28), this implies that a.s. for each small enough δ > 0,
+
+                                                                                  ∀i ∈ N
+                             ξQ+ζ−ξmα,ζ
+                            ri                 ≤ riξQ+ζ eξhri (zi ) ≤ rei
+and therefore                    X (ξ(Q−mα,ζ )+ζ)` X
+                                  ri              ≤  rei` < δ < ε.
+                                  N
+                                 i∈                               i∈N
+This proves (2.26). Sending ε → 0 now gives (2.23), which, as explained above, concludes the
+proof.
+
+                                                         17
+3    Proof of the KPZ formula for sets independent from h
+In this section we will prove Theorem 1.4. As in Section 2.2, we can assume without loss of generality
+that X is bounded and deterministic and that h is a whole-plane GFF normalized so that h1 (0) = 0.
+The proof of the upper bound for dim0H X is an immediate consequence of the lower bound on
+dimγH X ∩ Thα in Theorem 1.5 proved in Section 2.3:
+Proof of Theorem 1.4,qupper bound. The lower bound on dimγH (X ∩ Thα ) in Theorem 1.5 is maxi-
+mized when α = Q −           Q2 − 2 dim0H X, in which case we have
+                                                                    
+                                                 1
+                                                        q
+                                  γ        α                2      0
+                               dimH (X ∩ Th ) ≥     Q − Q − 2 dimH X .                                                   (3.1)
+                                                 ξ
+Since dimγH (X ∩ Thα ) ≤ dimγH X, this gives the desired upper bound for dim0H X.
+    To prove the lower bound for dim0H X, we begin by eliminating the e−ξh2r (z) term in the bound
+of Lemma 2.4 to obtain a bound on moments of the quantum diameter of a Euclidean ball.
+Lemma 3.1. Let p ∈ 0, 4dγ /γ 2 . For each compact set K ⊂ C, each z ∈ K,
+                                
+                      "                   !p #
+                        E
+                                                                                 2 2
+                                   sup        Dh (u, v)             ≤ rξQp−ξ p /2+or (1)          as r → 0,              (3.2)
+                                 u,v∈Br (z)
+
+with the rate of the or (1) depending only on p and K.
+Proof. For z ∈ C, the random variable h1 (z)−h2r (z) is centered Gaussian with variance log ε−1 −log 2
+and is independent from (h − h2r (z))|B2r (z) [DS11, Section 3.1]. By Axioms II and III, the internal
+metric
+                         e−ξh2r (z) Dh (u, v; B2r (z)) = Dh−h2r (z) (u, v; B2r (z))
+is a.s. determined by (h − h2r (z))|B2r (z) , so is also independent from h1 (z) − h2r (z).
+    By Lemma 2.4 together with the formula E[eZ ] = eVar(Z)/2 for a Gaussian random variable Z,
+                 "                                         !p #
+                E      e−ξh1 (z)      sup       Dh (u, v; B2r (0))
+                                   u,v∈Br (z)
+                                                            "                                                    !p #
+                             h                      i
+                       = E eξp(h2r (z)−h1 (z)) E                e−ξh2r (z)        sup        Dh (u, v; B2r (0))
+                                                                                u,v∈Br (z)
+                                 2 2
+                                       
+                       = Or rξQp−ξ p /2 .                                                                                (3.3)
+
+    Since Dh (u, v; B2r (0)) ≥ Dh (u, v), (3.3) implies (3.2) but with an extra factor e−ξh1 (z) inside
+the expectation. To get rid of this factor, we observe that h1 (z) is centered Gaussian with variance
+bounded above by a constant depending only on K. By Hölder’s inequality and (3.3), for any q > 1
+such that qp < 4dγ /γ 2 ,
+              "                              !p #
+            E         sup        Dh (u, v; B2r (0))
+                    u,v∈Br (z)
+                                                          "                                                   !qp #1/q
+                         h                     i1−1/q
+                    ≤E e     ξqh1 (z)/(q−1)
+                                                        E       e   −ξh1 (z)
+                                                                                 sup        Dh (u, v; B2r (0))
+                                                                               u,v∈Br (z)
+                              2 2
+                                     
+                    = Or rξQp−ξ p q/2 .                                                                                  (3.4)
+
+
+                                                                     18
+Since q can be made arbitrarily close to 1, we can now send q → 1 at a sufficiently slow rate as
+r → 0 to get (3.2) (note that Dh (u, v) ≤ Dh (u, v; B2r (z))).
+Proof of Theorem 1.4, lower bound. Proving the lower bound on dim0H X in (1.9) is equivalent to
+showing that, if ` ∈ [0, dγ ] satisfies ξQ` − ξ 2 `2 /2 > dim0H  X, then ` ≥ dimγH X almost surely.
+    Fix such an `, and let x ∈ dim0H X, ξQ` − ξ 2 `2 /2 . By definition of (Euclidean) Hausdorff
+                                                               
+
+dimension, for each ε > 0, we can choose a collection {zi }i∈N of P     points of X and radii ri > 0 such
+that the Euclidean balls {Bri (zi )}i∈N cover X and the ri satisfy i∈N rix < ε. Since X is assumed
+to be bounded and deterministic, we can apply Lemma 3.1 with p = ` to get that, if ε ≥ maxi∈N rix
+is sufficiently small, then
+                                             !` 
+                                                        X ξQ`−ξ2 `2 /2+o (1) X
+                 E
+                     X
+                              sup Dh (u, v)  ≤             ri           ε
+                                                                             ≤     rix < ε.
+                    i∈   N u,v∈Bri (zi )               i∈  N                      i∈   N
+By Markov’s inequality, this implies that for small enough ε,
+                                                    !`      
+                                                         √     √
+                         P
+                             X
+                                     sup Dh (u, v) ≤ ε ≥ 1 − ε.
+                                  i∈N u,v∈Bri (zi )
+Setting ε = 2−n and applying the Borel-Cantelli lemma now shows that a.s. ` ≥ dimγH X, as
+desired.
+
+
+4     Proof of the worst-case KPZ formula
+We will now prove Theorem 1.8. As in previous subsections, we may assume that U = C and h a
+whole-plane GFF normalized to have h1 (0) = 0; and we may restrict attention to fractals which
+are contained in some deterministic compact set (we can no longer assume that X is deterministic,
+though, since now X is not required to be independent from h). In fact, due to the translation
+invariance of the law of h, modulo additive constant, and Axioms III and IV, we can assume without
+loss of generality that this compact set is [0, 1]2 . This will be convenient since we are going to work
+with dyadic squares. Throughout this section, we will denote the side length of a Euclidean square
+S by |S|.
+
+4.1   Upper bound for quantum dimension
+For n ∈ N, we let Dn be the set of 2−n × 2−n squares contained in [0, 1]2 with corners in 2−n Z2 .
+The idea of the proof of (1.14) is as follows. We will consider a Borel set X ⊂ [0, 1]2 , a number
+x > dim0H X, and a number ` greater                                        P X by a collection S of
+                                       than the right side of (1.14). We cover
+small dyadic squares for which S∈S |S|x ≤ 1, and we seek to show that S∈S (supu,v∈S Dh (u, v))`
+                                P
+is small. To do this, we will consider the “worst-case scenario” where for each large enough n, the
+squares in S ∩ Dn are the b2xn c squares of Dn with the largest Dh -diameters. Lemma 4.1 just below
+will allow us to show that the sum of the Dh -diameters of these b2xn c largest squares is bounded
+above by a positive power of 2−n . Summing over all n ∈ N will then give the desired bound for
+dimγH X.
+Lemma 4.1. For each s ∈ (0, ξQ) and each ζ ∈ (0, 1), there exists α = α(s, ζ) > 0 such that for
+each n ∈ N, it holds with probability at least 1 − On (2−αn ) that
+                                                                     
+                                                                   2
+                       (                                 )
+                                                                         (ξQ−s)
+                                                                    2−            +ζ n
+                                                                           2ξ2
+                         # S ∈ Dn : sup Dh (u, v) > 2−sn       ≤2                          .       (4.1)
+                                           u,v∈S
+
+
+                                                      19
+In particular, if s < ξ(Q − 2), then there exists α0 = α0 (s) > 0 such that with probability at least
+            0
+1 − On (2−α n ), the set in (4.1) is empty.
+
+Proof. By [DFG+ 19, Lemma 3.19] (applied with r = 1 and K = [0, 1]2 ), for each fixed S ∈ Dn ,
+                                                                 
+                                                          2
+                        "                     #
+                                                                      (ξQ−s)
+                                                                 −             −on (1) n
+                           P sup Dh (u, v) > 2−sn ≤ 2                   2ξ2
+                                                                                            .            (4.2)
+                              u,v∈S
+
+
+The estimate (4.1) follows from this and Markov’s inequality. The last statement follows since if
+s < ξ(Q − 2), then the right side of (4.1) is less than 1 for a small enough choice of ζ (depending
+only on s and γ).
+
+Proof of (1.14). Step 1: setup. Fix a small parameter ζ ∈ (0, 1) (which we will eventually send to
+zero) and a partition of [ξ(Q − 2) − ζ, ξQ] with partition points
+
+                 ξ(Q − 2) − ζ = s0 < · · · < sK = ξQ with                max (sk − sk−1 ) ≤ ζ.           (4.3)
+                                                                        k=1,...,K
+
+We can arrange that the sk ’s depend only on ζ. Throughout the proof, oζ (1) denotes a deterministic
+quantity which depends only on ζ and which converges to zero as ζ → 0.
+   We partition the set of dyadic squares Dn according to their quantum diameters by defining
+             (                                          )
+                                                          , ∀n ∈ N, ∀k = 1, . . . , K.
+                                           −s n −s n 
+     Dn,k := S ∈ Dn : sup Dh (u, v) ∈ 2 k , 2 k−1                                             (4.4)
+                           u,v∈S
+
+We also define                            (                                             )
+                                                                                −sK n
+                           Dn,K+1 :=      S ∈ Dn : sup Dh (u, v) < 2                    .                (4.5)
+                                                       u,v∈S
+
+   By Lemma 4.1, it holds except on an event of probability decaying like some ζ-dependent positive
+power of 2−n that
+                                                                          
+                 K+1                                          (ξQ−sk )2
+                 [                                         2−     2     +ζ  n
+                                                                 2ξ
+                       Dn,k = Dn    and       #Dn,k ≤ 2                         ,   ∀k = 1, . . . , K.   (4.6)
+                 k=1
+
+By the Borel-Cantelli lemma, a.s. (4.6) holds for each sufficiently large n ∈ N. Henceforth assume
+that this is the case. The rest of the argument is purely deterministic.
+Step 2: reducing to a bound for sums over squares. Let X ⊂ [0, 1]2 be a (possibly random) Borel set.
+If dim0H X ≥ 2 − γ 2 /2, then the right side of (1.14) is equal to dγ . Hence
+                                                                           we can assume without
+loss of generality that dim0H X < 2 − γ 2 /2. Let x ∈ dim0H X, 2 − γ 2 /2 and let
+                                                        x
+                                              `>        √      .                                        (4.7)
+                                                   ξ Q − 4 − 2x
+
+We will show that dimγH X ≤ `. Since x can be made as close as we like to dim0H X and ` can be
+made as close as we like to the right side of (4.7), this will imply (1.14).
+     For each n0 ∈ N, there exists a countable collection S = S(n0 ) of dyadic squares contained in
+[0, 1]2 such that             [        X
+                        X⊂        S,      |S|x ≤ 1, and max |S| ≤ 2−n0 .                      (4.8)
+                                                                       S∈S
+                              S∈S         S∈S
+
+
+                                                       20
+We assume that n0 is large enough that (4.6) holds for each n ≥ n0 . We will show that
+                                              !`
+                            X
+                                 sup Dh (u, v) → 0, as n0 → ∞,                                     (4.9)
+                                   S∈S   u,v∈S
+
+which will imply that dimγH X ≤ `, as required.
+Step
+P∞ 3: −xnbound for the “worst-case” collection of squares. To prove (4.9), we first observe that
+  n=n0 2    #(S ∩ Dn ) ≤ 1, which implies that
+                                         #(S ∩ Dn ) ≤ 2xn ,    ∀n ≥ n0 .                         (4.10)
+By (4.10), the largest possible value of the sum (4.9) occurs when for each n ≥ n0 , the set S ∩ Dn
+consists of the b2xn c squares of Dn with the largest Dh -diameters.
+    We will now upper-bound the sum of the `th powers of the b2xn c largest Dh -diameters of squares
+in Dn . Recalling the exponent appearing on the right side of (4.6), let k(x) be the smallest integer
+in [0, K] for which
+                    (ξQ − sk(x) )2                                           √      
+              2−                   + ζ > x,        so that   sk(x) = ξ Q −    4 − 2x + oζ (1).   (4.11)
+                        2ξ 2
+Since x < 2, we have sk(x) < ξQ (and hence k(x) < K) provided ζ ∈ (0, 1) is chosen to be sufficiently
+small. By (4.6), each of the b2xn c squares in Dn with the largest Dh -diameters belongs to Dn,k for
+some k ≤ k(x). Using (4.6) in the second inequality, we thus have
+                              !` k(x)                      k(x)
+                                                                  
+                                                                          2
+                                                                                      
+         X                           X                     X 2− (ξQ−s2k ) −`sk +oζ (1) n
+                                          −`sk−1 n                   2ξ
+                 sup Dh (u, v) ≤        2          #Dn,k ≤      2                        .     (4.12)
+       S∈S∩Dn      u,v∈S                  k=1                    k=1
+
+
+Step 4: bounding the right side of (4.12). We want to argue that the right side of (4.12) is dominated
+by the summand for k = k(x). To make sure that this is the case we need to be careful about our
+choice of parameters. The function
+                                                       (ξQ − s)2
+                                            s 7→ 2 −             − `s
+                                                          2ξ 2
+attains a unique maximum value at s = ξ(Q − `ξ), and is increasing for values of s smaller than
+this maximum. Since we have assumed that x < 2 − γ 2 /2, if ` is chosen to be sufficiently close to
+the right side of (4.7) then          √      
+                               ξ Q − 4 − 2x < ξ(Q − `ξ).
+By (4.11), this means that sk(x) < ξ(Q − `ξ) for each small enough choice of ζ > 0. For such a
+choice of ζ, the right side of (4.12) is bounded above by a ζ-dependent constant times the summand
+for k = k(x). By applying (4.12) and then (4.11), we obtain
+                                       !`
+                                                                         √
+                         sup D (u, v) ≤ 2(x−`sk(x) +oζ (1))n = 2(x−`ξ(Q− 4−2x)+oζ (1))n .
+                X
+                                   h                                                          (4.13)
+             S∈S∩Dn        u,v∈S
+
+By (4.7), the power of 2n on the right side of (4.13) is negative for a small enough choice of ζ. Hence
+we can sum (4.13) over all n ≥ n0 and use (4.7) to get
+                                !`       ∞             √
+                                            2(x−`ξ(Q− 4−2x)+oζ (1))n → 0, as n → ∞.
+             X                          X
+                   sup D (u, v) ≤
+                              h                                                        0          (4.14)
+             S∈S    u,v∈S                   n=n0
+
+Therefore, (4.9) holds.
+
+                                                        21
+4.2    Upper bound for Euclidean dimension
+The proof of (1.15) is very similar to the proof of (1.14) in the preceding subsection. We will
+define for each m ∈ N a collection Rm of dyadic squares in [0, 1]2 which all have “γ-LQG size”
+approximately 2−m in an appropriate sense (but random Euclidean sizes), which will play the same
+role as Dn in the proof of (1.14).
+    To prove (1.15), we will consider a Borel set X ⊂ [0, 1]2 , a number ` > dimγH X, and a number
+x
+Pgreater than the right side   of (1.15). We will cover X by a collection A of small sets for which
+                           `
+   A∈A (supu,v∈A Dh (u, v)) ≤ 1. The definition of Rm (see in particular Lemma 4.2) will allow us
+to find for each A ∈ A whose quantum diameter is in [2−m−1 , 2−m ] a square SA ∈ Rm whose side
+lengthPis comparable  to the Euclidean diameter of A. We will then set S = {SA : A ∈ A} and show
+                x
+that S∈S |S| is small. To do this, we will consider the “worst-case scenario” where for each large
+enough m, the squares in S ∩ Rm are the b2`m+1 c squares of Rm with the largest Euclidean side
+lengths. Lemma 4.3 just below will allow us to show that the sum of the Dh -diameters of these
+b2`m+1 c largest squares is bounded above by a positive power of 2−m , and we will conclude by
+summing over m.
+    We now define our random dyadic tiling. For a dyadic square S, we write S 0 for its dyadic
+parent, i.e., the unique dyadic square of side length 2|S| which contains S. For m ∈ N, we define
+the dyadic tiling Rm of [0, 1]2 to be the set of dyadic squares S ⊂ [0, 1]2 such that
+                      Dh S, ∂B|S| (S) ≤ 2−m and Dh S 0 , ∂B|S 0 | (S 0 ) > 2−m .
+                                                                       
+                                                                                              (4.15)
+Then Rm is a tiling of [0, 1]2 , i.e., the squares in Rm cover [0, 1]2 and intersect only along their
+boundaries. The reason for our particular definition of Rm is to make the following lemma true.
+Lemma 4.2. If S ∈ Rm and A ⊂ C is a set of Dh -diameter at most 2−m which intersects S, then
+A ⊂ B4|S| (S).
+Proof. The set A must intersect S 0 , so since Dh S 0 , C \ B|S 0 | (S 0 ) = Dh S 0 , ∂B|S 0 | (S 0 ) > 2−m we
+                                                                                                    
+
+must have A ⊂ B|S 0 | (S 0 ) ⊂ B4|S| (S).
+
+Lemma 4.3. For each t ∈ (0, 1/(ξQ)) and each ζ ∈ (0, 1), there exists α = α(t, ζ) > 0 such that
+for each m ∈ N, it holds with probability at least 1 − Om (2−αm ) that
+                                                                             
+                                                                  (1−tξQ)2
+                                                              2t−     2    +ζ   m
+                            # S ∈ Rm : |S| > 2−tm ≤ 2
+                                                                   2ξ t
+                                                                                      .                (4.16)
+In particular, if t < ξ −1 (Q + 2)−1 , then there exists α0 = α0 (s) > 0 such that for each m ∈ N, it
+holds with probability at least 1 − Om (2−αm ) that the set in (4.16) is empty.
+Proof. The same proof as in [DFG+ 19, Lemma 3.21] (applied with r = 1, ε = 2−btmc , and s = 1/t)
+shows that for S ∈ Dbtmc ,
+                                                                                         
+                                                                         (1−tξQ)2
+                                                                     −m           +o   (1)
+                  P[S ∈ Rm ] ≤ P Dh S, ∂B|S| (S) ≤ 2                         2       m
+                                                            −m
+                                                                            2ξ t
+                                                                   ≤2                         .        (4.17)
+Using (4.17) and Axiom IV, it is easily seen that (4.17) still holds if n ∈ [0, tm]Z and S ∈ Dn .
+Summing (4.17) over all n = 0, . . . , btmc and all S ∈ Dn gives
+                                                                                         
+                                                         (1−tξQ)           2
+                                                     2t−         +om (1) m
+                        E # S ∈ Rm : |S| > 2−tm            2ξ2 t
+                                              
+                                                  ≤2                       .                           (4.18)
+The bound (4.16) follows from this and Markov’s inequality. The last statement follows since if
+t < ξ −1 (Q + 2)−1 , then the exponent on the right side of (4.16) is negative for a small enough choice
+of ζ (depending on t).
+
+                                                     22
+Proof of (1.15). Step 1: setup. Fix a small parameter ζ ∈ (0, 1) (which we will eventually send to
+zero) and a partition of [ξ −1 (Q + 2)−1 − ζ, 1/(ξQ)]
+
+        ξ −1 (Q + 2)−1 − ζ = t0 < · · · < tK = 1/(ξQ)            with       max (tk − tk−1 ) ≤ ζ.              (4.19)
+                                                                          k=1,...,K
+
+We can arrange that the tk ’s depend only on ζ. Throughout the proof, oζ (1) denotes a deterministic
+quantity which depends only on ζ and γ and which converges to zero as ζ → 0.
+   For m ∈ N, define the random dyadic tiling Rm as in (4.15). We partition the set of dyadic
+squares in Rm according to their quantum diameters by defining
+
+            Rm,k := S ∈ Rm : |S| ∈ 2−tk m , 2−tk−1 m , ∀m ∈ N, ∀k = 1, . . . , K.
+                                                    
+                                                                                             (4.20)
+
+We also define
+                                Rm,K+1 := S ∈ Rm : |S| < 2−tK m .
+                                         
+
+   By Lemma 4.1, it holds except on an event of probability decaying like some ζ-dependent positive
+power of 2−m that
+                                                                                
+             K+1                                                 (1−tk ξQ)2
+             [                                           2tk −              +ζ    m
+                                                                   2ξ2 tk
+                   Rm,k = Rm     and    #Rm,k ≤ 2                                     ,   ∀k = 1, . . . , K.   (4.21)
+             k=1
+
+By the Borel-Cantelli lemma, it is a.s. the case that (4.21) holds for each sufficiently large m ∈ N.
+Henceforth assume that this is the case. The rest of the argument is purely deterministic.
+Step 2: reducing to a bound for sums over squares. Let X ⊂ [0, 1]2 be a (possibly random) Borel
+set. We can assume without loss of generality that dimγH X < 2/(ξQ), for otherwise the right side
+of (1.15) equals 2, so (1.15) holds vacuously. Let ` ∈ dimγH X, 2/(ξQ) and let x ∈ (0, 2) be chosen
+so that                                          p                
+                                x > `ξ Q − `ξ + 4 − 2Q`ξ + `2 ξ 2 .                           (4.22)
+
+We will show that dim0H X ≤ x. Since ` can be made arbitrarily close to dim0H X and x ∈ (0, 2) was
+chosen arbitrarily subject to the constraint (4.22), this implies (1.15).
+     For each m0 ∈ N, there exists a countable collection A = A(m0 ) of Borel sets A which intersect
+[0, 1]2 (which we can take to be Dh -metric balls) such that
+                                             !`
+             [          X
+       X⊂          A,         sup Dh (u, v)       ≤ 1,     and        sup sup Dh (u, v) ≤ 2−m0 .               (4.23)
+             A∈A        A∈A   u,v∈A                                   A∈A u,v∈A
+
+
+We assume that m0 is large enough that (4.21) holds for each m ≥ m0 .
+   For each A ∈ A, let mA ≥ m0 be chosen so that 2−mA −1 ≤ supu,v∈A Dh (u, v) ≤ 2−mA and let
+SA ∈ RmA be chosen so that A ∩ SA 6= ∅. By Lemma 4.2, A ⊂ B4|SA | (SA ). Let
+
+                                            S := {SA : A ∈ A}.
+
+Then the Euclidean neighborhoods B4|S| (S) for S ∈ S cover X. The Euclidean diameter of each of
+these neighborhoods is at most a universal constant times |S|. We claim that if ζ is chosen to be
+sufficiently small (depending on ` and x), then
+                                    X
+                                       |S|x → 0, as m0 → ∞.                                (4.24)
+                                      S∈S
+
+
+                                                     23
+This will imply that dim0H X ≤ x.
+Step 3: bound for the “worst-case” collection of squares. By the above definition of S, if S ∈ S ∩ Rm
+for some m ≥ m0 then S = SA for some A ∈ A with 2−mA −1 ≤ supu,v∈A Dh (u, v) ≤ 2−mA .
+By (4.23),
+                        ∞
+                                                                       !`
+                       X                            X
+                              −`m−1
+                            2       #(S ∩ Rm ) ≤          sup Dh (u, v) ≤ 1.
+                          m=m0                                   A∈A          u,v∈A
+
+Therefore,
+                                           #(S ∩ Rm ) ≤ 2`m+1 ,                ∀m ≥ m0 .                                   (4.25)
+By (4.25), the largest possible value of the sum (4.24) occurs when for each m ≥ m0 , the set S ∩ Rm
+consists of the b2`m+1 c squares of Rm with the largest Euclidean side lengths.
+   We will now upper-bound the sum of the xth powers of the b2`m+1 c largest side lengths of
+squares in Rm . To this end, let k(`) be the smallest integer in [0, K] for which
+
+            (1 − tk(`) ξQ)2                                                   1
+ 2tk(`) −                   + ζ > `,         so that       tk(`) =                             + oζ (1). (4.26)
+               2ξ 2 tk(`)
+                                                                            p
+                                                                  ξ Q − `ξ + 4 − 2`ξQ + `2 ξ 2
+
+Since ` < 2/(ξQ), we have tk(`) < 1/(ξQ) for each small enough ζ ∈ (0, 1). By (4.21), the b2`m+1 c
+squares in Rm with the largest side lengths each belong to Rm,k for some k ≤ k(`). Therefore, we
+can apply (4.21) to obtain
+                                                                                                                 
+                                    k(`)                             k(`)                   (1−tk ξQ)2
+                    X               X                                X              2tk −              −xtk +oζ (1)m
+                                                                                              2ξ2 tk
+                           |S|x ≤           2−xtk−1 m #Rm,k ≤                  2                                       .   (4.27)
+                 S∈S∩Rm             k=1                              k=1
+
+
+
+Step 4: bounding the right side of (4.27). We want to argue that the right side of (4.12) is dominated
+by the summand for k = k(`). Indeed, the function
+
+                                                             (1 − tξQ)2
+                                                 t 7→ 2t −              − xt
+                                                                2ξ 2 t
+
+is increasing on (0, 1/(ξQ)). Hence, for small enough ζ, the right side of (4.12) is bounded above by
+a ζ-dependent constant times the summand for k = k(`). By applying (4.27) and then (4.26), we
+obtain                                                                                     !
+                                                         `−        √ x             +o ζ (1) m
+                                                            ξ(Q−`ξ+ 4−2`ξQ+`2 ξ2 )
+                         |S|x ≤ 2(`−xtk(`) +oζ (1))m ≤ 2
+                   X
+                                                                                              . (4.28)
+                  S∈S∩Rm
+
+By our choice of x in (4.22), the power of 2m on the right side of (4.28) is negative for each small
+enough ζ ∈ (0, 1). Hence for small enough ζ we can sum (4.13) over all m ≥ m0 and apply (4.22) to
+get                                                          !
+                                ∞           `−         √ x                    +oζ (1) m
+                                                 (         4−2`ξQ+`2 ξ2   )
+                 X              X
+                       |S|x ≤
+                                                 ξ Q−`ξ+
+                                       2                                                     → 0,      as m0 → ∞.          (4.29)
+                 S∈S            m=m0
+
+Therefore, (4.24) holds.
+
+
+
+
+                                                               24
+References
+[Ang19] M. Ang. Comparison of discrete and continuum Liouville first passage percolation. ArXiv
+        e-prints, Apr 2019, 1904.09285.
+
+[Aru15] J. Aru. KPZ relation does not hold for the level lines and SLEκ flow lines of the Gaussian
+        free field. Probab. Theory Related Fields, 163(3-4):465–526, 2015, 1312.1324. MR3418748
+
+[AS03]   O. Angel and O. Schramm. Uniform infinite planar triangulations. Comm. Math. Phys.,
+         241(2-3):191–213, 2003. MR2013797 (2005b:60021)
+
+[Ber]    N. Berestycki. Introduction to the Gaussian Free Field and Liouville Quantum Grav-
+         ity. Available at https://homepage.univie.ac.at/nathanael.berestycki/articles.
+         html.
+
+[Bet15] J. Bettinelli. Scaling limit of random planar quadrangulations with a boundary. Ann. Inst.
+        Henri Poincaré Probab. Stat., 51(2):432–477, 2015, 1111.7227. MR3335010
+
+[BGRV16] N. Berestycki, C. Garban, R. Rhodes, and V. Vargas. KPZ formula derived from Liouville
+       heat kernel. J. Lond. Math. Soc. (2), 94(1):186–208, 2016, 1406.7280. MR3532169
+
+[BJRV13] J. Barral, X. Jin, R. Rhodes, and V. Vargas. Gaussian multiplicative chaos and KPZ
+        duality. Comm. Math. Phys., 323(2):451–485, 2013, 1202.5296. MR3096527
+
+[BS09]   I. Benjamini and O. Schramm. KPZ in one dimensional random geometry of multiplicative
+         cascades. Comm. Math. Phys., 289(2):653–662, 2009, 0806.1347. MR2506765 (2010c:60151)
+
+[Che17] L. Chen. Basic properties of the infinite critical-FK random map. Ann. Inst. Henri
+        Poincaré D, 4(3):245–271, 2017, 1502.01013. MR3713017
+
+[DDDF19] J. Ding, J. Dubédat, A. Dunlap, and H. Falconet. Tightness of Liouville first passage
+       percolation for γ ∈ (0, 2). ArXiv e-prints, Apr 2019, 1904.08021.
+
+[DFG+ 19] J. Dubédat, H. Falconet, E. Gwynne, J. Pfeffer, and X. Sun. Weak LQG metrics and
+        Liouville first passage percolation. ArXiv e-prints, May 2019, 1905.00380.
+
+[DG16] J. Ding and S. Goswami. Upper bounds on Liouville first passage percolation and
+       Watabiki’s prediction. Communications in Pure and Applied Mathematics, to appear, 2016,
+       1610.09998.
+
+[DG18] J. Ding and E. Gwynne. The fractal dimension of Liouville quantum gravity: universality,
+       monotonicity, and bounds. Communications in Mathematical Physics, to appear, 2018,
+       1807.01072.
+
+[DK88] B. Duplantier and K.-H. Kwon. Conformal invariance and intersections of random walks.
+       Phys. Rev. Lett., 61:2514–2517, Nov 1988.
+
+[DKRV16] F. David, A. Kupiainen, R. Rhodes, and V. Vargas. Liouville quantum gravity on the
+       Riemann sphere. Comm. Math. Phys., 342(3):869–907, 2016, 1410.7318. MR3465434
+
+[DMS14] B. Duplantier, J. Miller, and S. Sheffield. Liouville quantum gravity as a mating of trees.
+       ArXiv e-prints, September 2014, 1409.7055.
+
+
+
+                                                25
+[DRSV14] B. Duplantier, R. Rhodes, S. Sheffield, and V. Vargas. Renormalization of critical
+       Gaussian multiplicative chaos and KPZ relation. Comm. Math. Phys., 330(1):283–330,
+       2014, 1212.0529. MR3215583
+
+[DS11]   B. Duplantier and S. Sheffield. Liouville quantum gravity and KPZ. Invent. Math.,
+         185(2):333–393, 2011, 1206.0212. MR2819163 (2012f:81251)
+
+[DZZ18] J. Ding, O. Zeitouni, and F. Zhang. Heat kernel for Liouville Brownian motion and
+        Liouville graph distance. Communications in Mathematical Physics, to appear, 2018,
+        1807.00422.
+
+[GH18] E. Gwynne and T. Hutchcroft. Anomalous diffusion of random walk on random planar
+       maps. ArXiv e-prints, July 2018, 1807.01512.
+
+[GHM15] E. Gwynne, N. Holden, and J. Miller. An almost sure KPZ relation for SLE and Brownian
+       motion. Annals of Probability, to appear, 2015, 1512.01223.
+
+[GHS17] E. Gwynne, N. Holden, and X. Sun. A mating-of-trees approach for graph distances in
+        random planar maps. ArXiv e-prints, November 2017, 1711.00723.
+
+[GHS19] E. Gwynne, N. Holden, and X. Sun. A distance exponent for Liouville quantum gravity.
+        Probability Theory and Related Fields, 173(3):931–997, 2019, 1606.01214.
+
+[GM17a] E. Gwynne and J. Miller. Characterizations of SLEκ for κ ∈ (4, 8) on Liouville quantum
+        gravity. ArXiv e-prints, January 2017, 1701.05174.
+
+[GM17b] E. Gwynne and J. Miller. Random walk on random planar maps: spectral dimension,
+        resistance, and displacement. ArXiv e-prints, November 2017, 1711.00836.
+
+[GM19a] E. Gwynne and J. Miller. Confluence of geodesics in Liouville quantum gravity for
+        γ ∈ (0, 2). Annals of Probability, to appear, 2019, 1905.00381.
+
+[GM19b] E. Gwynne and J. Miller. Conformal covariance of the Liouville quantum gravity metric
+        for γ ∈ (0, 2). ArXiv e-prints, May 2019, 1905.00384.
+
+[GM19c] E. Gwynne and J. Miller. Existence and uniqueness of the Liouville quantum gravity
+        metric for γ ∈ (0, 2). ArXiv e-prints, May 2019, 1905.00383.
+
+[GM19d] E. Gwynne and J. Miller. Local metrics of the Gaussian free field. ArXiv e-prints, May
+        2019, 1905.00379.
+
+[GMS17] E. Gwynne, J. Miller, and S. Sheffield. The Tutte embedding of the mated-CRT map
+        converges to Liouville quantum gravity. ArXiv e-prints, May 2017, 1705.11161.
+
+[GP19]   E. Gwynne and J. Pfeffer. Bounds for distances and geodesic dimension in Liouville
+         first passage percolation. Electronic Communications in Probability, 24:no. 56, 12, 2019,
+         1903.09561.
+
+[GRV16] C. Guillarmou, R. Rhodes, and V. Vargas. Polyakov’s formulation of 2d bosonic string
+        theory. ArXiv e-prints, July 2016, 1607.08467.
+
+[Gwy19] E. Gwynne. The dimension of the boundary of a Liouville quantum gravity metric ball.
+        arXiv e-prints, Sep 2019, 1909.08588.
+
+
+                                               26
+[HMP10] X. Hu, J. Miller, and Y. Peres. Thick points of the Gaussian free field. Ann. Probab.,
+       38(2):896–926, 2010, 0902.3842. MR2642894 (2011c:60117)
+
+[Kah85] J.-P. Kahane. Sur le chaos multiplicatif. Ann. Sci. Math. Québec, 9(2):105–150, 1985.
+        MR829798 (88h:60099a)
+
+[KPZ88] V. Knizhnik, A. Polyakov, and A. Zamolodchikov. Fractal structure of 2D-quantum gravity.
+        Modern Phys. Lett A, 3(8):819–826, 1988.
+
+[Le 13]   J.-F. Le Gall. Uniqueness and universality of the Brownian map. Ann. Probab., 41(4):2880–
+          2960, 2013, 1105.4842. MR3112934
+
+[LG19]    J.-F. Le Gall. Brownian disks and the Brownian snake. Ann. Inst. Henri Poincaré Probab.
+          Stat., 55(1):237–313, 2019, 1704.08987. MR3901647
+
+[LSW01a] G. F. Lawler, O. Schramm, and W. Werner. Values of Brownian intersection exponents.
+       I. Half-plane exponents. Acta Math., 187(2):237–273, 2001, math/0003156. MR1879850
+       (2002m:60159a)
+
+[LSW01b] G. F. Lawler, O. Schramm, and W. Werner. Values of Brownian intersection exponents.
+       II. Plane exponents. Acta Math., 187(2):275–308, 2001, math/9911084. MR1879851
+       (2002m:60159b)
+
+[LSW02] G. F. Lawler, O. Schramm, and W. Werner. Values of Brownian intersection exponents.
+        III. Two-sided exponents. Ann. Inst. H. Poincaré Probab. Statist., 38(1):109–123, 2002.
+        MR1899232 (2003d:60163)
+
+[Mie13] G. Miermont. The Brownian map is the scaling limit of uniform random plane quadrangu-
+        lations. Acta Math., 210(2):319–401, 2013, 1104.1606. MR3070569
+
+[MQ18] J. Miller and W. Qian. The geodesics in Liouville quantum gravity are not Schramm-
+       Loewner evolutions. ArXiv e-prints, December 2018, 1812.03913.
+
+[MS15]    J. Miller and S. Sheffield. Liouville quantum gravity and the Brownian map I: The
+          QLE(8/3,0) metric. Inventiones Mathematicae, to appear, 2015, 1507.00719.
+
+[MS16a] J. Miller and S. Sheffield. Liouville quantum gravity and the Brownian map II: geodesics
+        and continuity of the embedding. ArXiv e-prints, May 2016, 1605.03563.
+
+[MS16b] J. Miller and S. Sheffield. Liouville quantum gravity and the Brownian map III: the
+        conformal structure is determined. ArXiv e-prints, August 2016, 1608.05391.
+
+[MS16c] J. Miller and S. Sheffield. Imaginary geometry I: interacting SLEs. Probab. Theory Related
+        Fields, 164(3-4):553–705, 2016, 1201.1496. MR3477777
+
+[MS16d] J. Miller and S. Sheffield. Quantum Loewner evolution. Duke Math. J., 165(17):3241–3378,
+        2016, 1312.5745. MR3572845
+
+[MS17]    J. Miller and S. Sheffield. Imaginary geometry IV: interior rays, whole-plane reversibility,
+          and space-filling trees. Probab. Theory Related Fields, 169(3-4):729–869, 2017, 1302.4738.
+          MR3719057
+
+[Pol81a] A. M. Polyakov. Quantum geometry of bosonic strings. Phys. Lett. B, 103(3):207–210,
+         1981. MR623209 (84h:81093a)
+
+                                                 27
+[Pol81b] A. M. Polyakov. Quantum geometry of fermionic strings. Phys. Lett. B, 103(3):211–213,
+         1981. MR623210 (84h:81093b)
+
+[RV11]   R. Rhodes and V. Vargas. KPZ formula for log-infinitely divisible multifractal random
+         measures. ESAIM Probab. Stat., 15:358–371, 2011, 0807.1036. MR2870520
+
+[RV14]   R. Rhodes and V. Vargas. Gaussian multiplicative chaos and applications: A review.
+         Probab. Surv., 11:315–392, 2014, 1305.6221. MR3274356
+
+[She07] S. Sheffield. Gaussian free fields for mathematicians. Probab. Theory Related Fields,
+        139(3-4):521–541, 2007, math/0312099. MR2322706 (2008d:60120)
+
+[SS13]   O. Schramm and S. Sheffield. A contour line of the continuum Gaussian free field. Probab.
+         Theory Related Fields, 157(1-2):47–80, 2013, math/0605337. MR3101840
+
+[Wat93] Y. Watabiki. Analytic study of fractal structure of quantized surface in two-dimensional
+        quantum gravity. Progr. Theor. Phys. Suppl., (114):1–17, 1993. Quantum gravity (Kyoto,
+        1992).
+
+
+
+
+                                               28
+
