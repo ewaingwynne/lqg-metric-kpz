@@ -3,7 +3,8 @@
 Milestone: **M0 (setup)** — started 2026-12-08.
 
 - Toolchain v4.34.0-rc2 installed; Lake dependency `lean-formalizations` @ d9e0f7d resolved; Mathlib
-  oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`, 3,293 modules) building.
+  oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`) BUILT 2026-12-08 (7,549 jobs,
+  9.1 GB); probe: `theorem12_proved` standard axioms, `GM.gm_eq1_15` (strong ⇒ weak, c_r = r^{ξQ}).
 - S-A done (`review/M0-survey-base-api.md`): DFGPS Props 3.1/3.9/3.10, Lemmas 3.19/3.21 and
   `DFGPSScaling` unconditional; strong ⇒ weak `GM.gm_eq1_15` (c_r = r^{ξQ}). Gaps: W1 (only a
   per-point continuous version `exists_continuous_version_circleAvg`), DFGPS Thm 1.7 (bi-Hölder) not
