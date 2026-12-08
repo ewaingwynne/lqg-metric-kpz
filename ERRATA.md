@@ -65,3 +65,14 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
   `D_h`-continuous (`ContinuousOn (D.pt ∘ η)`), equivalent to Euclidean continuity for a continuous metric.
 - **AUTO-15 (HO).** Unconditional base inputs are re-wrapped under distinct names in
   `LQGMetricKPZ/Internal/BaseInputs.lean` (`SmallGammaGeodesics` is not a built library of the dependency).
+
+## AUTO decisions from source audit S3 (GHM15 §3.4/§4, HMP10; 2026-12-08)
+
+- **AUTO-16 (S3-F1, Q4).** GHM Lemma 3.15's union bound over net pairs is false for r > 1/3; the lemma is true
+  and is proved by the pair-free route (S3 §3.15); our Lemma 2.3 keeps ρ ∈ (0, 1/2).
+- **AUTO-17 (S3-Q1, Q2, Q3, Q6).** Thick-point dimension (1.11 in the PDF) is a graph node: only its lower bound
+  for α ∈ [−2, 2], proved directly for the whole-plane field (no local absolute continuity); Frostman via
+  `exists_compact_hausdorffMeasure_ne_zero` + `frostman_compact`; conclusion `∀ᵐ` with no measurability claim.
+- **AUTO-18 (S3-Q5, 0–1 law, T1–T8, P1–P13).** Brownian tube positivity re-proved if the base closure is heavy;
+  0–1 law via the base `QuantumZipper.ZeroOneCM.measure_preimage_eq_zero_or_one_of_ratShift`; (2.21) restricted
+  to a bounded ball; half-open squares in ν_n; other local repairs as listed in `review/source-audit/S3.md`.
