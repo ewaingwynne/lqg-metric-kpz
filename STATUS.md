@@ -8,7 +8,11 @@ Milestone: **M0 (setup)** — started 2026-12-08.
   `DFGPSScaling` unconditional; strong ⇒ weak `GM.gm_eq1_15` (c_r = r^{ξQ}). Gaps: W1 (only a
   per-point continuous version `exists_continuous_version_circleAvg`), DFGPS Thm 1.7 (bi-Hölder) not
   at theorem level, GHM Lemmas 3.13/3.15, `2 < dGamma`, Hausdorff/Frostman, GHM §4.
-- S-B running (Mathlib / Frostman, `review/M0-survey-mathlib-hausdorff.md`).
+- S-B done (`review/M0-survey-mathlib-hausdorff.md`): `dimH` API and mass distribution principle in
+  Mathlib; Frostman missing everywhere. Orchestrator design for the Borel case:
+  `review/plans/frostman-borel-design.md` (elementary increasing-sets proof for dyadic net content,
+  capacitability via the sibling's Suslin scheme). Packets FR-N, FR-H, FR-S queued.
+- FR-C (compact Frostman, Mathlib-only infrastructure) running.
 - M1 source audit S1 (§1–§2) running.
 
 DRAFT_ANCHORS: 0
