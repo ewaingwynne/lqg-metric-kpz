@@ -4,8 +4,12 @@ Milestone: **M0 (setup)** — started 2026-12-08.
 
 - Toolchain v4.34.0-rc2 installed; Lake dependency `lean-formalizations` @ d9e0f7d resolved; Mathlib
   oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`, 3,293 modules) building.
-- Surveys running: S-A (base API, `review/M0-survey-base-api.md`), S-B (Mathlib / Frostman,
-  `review/M0-survey-mathlib-hausdorff.md`).
+- S-A done (`review/M0-survey-base-api.md`): DFGPS Props 3.1/3.9/3.10, Lemmas 3.19/3.21 and
+  `DFGPSScaling` unconditional; strong ⇒ weak `GM.gm_eq1_15` (c_r = r^{ξQ}). Gaps: W1 (only a
+  per-point continuous version `exists_continuous_version_circleAvg`), DFGPS Thm 1.7 (bi-Hölder) not
+  at theorem level, GHM Lemmas 3.13/3.15, `2 < dGamma`, Hausdorff/Frostman, GHM §4.
+- S-B running (Mathlib / Frostman, `review/M0-survey-mathlib-hausdorff.md`).
+- M1 source audit S1 (§1–§2) running.
 
 DRAFT_ANCHORS: 0
 UNREGISTERED_SORRIES: 0
