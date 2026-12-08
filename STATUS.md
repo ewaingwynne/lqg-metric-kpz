@@ -14,7 +14,8 @@ Milestone: **M0 (setup)** — started 2026-12-08.
   `review/plans/frostman-borel-design.md` (elementary increasing-sets proof for dyadic net content,
   capacitability via the sibling's Suslin scheme). Packets FR-N, FR-H, FR-S queued.
 - FR-C DONE: `frostman_compact`, `frostman_compact_of_lt_dimH`, `le_dimH_of_frostman`
-  (`LQGMetricKPZ/Infrastructure/Frostman/`, 1,010 lines, standard axioms, gate passed). FR-N running.
+  (`LQGMetricKPZ/Infrastructure/Frostman/`, 1,010 lines, standard axioms, gate passed). FR-N DONE: `netContent`, `netContent_iUnion_of_monotone` (increasing sets lemma; 600 lines).
+  FR-H running.
 - M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 (§3–§4, DFGPS) running.
 
 DRAFT_ANCHORS: 0
