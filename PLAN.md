@@ -1,7 +1,9 @@
 # Launch plan: Lean formalization of *KPZ formulas for the Liouville quantum gravity metric*
 
-Status: **DRAFT 2026-12-08, waiting for author answers to Q1–Q4 (§11).** Everything else below is
-an orchestrator default under the approval policy of §10 (veto any item).
+Status: **ACCEPTED 2026-12-08.** The author took the recommended default on Q1–Q4 (§11): whole plane
+(R1), deterministic + product-space random X (R2), conditional √(8/3) versions (R3), unmodified Lake
+dependency (R4); recorded in `ERRATA.md`. Everything else is an orchestrator default under the
+approval policy of §10.
 Repository: private `https://github.com/ewaingwynne/lqg-metric-kpz`, local `~/lqg-metric-kpz`,
 default branch `master`.
 
@@ -229,7 +231,7 @@ about 20k declarations in the `LQGMetric` namespace, so we use our own `LQGMetri
 - Never AUTO: externals, anything weaker than the literal source, scope changes.
 - Push to the private repo after each milestone commit. Never make it public without asking.
 
-## 11. Questions for the author
+## 11. Questions for the author (answered 2026-12-08: all defaults, R1–R4)
 
 - **Q1 — Domain U.** Default: whole-plane only (U = ℂ, h a whole-plane GFF plus a continuous
   function). The base formalizes only the whole-plane metric. General U needs a domain-indexed
