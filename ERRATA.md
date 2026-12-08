@@ -24,3 +24,23 @@
 ## Errata (source typos, AUTO unless noted)
 
 Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
+
+## AUTO decisions from source audit S1 (2026-12-08)
+
+- **AUTO-3 (S1-Q2, W1).** Thick points are defined from a version of the circle-average process:
+  `thickPts (H : ℝ → ℂ → ℝ) α := {z | Tendsto (fun ε => H ε z / Real.log ε⁻¹) (𝓝[>] 0) (𝓝 α)}`. The
+  anchors quantify over every version H that is jointly continuous for every ω and equals `circleAvg`
+  a.s. at each fixed (ε, z) (for h = g + f: the GFF version plus the circle average of f). Two such
+  versions agree a.s. everywhere (proved lemma), and existence comes from the base's
+  `exists_continuous_version_circleAvg`. Needs two fresh ACCEPT reviews at M2.
+- **AUTO-4 (S1-Q5).** Remark 1.9's (1.16) is an anchor (a.s., every Borel X). The Hölder continuity of
+  the identity map in both directions (DFGPS Thm 1.7, existence half only) is a graph node proved
+  in-project from the base's DFGPS Prop 3.18 and Lemmas 3.20, 3.22.
+- **AUTO-5 (S1-Q7).** Thresholds in Thm 1.8 are ℝ≥0∞ comparisons, e.g.
+  `dim⁰ X < ENNReal.ofReal (2 − γ²/2)`; the formulas apply `toReal` only on the finite branch.
+- **AUTO-6 (S1-Q8).** Cor 1.10 is anchored for D_h-rectifiable paths (continuous P on [a, b] with finite
+  `ContMetric.len`, constant paths included), with the geodesic case as a mechanical companion.
+- **AUTO-7 (S1 F1–F3, P1–P12, T1–T10).** Local repairs as listed in `review/source-audit/S1.md` §6
+  (re-centre the field at zᵢ for the independence step; o(1) slack absorbs the z-dependent variance;
+  constant ½ in Lemma 2.6; ranges ℓ ∈ (0, 4d_γ/γ²) and (dim, ∞) in place of [0, d_γ]; ε̄ = 1/n in
+  Lemma 2.1; typos). None changes a numbered statement.
