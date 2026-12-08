@@ -16,7 +16,8 @@ Milestone: **M0 (setup)** — started 2026-12-08.
 - FR-C DONE: `frostman_compact`, `frostman_compact_of_lt_dimH`, `le_dimH_of_frostman`
   (`LQGMetricKPZ/Infrastructure/Frostman/`, 1,010 lines, standard axioms, gate passed). FR-N DONE: `netContent`, `netContent_iUnion_of_monotone` (increasing sets lemma; 600 lines).
   FR-H running.
-- M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 (§3–§4, DFGPS) running.
+- M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 done (`review/source-audit/S2.md`,
+  AUTO-8..13); S3 (GHM15 §3.4/§4, HMP10) running.
 
 DRAFT_ANCHORS: 0
 UNREGISTERED_SORRIES: 0

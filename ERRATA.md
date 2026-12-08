@@ -44,3 +44,18 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
   (re-centre the field at zᵢ for the independence step; o(1) slack absorbs the z-dependent variance;
   constant ½ in Lemma 2.6; ranges ℓ ∈ (0, 4d_γ/γ²) and (dim, ∞) in place of [0, d_γ]; ε̄ = 1/n in
   Lemma 2.1; typos). None changes a numbered statement.
+
+## AUTO decisions from source audit S2 (2026-12-08)
+
+- **AUTO-8 (S2-F1, F1′).** The worst-case steps (tex:L1115–1120 and tex:L1306–1314) are repaired by
+  bounding the sum over each class by its size bound (summing all k ≤ K with the class upper bounds and
+  using the monotonicity of the exponent), at cost o_ζ(1). The statements (1.14)/(1.15) are unchanged.
+- **AUTO-9 (S2-F2, Q3).** ℛ_m is treated as a set of squares covering [0,1]² for m ≥ m₁(ω); the
+  "tiling" sentence (tex:L1187) is not used. The root-square case (S2-P12) is handled explicitly.
+- **AUTO-10 (S2-F3).** #(𝒮 ∩ ℛ_m) ≤ 2^{ℓ(m+1)} in place of 2^{ℓm+1} (tex:L1297); this changes only constants.
+- **AUTO-11 (S2-Q1).** The ℓ-range in the proof of the Thm 1.4 lower bound is (0, 4d_γ/γ²) (as S1-P1);
+  this also yields dim^γ X ≤ d_γ, which the d_γ branch of (1.14) uses (S2-Q2, recorded as a graph edge
+  from the upper half of Cor 1.7 / Thm 1.4 into Thm 1.8).
+- **AUTO-12 (S2-G6).** Lemma 4.3 is proved directly (route in S2 §G6: base `prop3_1_centre_ann` + a
+  centre-uniform Gaussian tail + a path-truncation geometry lemma), not "by the same proof as DFGPS 3.21".
+- **AUTO-13 (S2 T1–T8, P1–P13).** Local repairs as listed in `review/source-audit/S2.md`.
