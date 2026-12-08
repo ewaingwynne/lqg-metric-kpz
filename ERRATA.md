@@ -59,3 +59,9 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
 - **AUTO-12 (S2-G6).** Lemma 4.3 is proved directly (route in S2 §G6: base `prop3_1_centre_ann` + a
   centre-uniform Gaussian tail + a path-truncation geometry lemma), not "by the same proof as DFGPS 3.21".
 - **AUTO-13 (S2 T1–T8, P1–P13).** Local repairs as listed in `review/source-audit/S2.md`.
+- **AUTO-14 (M2 draft).** Split names: `thm_1_4_det/_indep`, `thm_1_5_det/_indep`, `cor_1_6_det/_indep` (R2),
+  `thm_1_8_quantum` / `thm_1_8_euclid` ((1.14)/(1.15): a conjunct split, no shared witness),
+  `cor_1_10_rectifiable` / `_geodesic` / `_sqrt83_of_dGamma` (AUTO-6, R3). Paths in Cor 1.10 are
+  `D_h`-continuous (`ContinuousOn (D.pt ∘ η)`), equivalent to Euclidean continuity for a continuous metric.
+- **AUTO-15 (HO).** Unconditional base inputs are re-wrapped under distinct names in
+  `LQGMetricKPZ/Internal/BaseInputs.lean` (`SmallGammaGeodesics` is not a built library of the dependency).

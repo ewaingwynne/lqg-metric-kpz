@@ -1,6 +1,6 @@
 # Status
 
-Milestone: **M0 (setup)** — started 2026-12-08.
+Milestone: **M1/M2 (source audit, statement surface)** — M0 done 2026-12-08.
 
 - Toolchain v4.34.0-rc2 installed; Lake dependency `lean-formalizations` @ d9e0f7d resolved; Mathlib
   oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`) BUILT 2026-12-08 (7,549 jobs,
@@ -15,7 +15,11 @@ Milestone: **M0 (setup)** — started 2026-12-08.
   capacitability via the sibling's Suslin scheme). Packets FR-N, FR-H, FR-S queued.
 - FR-C DONE: `frostman_compact`, `frostman_compact_of_lt_dimH`, `le_dimH_of_frostman`
   (`LQGMetricKPZ/Infrastructure/Frostman/`, 1,010 lines, standard axioms, gate passed). FR-N DONE: `netContent`, `netContent_iUnion_of_monotone` (increasing sets lemma; 600 lines).
-  FR-H running.
+  FR-H DONE (Hausdorff content, 0d3159f). FR-S DONE (`frostman_analytic`, `frostman_borel`,
+  `frostman_borel_of_lt_dimH`; c0f14f8). **Borel Frostman complete.**
+- HO DONE (e1a3ea1): `holder_upper_ae`, `holder_lower_ae`, `holder_dim_bounds_ae` (normalized WPGFF; DFGPS
+  Thm 1.7 positive halves via base Prop 3.18 + `Base.*` unconditional wrappers in `Internal/BaseInputs.lean`).
+- M2 surface draft: `review/plans/M2-surface-draft.lean.txt` (2 defs + 17 theorems; elaborates). Review A running.
 - M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 done (`review/source-audit/S2.md`,
   AUTO-8..13); S3 (GHM15 §3.4/§4, HMP10) running.
 
