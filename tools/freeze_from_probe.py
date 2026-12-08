@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""Split a reviewed, author-approved statement-surface probe into one-declaration frozen module files.
+"""Split a reviewed, author-approved statement-surface probe into one-declaration frozen files (plain Lean files; AUTO-1: no module system).
 
 Usage: python3 -I tools/freeze_from_probe.py PROBE.lean DEPS.txt SPEC.json [--dry-run]
 
-PROBE.lean: the exact approved probe (a module with one `namespace LQGMetricKPZ`, top-level
+PROBE.lean: the exact approved probe (a plain file with one `namespace LQGMetricKPZ`, top-level
   declarations each preceded by its docstring and optional `open Classical in` / attribute lines).
 DEPS.txt: lines `DEP <const> :: [<const>, …]` printed by the dependency probe (used constants of each
   declaration's type and value; theorem values are `sorry`, so only their types count).
-SPEC.json: {"header": [public Mathlib import lines], "opens": [lines after `noncomputable section`],
+SPEC.json: {"header": [import lines (base/Mathlib)], optional per-decl "header" override, "opens": [lines after `noncomputable section`],
   "decls": [{"name", "kind": "definition"|"theorem", "file" (module path under LQGMetricKPZ.Frozen),
   "title", optional "opens" (per-declaration override of the global "opens")}]} in dependency order.
 
-Definitions: `@[expose] public section`, whole file frozen. Theorems: FROZEN_ANCHOR prefix/proof/suffix
+Definitions: whole file frozen. Theorems: FROZEN_ANCHOR prefix/proof/suffix
 markers, body `by sorry`, and a private `import` of an empty provider module under
 LQGMetricKPZ.Internal (quarantined while the anchor is DRAFT_SORRY). Imports between frozen files
-are the owners of the used project constants (`public import`). Refuses to overwrite files unless `--overwrite` is given.
+are the owners of the used project constants (plain `import`). Refuses to overwrite files unless `--overwrite` is given.
 Run only by the orchestrator, after recorded author approval of the exact probe bytes.
 """
 from __future__ import annotations
@@ -26,7 +26,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NS = "LQGMetricKPZ"
-BANNER = ("/-\nUniversality of directed distances in bipolar-oriented planar maps: a Lean formalization.\n-/\n")
+BANNER = ("/-\nKPZ formulas for the Liouville quantum gravity metric (Gwynne–Pfeffer, arXiv:1905.11790):\n"
+          "a Lean formalization.\n-/\n")
 DECL = re.compile(r"^(def|theorem|structure|abbrev|instance|inductive) (\S+)")
 
 
@@ -123,21 +124,20 @@ def main() -> None:
         path = ROOT / (d["file"].replace(".", "/") + ".lean")
         if path.exists() and not force:
             raise SystemExit(f"refusing to overwrite {path}")
-        imports = list(spec["header"]) + [f"public import {file_of[u]}" for u in sorted(dep[name], key=order.get)]
+        imports = list(d.get("header", spec["header"])) + [f"import {file_of[u]}" for u in sorted(dep[name], key=order.get)]
         impl = d["file"].replace(".Frozen.", ".Internal.") if d["kind"] == "theorem" else None
         text = BANNER
         if impl:
             text += "-- FROZEN_ANCHOR_PREFIX_BEGIN\n"
-        text += "module\n\n" + "\n".join(imports) + "\n"
+        text += "\n".join(imports) + "\n"
         if impl:
             text += f"import {impl}\n"
         text += f"\n/-!\n# {d['title']}\n-/\n\n"
-        text += ("@[expose] public section\n\n" if not impl else "public section\n\n")
         text += "noncomputable section\n\n" + "\n".join(d.get("opens", spec["opens"])) + f"\n\nnamespace {NS}\n\n" + body
         if impl:
-            text += f"-- FROZEN_ANCHOR_SUFFIX_BEGIN\n\nend {NS}\n\nend\n\nend\n-- FROZEN_ANCHOR_SUFFIX_END\n"
+            text += f"-- FROZEN_ANCHOR_SUFFIX_BEGIN\n\nend {NS}\n\nend\n-- FROZEN_ANCHOR_SUFFIX_END\n"
         else:
-            text += f"\nend {NS}\n\nend\n\nend\n"
+            text += f"\nend {NS}\n\nend\n"
         if dry:
             print(f"== {path.relative_to(ROOT)}  deps={sorted(dep[name], key=order.get)}")
             continue
@@ -149,7 +149,7 @@ def main() -> None:
                 raise SystemExit(f"refusing to overwrite {ipath}")
             ipath.parent.mkdir(parents=True, exist_ok=True)
             anchor = d["file"].replace(".", "/") + ".lean"
-            ipath.write_text(BANNER + "module\n\n/-!\n# Provider for `" + f"{NS}.{name}" + "`\n\n"
+            ipath.write_text(BANNER + "\n/-!\n# Provider for `" + f"{NS}.{name}" + "`\n\n"
                              f"Implementation module for the frozen anchor `{anchor}`.\n"
                              "Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may "
                              "import it.\n-/\n", encoding="utf-8")
