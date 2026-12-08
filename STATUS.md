@@ -13,8 +13,9 @@ Milestone: **M0 (setup)** — started 2026-12-08.
   Mathlib; Frostman missing everywhere. Orchestrator design for the Borel case:
   `review/plans/frostman-borel-design.md` (elementary increasing-sets proof for dyadic net content,
   capacitability via the sibling's Suslin scheme). Packets FR-N, FR-H, FR-S queued.
-- FR-C (compact Frostman, Mathlib-only infrastructure) running.
-- M1 source audit S1 (§1–§2) running.
+- FR-C DONE: `frostman_compact`, `frostman_compact_of_lt_dimH`, `le_dimH_of_frostman`
+  (`LQGMetricKPZ/Infrastructure/Frostman/`, 1,010 lines, standard axioms, gate passed). FR-N running.
+- M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 (§3–§4, DFGPS) running.
 
 DRAFT_ANCHORS: 0
 UNREGISTERED_SORRIES: 0
