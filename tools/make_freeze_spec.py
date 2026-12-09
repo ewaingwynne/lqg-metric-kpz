@@ -15,19 +15,16 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEP = ".lake/packages/bipolarbusemann"
-APPROVAL = ("review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); "
-            "review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4")
-RULING = "ERRATA.md R1–R4, AUTO-1…AUTO-13"
-GROUPS = [r"thm_1_6", r"thm_1_9", r"prop_1_7", r"prop_4_2", r"prop_4_3", r"prop_5_7", r"def_1_10", r"def_7_2"]
+APPROVAL = ("review/approvals/M1-M2.md (surface sha256 e54af23fc42ad794c4876e36db4f0ec385ce9423f87c2a65e9b0734bb1835354); "
+            "review/M2-surface-review-A.md; review/M2-surface-review-B.md; ERRATA.md R5")
+RULING = "ERRATA.md R1–R7, AUTO-1…AUTO-19"
+GROUPS = [r"thm_1_4", r"thm_1_5", r"cor_1_6", r"thm_1_8", r"cor_1_10"]
 DECL = re.compile(r"^(?:noncomputable |private |protected |@\[[^\]]*\] )*(?:def|theorem|lemma|structure|abbrev|instance|inductive) (\S+)", re.M)
 
 
 def module_path(mod: str) -> str | None:
     if mod.startswith("LQGMetricKPZ.Frozen."):
         return mod.replace(".", "/") + ".lean"
-    if mod.startswith("BipolarBusemann.Frozen."):
-        return DEP + "/" + mod.replace(".", "/") + ".lean"
     return None
 
 
@@ -108,7 +105,7 @@ def main() -> None:
             "path": rel,
             "source_range": loc,
             "contract_id": "paper." + name,
-            "approved_at": "2026-12-07",
+            "approved_at": "2026-12-09",
             "approval_ref": APPROVAL,
             "ruling_ref": RULING,
             "closure": closure(mod),

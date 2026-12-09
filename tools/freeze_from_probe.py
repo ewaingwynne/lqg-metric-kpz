@@ -117,10 +117,10 @@ def main() -> None:
             if order[u] > order[name]:
                 raise SystemExit(f"{name} depends on later declaration {u}")
         if d["kind"] == "theorem":
-            body, k = re.subn(r":= by\n  sorry\n$", ":=\n-- FROZEN_ANCHOR_PROOF_BEGIN\n  by sorry\n"
+            body, k = re.subn(r":= by(?:\n  | )sorry\n$", ":=\n-- FROZEN_ANCHOR_PROOF_BEGIN\n  by sorry\n"
                               "-- FROZEN_ANCHOR_PROOF_END\n", body)
             if k != 1:
-                raise SystemExit(f"{name}: expected a `:= by\\n  sorry` body")
+                raise SystemExit(f"{name}: expected a `:= by sorry` body")
         path = ROOT / (d["file"].replace(".", "/") + ".lean")
         if path.exists() and not force:
             raise SystemExit(f"refusing to overwrite {path}")

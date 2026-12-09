@@ -1,6 +1,6 @@
 # Status
 
-Milestone: **M1/M2 (source audit, statement surface)** — M0 done 2026-12-08.
+Milestone: **M3 (dependency graph)** — M0–M2 done; surface frozen 2026-12-09 (tag `surface-v1`).
 
 - Toolchain v4.34.0-rc2 installed; Lake dependency `lean-formalizations` @ d9e0f7d resolved; Mathlib
   oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`) BUILT 2026-12-08 (7,549 jobs,
@@ -23,7 +23,7 @@ Milestone: **M1/M2 (source audit, statement surface)** — M0 done 2026-12-08.
 - M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 done (`review/source-audit/S2.md`,
   AUTO-8..13); S3 (GHM15 §3.4/§4, HMP10) running.
 
-DRAFT_ANCHORS: 0
+DRAFT_ANCHORS: 18 (LQGMetricKPZ/Frozen/Anchors/*.lean)
 UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
 SEALED_THIS_TURN: 0
