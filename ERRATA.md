@@ -105,3 +105,7 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
   (`countable_kolmogorov_chentsov`, dependency `BrownianMotion/Continuity/`) on unit blocks of each rescaled scale
   band, plus Borel–Cantelli over the bands. Proved for the whole-plane GFF directly (no absolute-continuity transfer
   from the zero-boundary field). `LQGMetricKPZ.Internal.circleAvg_modulus_ae` / `circleAvg_modulus_prob`.
+- **AUTO-25 (G2, re-route keeping the statement).** GHM15 Lemma 3.15 / paper Lemma 2.3 proved by a variant of the
+  AUTO-16 pair-free route: modulus exponent β = 1/3 (G1), net of mesh δ^{3/2}/2, same-centre BM tail 2δ⁵, and the
+  scale grid ζ(j,i) = 2^{−j} + i·4^{−j} instead of ζ_n = n^{−q}. The route works for every r ∈ (0,1); the
+  conclusion (ρ ∈ (0,1/2), constant 3√(10ρ)) is unchanged. `LQGMetricKPZ.Internal.lem23_circleAvg_continuity`.
