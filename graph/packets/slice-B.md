@@ -177,7 +177,7 @@ STATEMENT_SOURCE: source/paper.txt#lem2.3@L620-L624
 PROOF_SOURCE: source/paper.txt#lem2.3-intro@L617-L618
 CONTRACT_ID: B.lem_2_3
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: setting of Section 2.1
+SOURCE_HYPOTHESES: h a whole-plane GFF with the additive constant fixed by h_1(0) = 0 (paper.txt L574; the pure normalized field, not the GFF-plus-continuous field of asm:setting) with its jointly continuous circle-average version; rho in (0,1/2); X bounded Borel. Every consumer chain from a GFF-plus-continuous root reaches this lemma through red:normalize.
 SOURCE_QUANTIFIERS: a.s.; for every bounded Borel X and rho in (0,1/2); exists delta(rho,X)>0; for all r in (0,delta) and z,w in X with abs(z-w)<=2r
 SOURCE_CONCLUSION: abs(h_r(w) - h_{r^{1-rho}}(z)) <= 3 sqrt(10 rho) log(1/r)
 CONSTANT_SCOPE: delta depends on rho, X (and omega); constant 3 sqrt(10 rho) universal
@@ -188,7 +188,7 @@ FROZEN_ABI_SHA256: -
 DEPS: asm:setting, ghm15:lem3.15, lem:2.3#as-from-prob
 ROUTES: -
 ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting
+EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | field part only: the whole-plane GFF h with h_1(0)=0 of Section 2.1; the continuous part of asm:setting is removed by red:normalize before this lemma is used
 EDGE: ghm15:lem3.15 | source/paper.txt#lem2.3-intro@L617-L618 | "immediate consequence of [GHM15, Lemma 3.15]"
 EDGE: lem:2.3#as-from-prob | source/paper.txt#lem2.3-intro@L617-L618 | passage from probability to almost sure with random delta
 TOPOLOGY_STATUS: REVIEWED
@@ -301,11 +301,10 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:ms17-prop2.8, ext:standard-hausdorff-measure, aux:ballcontent, def:dimQ
+DEPS: asm:setting, ext:standard-hausdorff-measure, aux:ballcontent, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.2-reductions@L651-L658 | h is a GFF plus continuous function; Axiom III (Weyl) for the random continuous part
-EDGE: ext:ms17-prop2.8 | source/paper.txt#sec2.2-reductions@L654-L656 | Markov property of whole-plane GFF cited to compare with zero-boundary GFF
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability to reduce X to a bounded or compact piece
 EDGE: aux:ballcontent | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the Euclidean dimension (paper ball-content dimension, AUTO-2)
 EDGE: def:dimQ | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the quantum dimension dim^gamma_H
@@ -316,32 +315,6 @@ LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: S1-G1: Weyl scaling for the random continuous part (T^alpha unchanged, D_h = e^{xi f} D_g locally bi-Lipschitz, dimension invariance, additive constant); countable stability for bounded X (S1-G2, P12); R2 conditioning on X. Under R1 (U = C) the Markov-property coupling is not needed for the metric part.
-
-NODE: ext:ms17-prop2.8
-KIND: external
-TITLE: [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-STATEMENT_SOURCE: external:MS17#prop2.8
-PROOF_SOURCE: -
-CONTRACT_ID: B.ext_ms17_prop2_8
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: none
-SOURCE_QUANTIFIERS: none
-SOURCE_CONCLUSION: none (named standard result)
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: -
-ROUTES: -
-ROUTE_FOR: -
-TOPOLOGY_STATUS: REVIEWED
-EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
-LEAN_STATUS: EXTERNAL
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: First cited in slice B; used only to motivate the Weyl reduction (not needed under R1, S1 5.5).
 
 NODE: lem:2.4#instantiate
 KIND: application
@@ -386,11 +359,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.4#instantiate, asm:setting
+DEPS: lem:2.4#instantiate, asm:setting, ext:ds11-wpgff-affine-invariance
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.4#instantiate | source/paper.txt#proof-lem2.4-centre@L674-L677 | case z = 0
-EDGE: asm:setting | source/paper.txt#proof-lem2.4-centre@L674-L677 | Axiom IV (translation) and Weyl; translation invariance of whole-plane GFF modulo constants
+EDGE: asm:setting | source/paper.txt#proof-lem2.4-centre@L674-L677 | Axiom IV (translation) and Weyl scaling for the metric
+EDGE: ext:ds11-wpgff-affine-invariance | source/paper.txt#proof-lem2.4-centre@L674-L677 | translation invariance of the law of h modulo additive constant: h(.+z)-h_{2r}(z) has the law of h-h_{2r}(0)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -528,11 +502,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds11-circleavg-indep, asm:setting
+DEPS: ext:ds11-circleavg-indep, asm:setting, ext:base-circleavg-version
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#proof-upper-eq2.12@L787-L788 | cited independence of circle average and lateral field
 EDGE: asm:setting | source/paper.txt#proof-upper-eq2.12@L788-L792 | Axioms II and III: internal metric is a measurable function of (h - h_{2r_i}(z_i)) on B_{2r_i}(z_i)
+EDGE: ext:base-circleavg-version | source/paper.txt#proof-upper-eq2.12@L787-L792 | S1-F1 repair: z -> h_1(z) is continuous on compacts, so sup of abs(h_1(z)) over B_1(X) is a.s. finite and absorbed into o_delta(1)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -610,11 +585,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:2.3, ext:standard-gaussian-tail
+DEPS: eq:2.3, ext:standard-gaussian-tail, ext:ds11-circleavg-bm
 ROUTES: -
 ROUTE_FOR: -
-EDGE: eq:2.3 | source/paper.txt#proof-upper-eq2.14@L811-L822 | M bounds the exponential on the event; m, M enter the tail
-EDGE: ext:standard-gaussian-tail | source/paper.txt#proof-upper-eq2.15@L823-L831 | Gaussian tail bound for h_{2r_i}(z_i) / log(1/2r_i)
+EDGE: eq:2.3 | source/paper.txt#proof-upper-eq2.14@L811-L822 | m, M bound the exponential on the event and enter the tail
+EDGE: ext:standard-gaussian-tail | source/paper.txt#proof-upper-eq2.15@L823-L831 | Gaussian tail bound for the centred part of h_{2r_i}(z_i)/log(1/2r_i)
+EDGE: ext:ds11-circleavg-bm | source/paper.txt#proof-upper-eq2.15@L823-L831 | in the S1-F1/F2 repair the Gaussian is a = h_{2r}(z)-h_1(z), a Brownian increment of variance log(2r)^-1
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -919,11 +895,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.7#instantiate, asm:setting
+DEPS: lem:2.7#instantiate, asm:setting, ext:ds11-wpgff-affine-invariance
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.7#instantiate | source/paper.txt#proof-lem2.7-centre@L886-L888 | case z = 0
-EDGE: asm:setting | source/paper.txt#proof-lem2.7-centre@L886-L888 | translation invariance, Axiom IV
+EDGE: asm:setting | source/paper.txt#proof-lem2.7-centre@L886-L888 | Axiom IV (translation) for the metric
+EDGE: ext:ds11-wpgff-affine-invariance | source/paper.txt#proof-lem2.7-centre@L886-L888 | translation invariance of the law of h modulo additive constant, uniform in z
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -1097,7 +1074,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: -
+NOTE: SOURCE_GAP: P-to-a.s. (not stated in the source): the conclusion is in probability, but the events {(2.17) holds for all z in U and r in (0,eps]} increase as eps decreases, so a.s. there is a random eps; taking U = B_n(0) for n in N gives a.s. for every bounded U. Consumers prop:2.5#apply-lem2.6 and prop:2.5#exponent-chain use this a.s. form (same argument as lem:2.3#as-from-prob).
 
 NODE: prop:2.5#reduce-bounded
 KIND: step
@@ -1586,8 +1563,8 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:cite:L654:MS17
 KIND: citation
 SOURCE: source/paper.txt#cite:L654:MS17@L654-L654
-DISPOSITION: NODE ext:ms17-prop2.8
-REASON: cited standard result used in the reduction
+DISPOSITION: EXCLUDED
+REASON: R1 (whole plane, U = C): the reduction red:normalize compares h with a whole-plane GFF plus a continuous function directly (S1 section 5.5); the Markov-property comparison with a zero-boundary GFF that MS17 Prop 2.8 supplies is only needed for proper domains U (AUTO-20)
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet

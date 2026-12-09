@@ -86,3 +86,17 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
   to a bounded ball; half-open squares in ν_n; other local repairs as listed in `review/source-audit/S3.md`.
 - **AUTO-19 (BC).** The AUTO-2 bridge `ballDim_eq_dimH` carries `[Nonempty X]`. On an empty space no ball cover
   indexed by ℕ exists, so the paper's content is `⊤`. The anchors apply it to `D.Space = ℂ` and to `ℂ`.
+
+## AUTO decisions from the global graph review (M3; 2026-12-09)
+
+- **AUTO-20 (global U1).** `ext:ms17-prop2.8` removed from the graph. Under R1 (U = ℂ) the reduction
+  `red:normalize` does not need the Markov-property comparison with a zero-boundary GFF (S1 §5.5); the
+  citation item `inv:cite:L654:MS17` is EXCLUDED with that reason. Follows R1.
+- **AUTO-21 (global U2).** One external family for Duplantier–Sheffield: `ext:ds08-circleavg-cov-zero-boundary`
+  renamed `ext:ds11-circleavg-cov-zero-boundary` (naming only).
+- **AUTO-22 (global U3).** (1.11) for α ≤ 0 and the whole plane has no source text (GHM Thm 4.1 is for α > 0,
+  zero-boundary). The graph models the extensions as in-project steps (`ghm15:thm4.1.lower#reduce`,
+  `hmp10:lemA.3#alpha-zero`), as already decided in AUTO-17. No statement changes.
+- **AUTO-23 (global U4).** The proof of Lemma 2.2 applies Lemma 2.3 with ρ = ζ², which needs ζ < 1/√2 (Lemma 2.3
+  holds for ρ < 1/2, AUTO-16). Lemma 2.2 is an internal step, not a frozen anchor, and only ζ → 0 is used, so
+  its graph node carries ζ ∈ (0, 1/√2) (S1-P6a). No frozen statement is affected.

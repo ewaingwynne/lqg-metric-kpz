@@ -1,6 +1,9 @@
 # Status
 
-Milestone: **M3 (dependency graph)** — M0–M2 done; surface frozen 2026-12-09 (tag `surface-v1`).
+Milestone: **M4 (proofs)** — M0–M3 done; surface frozen 2026-12-09 (tag `surface-v1`); dependency graph published
+2026-12-09 (tag `depgraph-v1`: 251 nodes, 574 edges, 33 externals, 8 routes, 69 SOURCE_GAP notes, 298 coverage
+items of which 79 EXCLUDED; slice reviews A/B/C/E + global review `graph/reviews/global.review.md`, full gate passes).
+Providers for `thm_1_3` and `hypotheses_satisfiable` written (c04a0b4), not yet sealed.
 
 - Toolchain v4.34.0-rc2 installed; Lake dependency `lean-formalizations` @ d9e0f7d resolved; Mathlib
   oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`) BUILT 2026-12-08 (7,549 jobs,

@@ -9,8 +9,8 @@ EXTERNAL_POLICY: cited results and named standard theorems explicitly invoked by
 FROZEN_ANCHORS: thm:1.3, thm:1.4.det, thm:1.4.indep, thm:1.5.det, thm:1.5.indep, cor:1.6.det, cor:1.6.indep, cor:1.7, thm:1.8.quantum, thm:1.8.euclid, rem:1.9, cor:1.10.rectifiable, cor:1.10.geodesic, cor:1.10.sqrt83, cor:1.11, prop:2.5, aux:circleAvgVersion, aux:nonvacuity, def:dimQ, def:thickPts
 FROZEN_MANIFEST: frozen-anchor-manifest.json | sha256:12b9fb6bfdcd45eb70874487853f304f7c6aeeff09d52f9bc2bc26161e1d1b0c
 WRITER: orchestrator/opus-5.5/session-ffa92d9a
-GLOBAL_REVIEWER: -
-GLOBAL_REVIEW_REF: -
+GLOBAL_REVIEWER: reviewer-global/sonnet
+GLOBAL_REVIEW_REF: graph/reviews/global.review.md
 
 The dependency direction is `NODE -> prerequisite`. `DEPS` is conjunctive.
 `ROUTES` lists alternative `KIND: route` nodes; one route is sufficient.

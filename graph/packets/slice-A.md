@@ -2289,27 +2289,27 @@ KIND: claim
 SOURCE: source/paper.txt#L557@L557-L561
 DISPOSITION: EXCLUDED
 REASON: footnote 5 to Cor 1.11 (internal-metric quantum dimension 2 implies dimension at most 2 w.r.t. D_h; lower bound unwritten): by R3 this is the hypothesis dim^gamma(boundary) <= 2 of cor:1.11, not a node; the pre-marked range L545-L569 does not cover it as an outline item
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:L553:notation
 KIND: definition
 SOURCE: source/paper.txt#L553@L553-L556
 DISPOSITION: EXCLUDED
 REASON: Section 1.4 basic notation (N, discrete intervals, O and o, neighbourhoods B_r(X), L565-L567); notation is tracked in CONVENTIONS (pre-marked L545-L569); no proof depends on it as a claim
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:L295:constant-choice
 KIND: claim
 SOURCE: source/paper.txt#L295@L295-L301
 DISPOSITION: EXCLUDED
 REASON: the gamma-LQG metric is fixed only up to a deterministic multiplicative constant, chosen arbitrarily; 'the choice will not play any role'. Covered by asm:setting (D is any strong gamma-LQG metric) and by the constant quantifier of thm:1.3; no proof uses a normalization
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 
 ## Report

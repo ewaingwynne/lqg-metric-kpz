@@ -9,8 +9,8 @@ EXTERNAL_POLICY: cited results and named standard theorems explicitly invoked by
 FROZEN_ANCHORS: thm:1.3, thm:1.4.det, thm:1.4.indep, thm:1.5.det, thm:1.5.indep, cor:1.6.det, cor:1.6.indep, cor:1.7, thm:1.8.quantum, thm:1.8.euclid, rem:1.9, cor:1.10.rectifiable, cor:1.10.geodesic, cor:1.10.sqrt83, cor:1.11, prop:2.5, aux:circleAvgVersion, aux:nonvacuity, def:dimQ, def:thickPts
 FROZEN_MANIFEST: frozen-anchor-manifest.json | sha256:12b9fb6bfdcd45eb70874487853f304f7c6aeeff09d52f9bc2bc26161e1d1b0c
 WRITER: orchestrator/opus-5.5/session-ffa92d9a
-GLOBAL_REVIEWER: -
-GLOBAL_REVIEW_REF: -
+GLOBAL_REVIEWER: reviewer-global/sonnet
+GLOBAL_REVIEW_REF: graph/reviews/global.review.md
 
 The dependency direction is `NODE -> prerequisite`. `DEPS` is conjunctive.
 `ROUTES` lists alternative `KIND: route` nodes; one route is sufficient.
@@ -1780,7 +1780,7 @@ STATEMENT_SOURCE: source/paper.txt#lem2.3@L620-L624
 PROOF_SOURCE: source/paper.txt#lem2.3-intro@L617-L618
 CONTRACT_ID: B.lem_2_3
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: setting of Section 2.1
+SOURCE_HYPOTHESES: h a whole-plane GFF with the additive constant fixed by h_1(0) = 0 (paper.txt L574; the pure normalized field, not the GFF-plus-continuous field of asm:setting) with its jointly continuous circle-average version; rho in (0,1/2); X bounded Borel. Every consumer chain from a GFF-plus-continuous root reaches this lemma through red:normalize.
 SOURCE_QUANTIFIERS: a.s.; for every bounded Borel X and rho in (0,1/2); exists delta(rho,X)>0; for all r in (0,delta) and z,w in X with abs(z-w)<=2r
 SOURCE_CONCLUSION: abs(h_r(w) - h_{r^{1-rho}}(z)) <= 3 sqrt(10 rho) log(1/r)
 CONSTANT_SCOPE: delta depends on rho, X (and omega); constant 3 sqrt(10 rho) universal
@@ -1791,7 +1791,7 @@ FROZEN_ABI_SHA256: -
 DEPS: asm:setting, ghm15:lem3.15, lem:2.3#as-from-prob
 ROUTES: -
 ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting
+EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | field part only: the whole-plane GFF h with h_1(0)=0 of Section 2.1; the continuous part of asm:setting is removed by red:normalize before this lemma is used
 EDGE: ghm15:lem3.15 | source/paper.txt#lem2.3-intro@L617-L618 | "immediate consequence of [GHM15, Lemma 3.15]"
 EDGE: lem:2.3#as-from-prob | source/paper.txt#lem2.3-intro@L617-L618 | passage from probability to almost sure with random delta
 TOPOLOGY_STATUS: REVIEWED
@@ -1904,11 +1904,10 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:ms17-prop2.8, ext:standard-hausdorff-measure, aux:ballcontent, def:dimQ
+DEPS: asm:setting, ext:standard-hausdorff-measure, aux:ballcontent, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.2-reductions@L651-L658 | h is a GFF plus continuous function; Axiom III (Weyl) for the random continuous part
-EDGE: ext:ms17-prop2.8 | source/paper.txt#sec2.2-reductions@L654-L656 | Markov property of whole-plane GFF cited to compare with zero-boundary GFF
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability to reduce X to a bounded or compact piece
 EDGE: aux:ballcontent | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the Euclidean dimension (paper ball-content dimension, AUTO-2)
 EDGE: def:dimQ | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the quantum dimension dim^gamma_H
@@ -1919,32 +1918,6 @@ LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: S1-G1: Weyl scaling for the random continuous part (T^alpha unchanged, D_h = e^{xi f} D_g locally bi-Lipschitz, dimension invariance, additive constant); countable stability for bounded X (S1-G2, P12); R2 conditioning on X. Under R1 (U = C) the Markov-property coupling is not needed for the metric part.
-
-NODE: ext:ms17-prop2.8
-KIND: external
-TITLE: [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-STATEMENT_SOURCE: external:MS17#prop2.8
-PROOF_SOURCE: -
-CONTRACT_ID: B.ext_ms17_prop2_8
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: none
-SOURCE_QUANTIFIERS: none
-SOURCE_CONCLUSION: none (named standard result)
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: -
-ROUTES: -
-ROUTE_FOR: -
-TOPOLOGY_STATUS: REVIEWED
-EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
-LEAN_STATUS: EXTERNAL
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: First cited in slice B; used only to motivate the Weyl reduction (not needed under R1, S1 5.5).
 
 NODE: lem:2.4#instantiate
 KIND: application
@@ -1989,11 +1962,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.4#instantiate, asm:setting
+DEPS: lem:2.4#instantiate, asm:setting, ext:ds11-wpgff-affine-invariance
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.4#instantiate | source/paper.txt#proof-lem2.4-centre@L674-L677 | case z = 0
-EDGE: asm:setting | source/paper.txt#proof-lem2.4-centre@L674-L677 | Axiom IV (translation) and Weyl; translation invariance of whole-plane GFF modulo constants
+EDGE: asm:setting | source/paper.txt#proof-lem2.4-centre@L674-L677 | Axiom IV (translation) and Weyl scaling for the metric
+EDGE: ext:ds11-wpgff-affine-invariance | source/paper.txt#proof-lem2.4-centre@L674-L677 | translation invariance of the law of h modulo additive constant: h(.+z)-h_{2r}(z) has the law of h-h_{2r}(0)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -2131,11 +2105,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds11-circleavg-indep, asm:setting
+DEPS: ext:ds11-circleavg-indep, asm:setting, ext:base-circleavg-version
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#proof-upper-eq2.12@L787-L788 | cited independence of circle average and lateral field
 EDGE: asm:setting | source/paper.txt#proof-upper-eq2.12@L788-L792 | Axioms II and III: internal metric is a measurable function of (h - h_{2r_i}(z_i)) on B_{2r_i}(z_i)
+EDGE: ext:base-circleavg-version | source/paper.txt#proof-upper-eq2.12@L787-L792 | S1-F1 repair: z -> h_1(z) is continuous on compacts, so sup of abs(h_1(z)) over B_1(X) is a.s. finite and absorbed into o_delta(1)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -2213,11 +2188,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:2.3, ext:standard-gaussian-tail
+DEPS: eq:2.3, ext:standard-gaussian-tail, ext:ds11-circleavg-bm
 ROUTES: -
 ROUTE_FOR: -
-EDGE: eq:2.3 | source/paper.txt#proof-upper-eq2.14@L811-L822 | M bounds the exponential on the event; m, M enter the tail
-EDGE: ext:standard-gaussian-tail | source/paper.txt#proof-upper-eq2.15@L823-L831 | Gaussian tail bound for h_{2r_i}(z_i) / log(1/2r_i)
+EDGE: eq:2.3 | source/paper.txt#proof-upper-eq2.14@L811-L822 | m, M bound the exponential on the event and enter the tail
+EDGE: ext:standard-gaussian-tail | source/paper.txt#proof-upper-eq2.15@L823-L831 | Gaussian tail bound for the centred part of h_{2r_i}(z_i)/log(1/2r_i)
+EDGE: ext:ds11-circleavg-bm | source/paper.txt#proof-upper-eq2.15@L823-L831 | in the S1-F1/F2 repair the Gaussian is a = h_{2r}(z)-h_1(z), a Brownian increment of variance log(2r)^-1
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -2522,11 +2498,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.7#instantiate, asm:setting
+DEPS: lem:2.7#instantiate, asm:setting, ext:ds11-wpgff-affine-invariance
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.7#instantiate | source/paper.txt#proof-lem2.7-centre@L886-L888 | case z = 0
-EDGE: asm:setting | source/paper.txt#proof-lem2.7-centre@L886-L888 | translation invariance, Axiom IV
+EDGE: asm:setting | source/paper.txt#proof-lem2.7-centre@L886-L888 | Axiom IV (translation) for the metric
+EDGE: ext:ds11-wpgff-affine-invariance | source/paper.txt#proof-lem2.7-centre@L886-L888 | translation invariance of the law of h modulo additive constant, uniform in z
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -2700,7 +2677,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: -
+NOTE: SOURCE_GAP: P-to-a.s. (not stated in the source): the conclusion is in probability, but the events {(2.17) holds for all z in U and r in (0,eps]} increase as eps decreases, so a.s. there is a random eps; taking U = B_n(0) for n in N gives a.s. for every bounded U. Consumers prop:2.5#apply-lem2.6 and prop:2.5#exponent-chain use this a.s. form (same argument as lem:2.3#as-from-prob).
 
 NODE: prop:2.5#reduce-bounded
 KIND: step
@@ -3128,12 +3105,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds11-circleavg-indep, asm:setting, red:normalize
+DEPS: ext:ds11-circleavg-indep, ext:ds11-circleavg-bm, asm:setting, red:normalize
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#lem-3.1-independence@L1029-L1030 | circle-average increment independent of the field minus its circle average inside the ball [DS11, Section 3.1]
 EDGE: asm:setting | source/paper.txt#lem-3.1-independence@L1030-L1033 | Axioms II (locality) and III (Weyl scaling) of the LQG metric, with a random additive constant h_{2r}(z)
 EDGE: red:normalize | source/paper.txt#lem-3.1-independence@L1029-L1029 | normalization h_1(0)=0 and whole-plane GFF law
+EDGE: ext:ds11-circleavg-bm | source/paper.txt#lem-3.1-independence@L1029-L1030 | t -> h_{e^-t}(z) - h_1(z) is a standard Brownian motion, so h_1(z)-h_{2r}(z) is centred Gaussian with variance log(r^-1) - log 2
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -3186,11 +3164,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize
+DEPS: asm:setting, red:normalize, ext:ds11-circleavg-cov
 ROUTES: -
 ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | h is a whole-plane GFF so circle averages are jointly Gaussian with explicit covariance
-EDGE: red:normalize | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | normalization h_1(0)=0 makes h_1(z) a centered Gaussian increment
+EDGE: asm:setting | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | h is a whole-plane GFF so circle averages are jointly Gaussian
+EDGE: red:normalize | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | normalization h_1(0)=0 makes h_1(z) a centred Gaussian increment
+EDGE: ext:ds11-circleavg-cov | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | covariance of circle averages, continuous in z, gives Var(h_1(z)) bounded uniformly on compact K
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -3615,15 +3594,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure, def:dimQ, aux:ballcontent
+DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure, def:dimQ, aux:ballcontent, ext:ds11-wpgff-affine-invariance
 ROUTES: -
 ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1100 | Axioms III (Weyl) and IV (translation) for a countable family of translations
+EDGE: asm:setting | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1100 | Axioms III (Weyl) and IV (translation, dilation) for a countable family of translations
 EDGE: red:normalize | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1096 | normalization of h (Weyl with random constants, S1-G1)
 EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8-reduce-unit-square@L1098-L1100 | dim(X) = sup_j dim(X_j) and monotone bounds give the claim for X from the claims for X_j
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | countable stability of dimension for the pieces z_j+[0,1]^2
 EDGE: def:dimQ | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dimγ(X) = sup_j dimγ(X cap (z_j+[0,1]^2)) for the quantum dimension of the frozen definition
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dim0 as the paper ball-content dimension identified with dimH (AUTO-2) for the same countable-stability step
+EDGE: ext:ds11-wpgff-affine-invariance | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | each translate h(.+z_j) minus its additive constant is again a normalized whole-plane GFF (translation and scale invariance of the law modulo constants)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -4393,12 +4373,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: red:normalize, asm:setting, ext:standard-gaussian-tail
+DEPS: red:normalize, asm:setting, ext:standard-gaussian-tail, ext:ds11-circleavg-bm, ext:ds11-circleavg-cov
 ROUTES: -
 ROUTE_FOR: -
 EDGE: red:normalize | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | h_1(0)=0 a.s., so the Gaussian is h_{2^{-n}}(z)-h_1(0)
-EDGE: asm:setting | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | variance of circle-average increments from the whole-plane GFF covariance
+EDGE: asm:setting | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | the whole-plane GFF h of the setting
 EDGE: ext:standard-gaussian-tail | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | Gaussian upper tail bound
+EDGE: ext:ds11-circleavg-bm | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | h_{2^{-n}}(z)-h_1(z) is a Brownian increment of variance n log 2
+EDGE: ext:ds11-circleavg-cov | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | covariance gives Var(h_1(z)) bounded uniformly in z in [0,1]^2, hence Var(h_{2^{-n}}(z)-h_1(0)) = n log 2 + O(1)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -5155,11 +5137,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds08-circleavg-cov-zero-boundary, ext:standard-gaussian-moments
+DEPS: ext:ds11-circleavg-cov-zero-boundary, ext:standard-gaussian-moments
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-gaussian-moments | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L718-L725 | second moment bound upgrades to alpha-th moment by Gaussianity
-EDGE: ext:ds08-circleavg-cov-zero-boundary | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L665 | covariance of zero-boundary circle averages is xi_r^z = tau_r^z - psi_r^z (DS08 discussion after Prop 3.1); harmonic extension derivatives O(1/r) by the maximum principle
+EDGE: ext:ds11-circleavg-cov-zero-boundary | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L665 | covariance of zero-boundary circle averages is xi_r^z = tau_r^z - psi_r^z (DS08 discussion after Prop 3.1); harmonic extension derivatives O(1/r) by the maximum principle
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
 REVIEWER: reviewer-E/sonnet
@@ -6977,7 +6959,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Used for increment variance bounds and independence over annuli. The "-log max" closed form is only for non-crossing circles; the exact statement is the integral form. Zero-boundary analogue: ext:ds08-circleavg-cov-zero-boundary.
+NOTE: Used for increment variance bounds and independence over annuli. The "-log max" closed form is only for non-crossing circles; the exact statement is the integral form. Zero-boundary analogue: ext:ds11-circleavg-cov-zero-boundary.
 
 NODE: ext:standard-gaussian-moments
 KIND: external
@@ -7057,7 +7039,7 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Used to translate a dyadic unit square piece to [0,1]^2 and rescale in GHM L1343 (modelled via base affine invariance by S3, audit).
 
-NODE: ext:ds08-circleavg-cov-zero-boundary
+NODE: ext:ds11-circleavg-cov-zero-boundary
 KIND: external
 TITLE: [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
 STATEMENT_SOURCE: external:DS08#prop3.1-discussion-covariance
@@ -7075,9 +7057,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -7102,9 +7084,9 @@ DEPS: ext:standard-bm-tube
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-bm-tube | review/source-audit/S3.md#P8@L289-L289 | positivity of the BM tube probability; scaling removes T
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -7128,9 +7110,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -7143,18 +7125,18 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Dashboard
 
-* Total nodes: **252**
+* Total nodes: **251**
 * Frozen anchors: **20**
-* Versioned statement contracts: **252**
-* Total edges: **566**
-* Root-closure nodes: **252**
-* Dependency leaves in root closure: **42**
+* Versioned statement contracts: **251**
+* Total edges: **574**
+* Root-closure nodes: **251**
+* Dependency leaves in root closure: **41**
 * Assumption boundary leaves: **1**
-* External boundary leaves: **34**
+* External boundary leaves: **33**
 * Alternative routes: **8**
-* Topology review queue: **3**
-* Explicit source gaps: **65**
-* Coverage items: **298**; excluded: **78**
+* Topology review queue: **0**
+* Explicit source gaps: **66**
+* Coverage items: **298**; excluded: **79**
 
 ### Roots
 
@@ -7179,9 +7161,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Topology review queue
 
-* `ext:ds08-circleavg-cov-zero-boundary` [PROPOSED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
-* `ext:standard-bm-slln` [PROPOSED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
-* `hmp10:lemA.3#alpha-zero` [PROPOSED] — alpha = 0 tube bound: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c > 0 for T >= 1 (replaces Lemma A.3 when mu = 0)
+* _(none)_
 
 ### Dependency leaves in root closure
 
@@ -7200,16 +7180,15 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:dfg19-prop3.9` [REVIEWED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
 * `ext:dfg19-thm1.5` [REVIEWED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
 * `ext:dg18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
-* `ext:ds08-circleavg-cov-zero-boundary` [PROPOSED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
 * `ext:ds11-circleavg-bm` [REVIEWED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
 * `ext:ds11-circleavg-cov` [REVIEWED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
+* `ext:ds11-circleavg-cov-zero-boundary` [REVIEWED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
 * `ext:ds11-circleavg-indep` [REVIEWED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
 * `ext:ds11-wpgff-affine-invariance` [REVIEWED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
 * `ext:dzz18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
 * `ext:gm19c-thm1.2` [REVIEWED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
 * `ext:ig1-prop3.2` [REVIEWED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
-* `ext:ms17-prop2.8` [REVIEWED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-* `ext:standard-bm-slln` [PROPOSED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
+* `ext:standard-bm-slln` [REVIEWED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
 * `ext:standard-bm-tube` [REVIEWED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
 * `ext:standard-borel-cantelli` [REVIEWED] — Borel-Cantelli lemma
 * `ext:standard-frostman-borel` [REVIEWED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
@@ -7244,16 +7223,15 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:dfg19-prop3.9` [REVIEWED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
 * `ext:dfg19-thm1.5` [REVIEWED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
 * `ext:dg18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
-* `ext:ds08-circleavg-cov-zero-boundary` [PROPOSED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
 * `ext:ds11-circleavg-bm` [REVIEWED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
 * `ext:ds11-circleavg-cov` [REVIEWED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
+* `ext:ds11-circleavg-cov-zero-boundary` [REVIEWED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
 * `ext:ds11-circleavg-indep` [REVIEWED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
 * `ext:ds11-wpgff-affine-invariance` [REVIEWED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
 * `ext:dzz18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
 * `ext:gm19c-thm1.2` [REVIEWED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
 * `ext:ig1-prop3.2` [REVIEWED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
-* `ext:ms17-prop2.8` [REVIEWED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-* `ext:standard-bm-slln` [PROPOSED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
+* `ext:standard-bm-slln` [REVIEWED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
 * `ext:standard-bm-tube` [REVIEWED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
 * `ext:standard-borel-cantelli` [REVIEWED] — Borel-Cantelli lemma
 * `ext:standard-frostman-borel` [REVIEWED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
@@ -7300,10 +7278,11 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ghm15:thm4.1.lower#reduce` [REVIEWED] — Reductions of the lower bound: compact K in A with H^d(K)>0 for rational d<dim A, dyadic square piece translated to [0,1]^2, sign flip for alpha<0, alpha=0 branch
 * `hmp10:lem3.3#annulus-indep` [REVIEWED] — Independence of Brownian increments over separated annuli (Markov property / covariance zero across separated annuli), joint for countable families
 * `hmp10:lem3.4` [REVIEWED] — Weak-limit argument inside the proof of HMP Lemma 3.4: positive probability of a finite-energy measure supported on the perfect points (the usual argument cited by GHM L1445)
-* `hmp10:lemA.3#alpha-zero` [PROPOSED] — alpha = 0 tube bound: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c > 0 for T >= 1 (replaces Lemma A.3 when mu = 0)
+* `hmp10:lemA.3#alpha-zero` [REVIEWED] — alpha = 0 tube bound: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c > 0 for T >= 1 (replaces Lemma A.3 when mu = 0)
 * `lem:2.1#countable-stability` [REVIEWED] — Countable stability of both dimensions applied to the union (2.2)
 * `lem:2.3#as-from-prob` [REVIEWED] — From probability tending to 1 (fixed rho, ball radius R) to almost sure existence of delta
 * `lem:2.4#instantiate` [REVIEWED] — Apply DFG+19 Prop 3.9 at z = 0 with c_r = r^{xi Q}
+* `lem:2.6` [REVIEWED] — Lemma 2.6: uniform lower bound for the D_h-distance between concentric circles
 * `lem:2.6#circleavg-continuity` [REVIEWED] — Circle-average continuity (2.21) from GHM15 Lemma 3.13 and HMP10 Proposition 2.1
 * `lem:2.6#conclude` [REVIEWED] — Combining (2.20) at z' with (2.22) to get (2.17)
 * `lem:2.6#select-lattice-annulus` [REVIEWED] — Choice of n and lattice point z', annulus inclusion, comparison (2.22)

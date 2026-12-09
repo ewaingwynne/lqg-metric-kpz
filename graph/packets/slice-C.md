@@ -111,12 +111,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds11-circleavg-indep, asm:setting, red:normalize
+DEPS: ext:ds11-circleavg-indep, ext:ds11-circleavg-bm, asm:setting, red:normalize
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#lem-3.1-independence@L1029-L1030 | circle-average increment independent of the field minus its circle average inside the ball [DS11, Section 3.1]
 EDGE: asm:setting | source/paper.txt#lem-3.1-independence@L1030-L1033 | Axioms II (locality) and III (Weyl scaling) of the LQG metric, with a random additive constant h_{2r}(z)
 EDGE: red:normalize | source/paper.txt#lem-3.1-independence@L1029-L1029 | normalization h_1(0)=0 and whole-plane GFF law
+EDGE: ext:ds11-circleavg-bm | source/paper.txt#lem-3.1-independence@L1029-L1030 | t -> h_{e^-t}(z) - h_1(z) is a standard Brownian motion, so h_1(z)-h_{2r}(z) is centred Gaussian with variance log(r^-1) - log 2
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -169,11 +170,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize
+DEPS: asm:setting, red:normalize, ext:ds11-circleavg-cov
 ROUTES: -
 ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | h is a whole-plane GFF so circle averages are jointly Gaussian with explicit covariance
-EDGE: red:normalize | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | normalization h_1(0)=0 makes h_1(z) a centered Gaussian increment
+EDGE: asm:setting | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | h is a whole-plane GFF so circle averages are jointly Gaussian
+EDGE: red:normalize | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | normalization h_1(0)=0 makes h_1(z) a centred Gaussian increment
+EDGE: ext:ds11-circleavg-cov | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | covariance of circle averages, continuous in z, gives Var(h_1(z)) bounded uniformly on compact K
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -598,15 +600,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure, def:dimQ, aux:ballcontent
+DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure, def:dimQ, aux:ballcontent, ext:ds11-wpgff-affine-invariance
 ROUTES: -
 ROUTE_FOR: -
-EDGE: asm:setting | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1100 | Axioms III (Weyl) and IV (translation) for a countable family of translations
+EDGE: asm:setting | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1100 | Axioms III (Weyl) and IV (translation, dilation) for a countable family of translations
 EDGE: red:normalize | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1096 | normalization of h (Weyl with random constants, S1-G1)
 EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8-reduce-unit-square@L1098-L1100 | dim(X) = sup_j dim(X_j) and monotone bounds give the claim for X from the claims for X_j
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | countable stability of dimension for the pieces z_j+[0,1]^2
 EDGE: def:dimQ | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dimγ(X) = sup_j dimγ(X cap (z_j+[0,1]^2)) for the quantum dimension of the frozen definition
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dim0 as the paper ball-content dimension identified with dimH (AUTO-2) for the same countable-stability step
+EDGE: ext:ds11-wpgff-affine-invariance | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | each translate h(.+z_j) minus its additive constant is again a normalized whole-plane GFF (translation and scale invariance of the law modulo constants)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -1376,12 +1379,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: red:normalize, asm:setting, ext:standard-gaussian-tail
+DEPS: red:normalize, asm:setting, ext:standard-gaussian-tail, ext:ds11-circleavg-bm, ext:ds11-circleavg-cov
 ROUTES: -
 ROUTE_FOR: -
 EDGE: red:normalize | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | h_1(0)=0 a.s., so the Gaussian is h_{2^{-n}}(z)-h_1(0)
-EDGE: asm:setting | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | variance of circle-average increments from the whole-plane GFF covariance
+EDGE: asm:setting | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | the whole-plane GFF h of the setting
 EDGE: ext:standard-gaussian-tail | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | Gaussian upper tail bound
+EDGE: ext:ds11-circleavg-bm | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | h_{2^{-n}}(z)-h_1(z) is a Brownian increment of variance n log 2
+EDGE: ext:ds11-circleavg-cov | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | covariance gives Var(h_1(z)) bounded uniformly in z in [0,1]^2, hence Var(h_{2^{-n}}(z)-h_1(0)) = n log 2 + O(1)
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet

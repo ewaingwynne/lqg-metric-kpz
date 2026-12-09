@@ -70,11 +70,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds08-circleavg-cov-zero-boundary, ext:standard-gaussian-moments
+DEPS: ext:ds11-circleavg-cov-zero-boundary, ext:standard-gaussian-moments
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-gaussian-moments | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L718-L725 | second moment bound upgrades to alpha-th moment by Gaussianity
-EDGE: ext:ds08-circleavg-cov-zero-boundary | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L665 | covariance of zero-boundary circle averages is xi_r^z = tau_r^z - psi_r^z (DS08 discussion after Prop 3.1); harmonic extension derivatives O(1/r) by the maximum principle
+EDGE: ext:ds11-circleavg-cov-zero-boundary | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L665 | covariance of zero-boundary circle averages is xi_r^z = tau_r^z - psi_r^z (DS08 discussion after Prop 3.1); harmonic extension derivatives O(1/r) by the maximum principle
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
 REVIEWER: reviewer-E/sonnet
@@ -1892,7 +1892,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Used for increment variance bounds and independence over annuli. The "-log max" closed form is only for non-crossing circles; the exact statement is the integral form. Zero-boundary analogue: ext:ds08-circleavg-cov-zero-boundary.
+NOTE: Used for increment variance bounds and independence over annuli. The "-log max" closed form is only for non-crossing circles; the exact statement is the integral form. Zero-boundary analogue: ext:ds11-circleavg-cov-zero-boundary.
 
 NODE: ext:standard-gaussian-moments
 KIND: external
@@ -1972,7 +1972,7 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Used to translate a dyadic unit square piece to [0,1]^2 and rescale in GHM L1343 (modelled via base affine invariance by S3, audit).
 
-NODE: ext:ds08-circleavg-cov-zero-boundary
+NODE: ext:ds11-circleavg-cov-zero-boundary
 KIND: external
 TITLE: [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
 STATEMENT_SOURCE: external:DS08#prop3.1-discussion-covariance
@@ -1990,9 +1990,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2017,9 +2017,9 @@ DEPS: ext:standard-bm-tube
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-bm-tube | review/source-audit/S3.md#P8@L289-L289 | positivity of the BM tube probability; scaling removes T
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2043,9 +2043,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2653,18 +2653,18 @@ KIND: definition
 SOURCE: source/secondary/0902.3842/tex/aop498.tex#lower-bound-setup@L975-L1022
 DISPOSITION: NODE ghm15:def-perfect
 REASON: HMP perfect-point definitions (s_n, t_n, E_m, F_m, E^n(z), C_n(a), P(a)) in HMP normalisation sqrt(2a) = alpha; modelled once by ghm15:def-perfect (the GHM restatement); gamma_n and s_n at L1054-L1058 are used in hmp10:lem3.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 ITEM: inv:ghm15:alpha-zero-branch
 KIND: claim
 SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#sec-thick-lower@L1345-L1345
 DISPOSITION: NODE hmp10:lemA.3#alpha-zero
 REASON: GHM says "Fix alpha > 0"; the alpha = 0 branch needed by Thm 1.5 (S3-P8) has no source text; the tube bound replaces the drifted bound (SOURCE_GAP S3-P8)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global/sonnet
 
 
 ## Report
