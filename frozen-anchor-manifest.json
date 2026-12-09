@@ -392,7 +392,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.exists_circleAvgVersion",
         "export": "LQGMetricKPZ.Internal.exists_circleAvgVersion"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "64e03b48001f312ef55f6d53d947f1b6a53eda245ab0964cefce575495ffa3e7",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -430,7 +430,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.hypotheses_satisfiable",
         "export": "LQGMetricKPZ.Internal.hypotheses_satisfiable"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "0aa97c7feb37e1343f8dd633b6ba0e39d5a5ad030db6b714dbebfdc6703e8e6f",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -558,7 +558,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_3",
         "export": "LQGMetricKPZ.Internal.thm_1_3"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "7aa3c1a8809686aa722ee666b824fe0b3abb46b10447eeafc73b0575bdfb3359",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {

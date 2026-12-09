@@ -25,7 +25,7 @@ theorem exists_circleAvgVersion {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω
     {h : Ω → DistC} (hh : IsGFFPlusCont h P) :
     ∃ H : ℝ → ℂ → Ω → ℝ, DFGPS.IsCircleAvgVersion h P H :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.exists_circleAvgVersion P hh
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

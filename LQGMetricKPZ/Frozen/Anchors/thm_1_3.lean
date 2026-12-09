@@ -28,7 +28,7 @@ theorem thm_1_3 (γ : ℝ) (hγ0 : 0 < γ) (hγ2 : γ < 2) :
         (h : Ω → DistC), IsGFFPlusCont h P →
           ∀ᵐ ω ∂P, ∀ u v : ℂ, (D (h ω)).1 (u, v) = C * (D' (h ω)).1 (u, v) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_3 γ hγ0 hγ2
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
