@@ -31,7 +31,7 @@ theorem thm_1_5_det {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Co
       (dimQ (D (h ω)) (X ∩ thickPts (fun ε z => H ε z ω) α)).toReal =
         (xiGamma γ * (Q γ - α))⁻¹ * max ((dimH X).toReal - α ^ 2 / 2) 0 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_5_det hγ0 hγ2 hD P hh hH hX hα
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

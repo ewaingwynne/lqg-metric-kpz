@@ -33,7 +33,7 @@ theorem thm_1_5_indep {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → 
       (dimQ (D (h ω)) (X ω' ∩ thickPts (fun ε z => H ε z ω) α)).toReal =
         (xiGamma γ * (Q γ - α))⁻¹ * max ((dimH (X ω')).toReal - α ^ 2 / 2) 0 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_5_indep hγ0 hγ2 hD P hh hH P' hX hα
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

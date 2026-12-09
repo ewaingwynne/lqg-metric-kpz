@@ -29,7 +29,7 @@ theorem cor_1_7 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → ContMe
     ∀ᵐ ω ∂P, dimQ (D (h ω)) univ = ENNReal.ofReal (dGamma γ) ∧
       dimQ (D (h ω)) (thickPts (fun ε z => H ε z ω) γ) = ENNReal.ofReal (dGamma γ) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.cor_1_7 hγ0 hγ2 hD P hh hH
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -30,7 +30,7 @@ theorem cor_1_6_det {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Co
     ∀ᵐ ω ∂P, dimQ (D (h ω)) X = dimQ (D (h ω)) (X ∩ thickPts (fun ε z => H ε z ω)
       (Q γ - Real.sqrt (Q γ ^ 2 - 2 * (dimH X).toReal))) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.cor_1_6_det hγ0 hγ2 hD P hh hH hX
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

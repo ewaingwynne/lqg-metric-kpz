@@ -32,7 +32,7 @@ theorem cor_1_6_indep {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → 
     ∀ᵐ ω' ∂P', ∀ᵐ ω ∂P, dimQ (D (h ω)) (X ω') = dimQ (D (h ω)) (X ω' ∩ thickPts
       (fun ε z => H ε z ω) (Q γ - Real.sqrt (Q γ ^ 2 - 2 * (dimH (X ω')).toReal))) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.cor_1_6_indep hγ0 hγ2 hD P hh hH P' hX
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -29,7 +29,7 @@ theorem thm_1_4_det {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Co
       (dimH X).toReal = xiGamma γ * Q γ * (dimQ (D (h ω)) X).toReal
         - xiGamma γ ^ 2 / 2 * (dimQ (D (h ω)) X).toReal ^ 2 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_4_det hγ0 hγ2 hD P hh hX
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

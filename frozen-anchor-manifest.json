@@ -260,7 +260,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_6_det",
         "export": "LQGMetricKPZ.Internal.cor_1_6_det"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "4f2d479fbb666bab34a6b59e29f52960a230d164ccceea4a254ee87bf0cd3666",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -307,7 +307,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_6_indep",
         "export": "LQGMetricKPZ.Internal.cor_1_6_indep"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "e7c99206298220124ae24a7f7b6ad16bf3dc6e33039ea1740fa53ccf7d933b2a",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -354,7 +354,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_7",
         "export": "LQGMetricKPZ.Internal.cor_1_7"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "b129abdbc01be60dd9c6aa905b749b433d3e1ce61b0cefc598fb872ae2944d3b",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -601,7 +601,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_4_det",
         "export": "LQGMetricKPZ.Internal.thm_1_4_det"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "488856eaa71636d269cb571a7be39d4ce6c72cd1f100b58dc6dd65f64baeaec5",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -644,7 +644,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_4_indep",
         "export": "LQGMetricKPZ.Internal.thm_1_4_indep"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "61791bddf54452908bc1f57804dc0ac8b1f25d6502b5c48c47d8a0a9bc4f263c",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -691,7 +691,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_5_det",
         "export": "LQGMetricKPZ.Internal.thm_1_5_det"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "c7ebd84aa8c51aa7ea851fc5de794ff75d3d6697621bb15864c7f32a10000767",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -738,7 +738,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_5_indep",
         "export": "LQGMetricKPZ.Internal.thm_1_5_indep"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "3bf43e8b30137a69aeca85ff076a1664819f383fb7a6df5af24a90a4a81225d8",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {

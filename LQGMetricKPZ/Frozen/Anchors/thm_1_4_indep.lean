@@ -31,7 +31,7 @@ theorem thm_1_4_indep {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → 
       (dimH (X ω')).toReal = xiGamma γ * Q γ * (dimQ (D (h ω)) (X ω')).toReal
         - xiGamma γ ^ 2 / 2 * (dimQ (D (h ω)) (X ω')).toReal ^ 2 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_4_indep hγ0 hγ2 hD P hh P' hX
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
