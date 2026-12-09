@@ -21,15 +21,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, thm:1.5#proof-lower
+DEPS: asm:setting, red:normalize, thm:1.5#proof-lower, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.4-upper-optimal-alpha@L1005-L1006 | setting of Section 3 (gamma, D, h, Q, xi)
 EDGE: red:normalize | source/paper.txt#thm-1.4-upper-optimal-alpha@L1005-L1006 | WLOG X bounded deterministic and h normalized
 EDGE: thm:1.5#proof-lower | source/paper.txt#thm-1.4-upper-optimal-alpha@L1009-L1016 | lower bound on dimγ(X ∩ T_h^alpha) from Section 2.3, evaluated at its maximizer alpha*; maximization is elementary calculus
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.4-upper-optimal-alpha@L1009-L1016 | Q^2-2 dim0 X >= 0 for dim0 X <= 2, so alpha* = Q - sqrt(Q^2-2 dim0 X) is defined and lies in the alpha range [-2,2] required by Theorem 1.5
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -50,15 +51,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#upper-optimal-alpha, thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure
+DEPS: thm:1.4#upper-optimal-alpha, thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#upper-optimal-alpha | source/paper.txt#thm-1.4-upper-invert@L1017-L1018 | (3.1) gives dimγ X >= alpha*/xi
 EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#thm-1.4-upper-invert@L1017-L1018 | a-priori dimγ X <= d_γ (finite, at most (2Q-alpha*)/xi) so that F(s) >= F(alpha*/xi) = dim0 X on the increasing branch (S2 2.1)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.4-upper-invert@L1017-L1017 | monotonicity dimγ(X ∩ T) <= dimγ X
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.4-upper-invert@L1017-L1017 | dimγ is the Hausdorff dimension of (X,D_h); monotonicity dimγ(X cap T) <= dimγ X is applied to this quantity
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -86,9 +88,9 @@ EDGE: asm:setting | source/paper.txt#thm-1.4-proof-upper@L1005-L1006 | setting
 EDGE: red:normalize | source/paper.txt#thm-1.4-proof-upper@L1005-L1006 | WLOG reduction
 EDGE: thm:1.4#upper-optimal-alpha | source/paper.txt#thm-1.4-proof-upper@L1009-L1016 | choice of alpha* and (3.1)
 EDGE: thm:1.4#upper-invert | source/paper.txt#thm-1.4-proof-upper@L1017-L1018 | final inversion step
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -115,9 +117,9 @@ ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#lem-3.1-independence@L1029-L1030 | circle-average increment independent of the field minus its circle average inside the ball [DS11, Section 3.1]
 EDGE: asm:setting | source/paper.txt#lem-3.1-independence@L1030-L1033 | Axioms II (locality) and III (Weyl scaling) of the LQG metric, with a random additive constant h_{2r}(z)
 EDGE: red:normalize | source/paper.txt#lem-3.1-independence@L1029-L1029 | normalization h_1(0)=0 and whole-plane GFF law
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -144,9 +146,9 @@ ROUTE_FOR: -
 EDGE: lem:2.4 | source/paper.txt#lem-3.1-moment-scaled@L1034-L1034 | moment bound (2.6) for e^{-xi h_{2r}(z)} sup D_h(.;B_{2r}(z)) with exponent p
 EDGE: lem:3.1#independence | source/paper.txt#lem-3.1-moment-scaled@L1035-L1042 | factorization of the expectation into E[e^{ξp(h_{2r}(z)-h_1(z))}] times the Lemma 2.4 moment
 EDGE: ext:standard-gaussian-mgf | source/paper.txt#lem-3.1-moment-scaled@L1034-L1034 | E[e^Z]=e^{Var(Z)/2} for the Gaussian h_{2r}(z)-h_1(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -172,9 +174,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | h is a whole-plane GFF so circle averages are jointly Gaussian with explicit covariance
 EDGE: red:normalize | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | normalization h_1(0)=0 makes h_1(z) a centered Gaussian increment
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -201,9 +203,9 @@ ROUTE_FOR: -
 EDGE: lem:3.1#moment-scaled | source/paper.txt#lem-3.1-holder@L1048-L1062 | (3.3) applied with exponent pq in place of p
 EDGE: lem:3.1#variance-bound | source/paper.txt#lem-3.1-holder@L1047-L1048 | Gaussian mgf of h_1(z) controlled by the variance bound V(K)
 EDGE: ext:standard-holder-inequality | source/paper.txt#lem-3.1-holder@L1048-L1060 | Hölder inequality with conjugate exponents q and q/(q-1)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -229,9 +231,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:3.1#holder | source/paper.txt#lem-3.1-q-to-one@L1065-L1066 | (3.4) for every admissible q>1, then q=q(r) -> 1 with (q-1) log(1/r) -> infinity
 EDGE: lem:2.4 | source/paper.txt#lem-3.1-q-to-one@L1065-L1066 | the O_r constant of (3.3) at exponent pq must be uniform for pq in a compact subinterval of (0,4d_γ/γ^2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -258,9 +260,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-3.1@L1020-L1028 | setting
 EDGE: red:normalize | source/paper.txt#lem-3.1@L1005-L1006 | WLOG normalization of h
 EDGE: lem:3.1#q-to-one | source/paper.txt#lem-3.1@L1065-L1066 | final limiting argument yields (3.2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -286,9 +288,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.4-lower-reduction@L1067-L1068 | xi, Q, d_γ and the definition of dimγ
 EDGE: ext:dzz18-dgamma | source/paper.txt#thm-1.4-lower-reduction@L1068-L1068 | d_γ>2 and F(d_γ)=2 used to decide which ell are admissible
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -314,9 +316,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: aux:ballcontent | source/paper.txt#thm-1.4-lower-cover@L1069-L1073 | definition of Euclidean Hausdorff dimension in terms of ball covers (content) with centres in X
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.4-lower-cover@L1069-L1073 | Hausdorff content vanishes below the dimension
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -343,9 +345,9 @@ ROUTE_FOR: -
 EDGE: lem:3.1 | source/paper.txt#thm-1.4-lower-expectation@L1074-L1081 | Lemma 3.1 with p=ell and K=closure of X bounds each term (z_i in X is in K)
 EDGE: thm:1.4#lower-cover | source/paper.txt#thm-1.4-lower-expectation@L1074-L1075 | the cover B_{r_i}(z_i) with sum r_i^x<eps
 EDGE: asm:setting | source/paper.txt#thm-1.4-lower-expectation@L1074-L1075 | setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -371,9 +373,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#lower-expectation | source/paper.txt#thm-1.4-lower-markov-bc@L1083-L1089 | Markov: P[sum <= sqrt(eps)] >= 1 - sqrt(eps)
 EDGE: ext:standard-borel-cantelli | source/paper.txt#thm-1.4-lower-markov-bc@L1090-L1091 | sum_n 2^{-n/2}<infinity
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -394,15 +396,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#lower-markov-bc, aux:ballcontent, ext:standard-hausdorff-measure
+DEPS: thm:1.4#lower-markov-bc, aux:ballcontent, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#lower-markov-bc | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | covers with summable small sums
 EDGE: aux:ballcontent | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | dimγ (D_h-Hausdorff dimension) via covers; carrier change Euclidean balls -> D_h-diameters
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | H^ell_{D_h}(X)=0 implies dimension <= ell; max D_h-diameter <= (sum)^{1/ell} -> 0
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | the conclusion dimγ X <= ell is a statement about the quantum dimension of the frozen definition
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -429,9 +432,9 @@ ROUTE_FOR: -
 EDGE: thm:1.4#lower-reduction | source/paper.txt#thm-1.4-lower-dgamma-bound@L1067-L1068 | extended range ell in (d_γ,4d_γ/γ^2), where F(ell)>2>=dim0 X
 EDGE: thm:1.4#lower-content-to-dim | source/paper.txt#thm-1.4-lower-dgamma-bound@L1067-L1091 | the same argument gives dimγ X <= ell for each rational ell in that range
 EDGE: ext:dzz18-dgamma | source/paper.txt#thm-1.4-lower-dgamma-bound@L1068-L1068 | F(ell)>2 for ell in (d_γ,4d_γ/γ^2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -458,9 +461,9 @@ ROUTE_FOR: -
 EDGE: thm:1.4#lower-reduction | source/paper.txt#thm-1.4-lower-conclude@L1067-L1068 | equivalence with the statements for each ell
 EDGE: thm:1.4#lower-content-to-dim | source/paper.txt#thm-1.4-lower-conclude@L1067-L1091 | a.s. dimγ X <= ell for each admissible rational ell
 EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#thm-1.4-lower-conclude@L1067-L1068 | dimγ X <= d_γ finite so F(dimγ X) is defined, and the case dim0 X = 2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -488,9 +491,9 @@ EDGE: asm:setting | source/paper.txt#thm-1.4-proof-lower@L1005-L1006 | setting
 EDGE: red:normalize | source/paper.txt#thm-1.4-proof-lower@L1005-L1006 | WLOG reduction
 EDGE: thm:1.4#lower-reduction | source/paper.txt#thm-1.4-proof-lower@L1067-L1068 | opening equivalence
 EDGE: thm:1.4#lower-conclude | source/paper.txt#thm-1.4-proof-lower@L1090-L1091 | conclusion of the argument
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -518,9 +521,9 @@ EDGE: asm:setting | source/paper.txt#thm-1.4-proof@L1005-L1006 | setting
 EDGE: red:normalize | source/paper.txt#thm-1.4-proof@L1005-L1006 | WLOG reduction stated at the start of Section 3
 EDGE: thm:1.4#proof-upper | source/paper.txt#thm-1.4-proof@L1007-L1018 | upper bound for dim0 X
 EDGE: thm:1.4#proof-lower | source/paper.txt#thm-1.4-proof@L1018-L1091 | lower bound for dim0 X
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -544,9 +547,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -567,13 +570,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting
+DEPS: asm:setting, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8-bounds-monotone@L1098-L1100 | xi=γ/d_γ, Q: continuity at the threshold x=2-γ^2/2 uses (2-γ^2/2)/(ξ(Q-γ)) = d_γ
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8-bounds-monotone@L1098-L1100 | Q>2, xi(Q-2)>0 and positivity of the radicands 4-2x (x<2) and 4-2Q xi ell+xi^2 ell^2 (ell<2/(xi Q)) make both bounds real-valued and continuous
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -594,16 +598,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure
+DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure, def:dimQ, aux:ballcontent
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1100 | Axioms III (Weyl) and IV (translation) for a countable family of translations
 EDGE: red:normalize | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1096 | normalization of h (Weyl with random constants, S1-G1)
 EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8-reduce-unit-square@L1098-L1100 | dim(X) = sup_j dim(X_j) and monotone bounds give the claim for X from the claims for X_j
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | countable stability of dimension for the pieces z_j+[0,1]^2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dimγ(X) = sup_j dimγ(X cap (z_j+[0,1]^2)) for the quantum dimension of the frozen definition
+EDGE: aux:ballcontent | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dim0 as the paper ball-content dimension identified with dimH (AUTO-2) for the same countable-stability step
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -631,9 +637,9 @@ EDGE: ext:dfg19-lem3.19 | source/paper.txt#lem-4.1-per-square@L1133-L1134 | squa
 EDGE: red:normalize | source/paper.txt#lem-4.1-per-square@L1133-L1134 | c_1 e^{ξ h_1(0)} = 1 a.s., so the threshold is exactly 2^{-sn}
 EDGE: asm:setting | source/paper.txt#lem-4.1-per-square@L1133-L1134 | c_r = r^{ξQ} for a strong gamma-LQG metric
 EDGE: def:Dn | source/paper.txt#lem-4.1-per-square@L1133-L1133 | the squares S in D_n over which the bound is uniform
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -659,9 +665,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.1#per-square | source/paper.txt#lem-4.1-markov-count@L1144-L1144 | E[count] <= 4^n 2^{-n(a-zeta/2)} from (4.2) summed over the 4^n squares
 EDGE: def:Dn | source/paper.txt#lem-4.1-markov-count@L1144-L1144 | #D_n = 4^n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -687,9 +693,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.1#markov-count | source/paper.txt#lem-4.1-empty@L1144-L1146 | (4.1) with zeta small makes the bound 2^{(negative)n} < 1
 EDGE: asm:setting | source/paper.txt#lem-4.1-empty@L1145-L1146 | (ξQ-s)^2 > 4ξ^2 iff s < ξ(Q-2), so 2-(ξQ-s)^2/(2ξ^2) < 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -718,9 +724,9 @@ EDGE: red:normalize | source/paper.txt#lem-4.1@L1095-L1096 | normalized h
 EDGE: def:Dn | source/paper.txt#lem-4.1@L1116-L1117 | the squares counted
 EDGE: lem:4.1#markov-count | source/paper.txt#lem-4.1@L1144-L1144 | (4.1)
 EDGE: lem:4.1#empty | source/paper.txt#lem-4.1@L1144-L1146 | the last statement
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -741,14 +747,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:Dn, asm:setting
+DEPS: def:Dn, asm:setting, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Dn | source/paper.txt#thm-1.8.quantum-partition@L1156-L1157 | classes partition the squares of D_n
 EDGE: asm:setting | source/paper.txt#thm-1.8.quantum-partition@L1148-L1155 | ξ,Q for the partition endpoints
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8.quantum-partition@L1148-L1155 | xi(Q-2)>0, so that s_0 = xi(Q-2)-zeta > 0 for zeta < xi(Q-2) and the partition lies in (0,xi Q]
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -775,9 +782,9 @@ ROUTE_FOR: -
 EDGE: lem:4.1 | source/paper.txt#thm-1.8.quantum-bc-closure@L1168-L1170 | applied at each s_k (k=1..K) for the counts and, via the empty case at s_0<ξ(Q-2), for the union claim
 EDGE: thm:1.8.quantum#partition | source/paper.txt#thm-1.8.quantum-bc-closure@L1156-L1170 | classes whose sizes are bounded
 EDGE: ext:standard-borel-cantelli | source/paper.txt#thm-1.8.quantum-bc-closure@L1177-L1178 | failure probabilities 2^{-alpha n} summable, so (4.6) holds for large n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -798,14 +805,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure
+DEPS: thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#thm-1.8.quantum-dgamma-branch@L1179-L1181 | dimγ [0,1]^2 <= d_γ a.s. (AUTO-11 edge from Theorem 1.4 lower half)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.quantum-dgamma-branch@L1179-L1181 | dimγ X <= dimγ [0,1]^2 for X ⊂ [0,1]^2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8.quantum-dgamma-branch@L1179-L1181 | monotonicity dimγ X <= dimγ [0,1]^2 of the quantum dimension of the frozen definition
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -826,14 +834,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.quantum#dgamma-branch, asm:setting
+DEPS: thm:1.8.quantum#dgamma-branch, asm:setting, thm:1.8#bounds-monotone
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#dgamma-branch | source/paper.txt#thm-1.8.quantum-choose-x-ell@L1179-L1182 | WLOG dim0 X<2-γ^2/2
 EDGE: asm:setting | source/paper.txt#thm-1.8.quantum-choose-x-ell@L1182-L1186 | ξ, Q, γ in (4.7)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8.quantum-choose-x-ell@L1186-L1188 | continuity of x -> x/(xi(Q-sqrt(4-2x))) on [0,2-γ^2/2) lets x -> dim0 X and ell -> the bound
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -860,9 +869,9 @@ ROUTE_FOR: -
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8.quantum-dyadic-cover@L1189-L1191 | dim0 X < x gives covers with small sum of diameters^x
 EDGE: def:Dn | source/paper.txt#thm-1.8.quantum-dyadic-cover@L1189-L1191 | the squares are dyadic squares of D_n, n >= n_0
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.quantum-dyadic-cover@L1189-L1191 | Hausdorff content of dimension x is zero
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -888,9 +897,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#dyadic-cover | source/paper.txt#thm-1.8.quantum-count-bound@L1205-L1206 | sum_{n>=n_0} 2^{-xn} #(S ∩ D_n) <= 1
 EDGE: def:Dn | source/paper.txt#thm-1.8.quantum-count-bound@L1205-L1207 | abs(S)=2^{-n} for S in D_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -915,9 +924,9 @@ DEPS: thm:1.8.quantum#count-bound
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#count-bound | source/paper.txt#thm-1.8.quantum-worst-case@L1208-L1209 | (4.10) bounds the number of squares of S in D_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -944,9 +953,9 @@ ROUTE_FOR: -
 EDGE: thm:1.8.quantum#worst-case | source/paper.txt#thm-1.8.quantum-class-sum@L1217-L1218 | the top squares are the ones summed
 EDGE: thm:1.8.quantum#bc-closure | source/paper.txt#thm-1.8.quantum-class-sum@L1218-L1219 | class counts #D_{n,k} from (4.6) for k<k(x)
 EDGE: thm:1.8.quantum#partition | source/paper.txt#thm-1.8.quantum-class-sum@L1211-L1218 | classes and diameter bounds 2^{-ell s_{k-1} n}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -972,9 +981,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#class-sum | source/paper.txt#thm-1.8.quantum-dominant-term@L1239-L1246 | (4.12) bounded by constant times the k(x) summand, then (4.11)
 EDGE: asm:setting | source/paper.txt#thm-1.8.quantum-dominant-term@L1229-L1239 | Q^2-4=(2/γ-γ/2)^2 so Q-sqrt(Q^2-4)=γ; roots of a^2-2Qa+4 are γ and 4/γ
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -999,9 +1008,9 @@ DEPS: thm:1.8.quantum#dominant-term
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#dominant-term | source/paper.txt#thm-1.8.quantum-sum-over-n@L1249-L1252 | (4.13) summed over n >= n_0, negativity from (4.7)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1011,7 +1020,7 @@ NODE: thm:1.8.quantum#cover-to-dimension
 KIND: step
 TITLE: From (4.9) to dimγ X <= ell (carrier change)
 STATEMENT_SOURCE: source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203
-PROOF_SOURCE: source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1258-L1258
+PROOF_SOURCE: source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203
 CONTRACT_ID: C.thm_1_8_quantum_cover_to_dimension
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (4.9): sums over S(n_0) of (sup D_h)^ell tend to 0; S(n_0) covers X with max |S| <= 2^{-n_0}
@@ -1022,16 +1031,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.quantum#sum-over-n, thm:1.8.quantum#dyadic-cover, aux:ballcontent, ext:standard-hausdorff-measure
+DEPS: thm:1.8.quantum#sum-over-n, thm:1.8.quantum#dyadic-cover, aux:ballcontent, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
-EDGE: thm:1.8.quantum#sum-over-n | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1258-L1258 | (4.9)
+EDGE: thm:1.8.quantum#sum-over-n | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203 | (4.9): the sums over S(n_0) tend to 0, which is what implies dimγ X <= ell
 EDGE: thm:1.8.quantum#dyadic-cover | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1189-L1196 | the squares of S(n_0) cover X
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1199-L1203 | dimγ via covers by sets of small D_h-diameter (dimH = content dimension)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1199-L1203 | max D_h diameter <= (sum)^{1/ell} -> 0 so H^ell_{D_h}(X)=0
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203 | the conclusion dimγ X <= ell concerns the quantum dimension of the frozen definition
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1057,9 +1067,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#cover-to-dimension | source/paper.txt#thm-1.8.quantum-limit-x-ell@L1187-L1188 | dimγ X <= ell for all admissible ell, x
 EDGE: thm:1.8.quantum#choose-x-ell | source/paper.txt#thm-1.8.quantum-limit-x-ell@L1187-L1188 | continuity of x/(ξ(Q-sqrt(4-2x))) lets x, ell approach the infimum
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1089,9 +1099,9 @@ EDGE: thm:1.8#reduce-unit-square | source/paper.txt#thm-1.8.quantum-proof@L1095-
 EDGE: thm:1.8.quantum#bc-closure | source/paper.txt#thm-1.8.quantum-proof@L1168-L1178 | a.s. event (4.6), purely deterministic afterwards
 EDGE: thm:1.8.quantum#dgamma-branch | source/paper.txt#thm-1.8.quantum-proof@L1179-L1181 | second branch
 EDGE: thm:1.8.quantum#limit-x-ell | source/paper.txt#thm-1.8.quantum-proof@L1187-L1188 | first branch, final limit (Steps 2-4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1116,9 +1126,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#def-Rm@L1279-L1284 | D_h and Euclidean neighbourhoods B_r(S)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1144,9 +1154,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Rm | source/paper.txt#def-Rm-covering@L1285-L1286 | the definition (4.15)
 EDGE: asm:setting | source/paper.txt#def-Rm-covering@L1285-L1286 | D_h is a continuous length metric: D_h(S,∂B_{abs(S)}(S)) -> 0 uniformly as abs(S) -> 0 and D_h([0,1]^2,∂B_1([0,1]^2))>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1171,9 +1181,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-4.2-boundary-distance@L1289-L1291 | D_h is a length metric (Axiom I): a path from S' to the complement hits the frontier
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1200,9 +1210,9 @@ ROUTE_FOR: -
 EDGE: def:Rm | source/paper.txt#lem-4.2@L1289-L1292 | S in R_m gives D_h(S',∂B_{abs(S')}(S')) > 2^{-m}
 EDGE: lem:4.2#boundary-distance | source/paper.txt#lem-4.2@L1289-L1291 | D_h(S', C\B(S')) = D_h(S',∂B(S')) > 2^{-m}, so A ⊂ B_{abs(S')}(S')
 EDGE: asm:setting | source/paper.txt#lem-4.2@L1289-L1292 | D_h metric/diameter
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1232,9 +1242,9 @@ EDGE: def:Rm | source/paper.txt#lem-4.3-prob-all-scales@L1309-L1309 | S in R_m i
 EDGE: def:Dn | source/paper.txt#lem-4.3-prob-all-scales@L1304-L1305 | S in D_n
 EDGE: lem:4.3#route-paper | source/paper.txt#lem-4.3-prob-all-scales@L1304-L1313 | alternative route to the per-scale estimate (4.17); one route suffices
 EDGE: lem:4.3#route-direct | source/paper.txt#lem-4.3-prob-all-scales@L1304-L1313 | alternative route to the per-scale estimate (4.17); one route suffices
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1259,9 +1269,9 @@ DEPS: lem:4.3#paper-axiomIV-extension
 ROUTES: -
 ROUTE_FOR: lem:4.3#prob-all-scales
 EDGE: lem:4.3#paper-axiomIV-extension | source/paper.txt#lem-4.3-route-paper@L1313-L1313 | extension of (4.17) from n=floor(tm) to all n<=tm
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1288,9 +1298,9 @@ ROUTE_FOR: -
 EDGE: ext:dfg19-lem3.21 | source/paper.txt#lem-4.3-paper-apply-lem3.21@L1304-L1305 | Lemma 3.21 with r=1, eps=2^{-floor(tm)}, s=1/t: eps^s = 2^{-floor(tm)/t} >= 2^{-m}, exponent (s-ξQ)^2/(2ξ^2) at eps gives m(1-tξQ)^2/(2ξ^2 t)
 EDGE: red:normalize | source/paper.txt#lem-4.3-paper-apply-lem3.21@L1304-L1305 | c_1 e^{ξ h_1(0)} = 1
 EDGE: asm:setting | source/paper.txt#lem-4.3-paper-apply-lem3.21@L1304-L1305 | c_r = r^{ξQ}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1316,9 +1326,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.3#paper-apply-lem3.21 | source/paper.txt#lem-4.3-paper-axiomIV-extension@L1313-L1313 | (4.17) at n=floor(tm) is the input
 EDGE: asm:setting | source/paper.txt#lem-4.3-paper-axiomIV-extension@L1313-L1313 | Axiom IV (translation and scaling) to move S to the origin
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1343,9 +1353,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-4.3-direct-geometry@L1304-L1312 | D_h length metric (Axiom I): a path from S to ∂B_s(S) hits sphere(z,3s/2) while inside ball(z,3s/2) ⊂ ball(z,2s)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1372,9 +1382,9 @@ ROUTE_FOR: -
 EDGE: red:normalize | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | h_1(0)=0 a.s., so the Gaussian is h_{2^{-n}}(z)-h_1(0)
 EDGE: asm:setting | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | variance of circle-average increments from the whole-plane GFF covariance
 EDGE: ext:standard-gaussian-tail | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | Gaussian upper tail bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1384,7 +1394,7 @@ NODE: lem:4.3#direct-combine
 KIND: step
 TITLE: Prop 3.1 at every centre combined with the Gaussian tail: P[S in R_m] <= 2^{-g(n)+o(m)}
 STATEMENT_SOURCE: source/paper.txt#lem-4.3-direct-combine@L1304-L1313
-PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L160
+PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L161
 CONTRACT_ID: C.lem_4_3_direct_combine
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: t in (0,1/(ξQ)); n<=tm; S in D_n; g(n)=(m-nξQ)^2/(2ξ^2 n)
@@ -1403,9 +1413,9 @@ EDGE: lem:4.3#direct-geometry | source/paper.txt#lem-4.3-direct-combine@L1304-L1
 EDGE: lem:4.3#direct-gaussian-tail | source/paper.txt#lem-4.3-direct-combine@L1304-L1312 | Gaussian tail of the scale factor c_{2^{-n}} e^{ξ h_{2^{-n}}(z)}
 EDGE: asm:setting | source/paper.txt#lem-4.3-direct-combine@L1304-L1313 | c_r=r^{ξQ}
 EDGE: red:normalize | source/paper.txt#lem-4.3-direct-combine@L1304-L1313 | normalized h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1415,7 +1425,7 @@ NODE: lem:4.3#route-direct
 KIND: route
 TITLE: Direct route (AUTO-12): Prop 3.1 at every centre, geometry, Gaussian tail
 STATEMENT_SOURCE: source/paper.txt#lem-4.3-route-direct@L1304-L1313
-PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L160
+PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L161
 CONTRACT_ID: C.lem_4_3_route_direct
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: as prob-all-scales
@@ -1430,9 +1440,9 @@ DEPS: lem:4.3#direct-combine
 ROUTES: -
 ROUTE_FOR: lem:4.3#prob-all-scales
 EDGE: lem:4.3#direct-combine | source/paper.txt#lem-4.3-route-direct@L1304-L1313 | the full per-scale probability estimate
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1459,9 +1469,9 @@ ROUTE_FOR: -
 EDGE: lem:4.3#prob-all-scales | source/paper.txt#lem-4.3-sum-scales@L1314-L1315 | (4.17) summed over n=0..floor(tm) and S in D_n
 EDGE: def:Dn | source/paper.txt#lem-4.3-sum-scales@L1314-L1315 | #D_n=4^n; abs(S)>2^{-tm} iff n<tm
 EDGE: def:Rm | source/paper.txt#lem-4.3-sum-scales@L1314-L1315 | counting squares of R_m
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1486,9 +1496,9 @@ DEPS: lem:4.3#sum-scales
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.3#sum-scales | source/paper.txt#lem-4.3-markov-count@L1321-L1321 | (4.18) and Markov's inequality
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1514,9 +1524,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.3#markov-count | source/paper.txt#lem-4.3-empty@L1321-L1323 | (4.16) with zeta small gives exponent < 0
 EDGE: asm:setting | source/paper.txt#lem-4.3-empty@L1321-L1323 | 2t-(1-tξQ)^2/(2ξ^2 t) < 0 iff t < 1/(ξ(Q+2))
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1537,19 +1547,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, def:Dn, def:Rm, lem:4.3#sum-scales, lem:4.3#markov-count, lem:4.3#empty
+DEPS: asm:setting, red:normalize, def:Dn, def:Rm, lem:4.3#markov-count, lem:4.3#empty
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-4.3@L1294-L1303 | setting
 EDGE: red:normalize | source/paper.txt#lem-4.3@L1095-L1096 | normalized h
 EDGE: def:Dn | source/paper.txt#lem-4.3@L1294-L1295 | squares of D_n
 EDGE: def:Rm | source/paper.txt#lem-4.3@L1294-L1300 | the set R_m
-EDGE: lem:4.3#sum-scales | source/paper.txt#lem-4.3@L1314-L1319 | (4.18)
 EDGE: lem:4.3#markov-count | source/paper.txt#lem-4.3@L1321-L1321 | (4.16)
 EDGE: lem:4.3#empty | source/paper.txt#lem-4.3@L1321-L1323 | empty case
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1575,9 +1584,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Rm | source/paper.txt#thm-1.8.euclid-partition@L1334-L1335 | R_m and its partition by side length
 EDGE: asm:setting | source/paper.txt#thm-1.8.euclid-partition@L1326-L1333 | ξ,Q in the partition endpoints
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1604,9 +1613,9 @@ ROUTE_FOR: -
 EDGE: lem:4.3 | source/paper.txt#thm-1.8.euclid-bc-closure@L1345-L1351 | counts at t=t_k and the empty case at t_0<ξ^{-1}(Q+2)^{-1}; the source cites 'Lemma 4.1' here
 EDGE: thm:1.8.euclid#partition | source/paper.txt#thm-1.8.euclid-bc-closure@L1334-L1351 | classes whose sizes are bounded
 EDGE: ext:standard-borel-cantelli | source/paper.txt#thm-1.8.euclid-bc-closure@L1354-L1355 | summable failure probabilities
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1627,14 +1636,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:standard-hausdorff-measure
+DEPS: asm:setting, ext:standard-hausdorff-measure, par:gamma-facts, thm:1.8#bounds-monotone
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8.euclid-reduce-sum@L1356-L1360 | ξ, Q, γ in (4.22)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.euclid-reduce-sum@L1357-L1358 | dim0 X <= 2 for X ⊂ [0,1]^2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8.euclid-reduce-sum@L1356-L1360 | xi Q < 2 and positivity of the radicand 4-2Q xi ell+xi^2 ell^2 for ell < 2/(xi Q), so (4.22) is a real condition with h(ell) < 2
+EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8.euclid-reduce-sum@L1360-L1363 | continuity of ell -> h(ell) lets ell -> dimγ X and x -> h(ell)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1655,14 +1666,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: aux:ballcontent, thm:1.8.euclid#reduce-sum
+DEPS: aux:ballcontent, thm:1.8.euclid#reduce-sum, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8.euclid-ball-cover@L1364-L1368 | dimγ X<ell gives D_h-ball covers with small sum of diameters^ell
 EDGE: thm:1.8.euclid#reduce-sum | source/paper.txt#thm-1.8.euclid-ball-cover@L1358-L1358 | ell > dimγ X
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8.euclid-ball-cover@L1364-L1368 | ell > dimγ X gives the D_h-ball covers (4.23) by definition of the quantum dimension
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1689,9 +1701,9 @@ ROUTE_FOR: -
 EDGE: lem:4.2 | source/paper.txt#thm-1.8.euclid-assign-squares@L1374-L1374 | A of D_h-diameter <= 2^{-m_A} meeting S_A lies in B_{4abs(S_A)}(S_A)
 EDGE: def:Rm#covering | source/paper.txt#thm-1.8.euclid-assign-squares@L1373-L1374 | existence of S_A in R_{m_A} meeting A (needs m_A >= m_1(omega))
 EDGE: thm:1.8.euclid#ball-cover | source/paper.txt#thm-1.8.euclid-assign-squares@L1373-L1373 | the sets A and their diameters
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1717,9 +1729,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#assign-squares | source/paper.txt#thm-1.8.euclid-count-bound@L1388-L1389 | each S in S ∩ R_m is S_A for an A with 2^{-m-1} <= sup D_h on A
 EDGE: thm:1.8.euclid#ball-cover | source/paper.txt#thm-1.8.euclid-count-bound@L1390-L1396 | (4.23): sum_A (sup D_h)^ell <= 1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1744,9 +1756,9 @@ DEPS: thm:1.8.euclid#count-bound
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#count-bound | source/paper.txt#thm-1.8.euclid-worst-case@L1400-L1401 | (4.25) bounds the number of squares
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1767,15 +1779,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.euclid#worst-case, thm:1.8.euclid#bc-closure, thm:1.8.euclid#partition
+DEPS: thm:1.8.euclid#worst-case, thm:1.8.euclid#bc-closure, thm:1.8.euclid#partition, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#worst-case | source/paper.txt#thm-1.8.euclid-class-sum@L1411-L1413 | the top squares are the ones summed
 EDGE: thm:1.8.euclid#bc-closure | source/paper.txt#thm-1.8.euclid-class-sum@L1411-L1413 | class counts #R_{m,k} from (4.21) for k<k(ell)
 EDGE: thm:1.8.euclid#partition | source/paper.txt#thm-1.8.euclid-class-sum@L1402-L1413 | classes and side length bounds 2^{-x t_{k-1} m}
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8.euclid-class-sum@L1405-L1407 | real radicand and t_{k(ell)} < 1/(xi Q) for ell < 2/(xi Q) in the formula (4.26) for t_{k(ell)}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1800,9 +1813,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8.euclid-monotone@L1423-L1428 | ξ, Q: 1/(2ξ^2 t^2) > Q^2/2 for t < 1/(ξQ)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1828,9 +1841,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#class-sum | source/paper.txt#thm-1.8.euclid-dominant-term@L1430-L1438 | (4.27) bounded by a zeta-dependent constant times the k(ell) summand, then (4.26)
 EDGE: thm:1.8.euclid#monotone | source/paper.txt#thm-1.8.euclid-dominant-term@L1423-L1431 | phi_x increasing makes the k(ell) summand dominant
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1855,9 +1868,9 @@ DEPS: thm:1.8.euclid#dominant-term
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#dominant-term | source/paper.txt#thm-1.8.euclid-sum-over-m@L1440-L1449 | (4.28) summed over m >= m_0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1867,7 +1880,7 @@ NODE: thm:1.8.euclid#cover-to-dimension
 KIND: step
 TITLE: From (4.24) to dim0 X <= x (Euclidean content)
 STATEMENT_SOURCE: source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1378-L1387
-PROOF_SOURCE: source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1451-L1451
+PROOF_SOURCE: source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1378-L1387
 CONTRACT_ID: C.thm_1_8_euclid_cover_to_dimension
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (4.24): sum_{S in S} |S|^x -> 0 as m_0 -> infinity; B_{4|S|}(S) cover X with diameter <= c|S|
@@ -1878,16 +1891,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.euclid#sum-over-m, thm:1.8.euclid#assign-squares, thm:1.8.euclid#bc-closure, ext:standard-hausdorff-measure
+DEPS: thm:1.8.euclid#sum-over-m, thm:1.8.euclid#assign-squares, thm:1.8.euclid#bc-closure, ext:standard-hausdorff-measure, aux:ballcontent
 ROUTES: -
 ROUTE_FOR: -
-EDGE: thm:1.8.euclid#sum-over-m | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1451-L1451 | (4.24)
+EDGE: thm:1.8.euclid#sum-over-m | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1382-L1387 | (4.24): sum abs(S)^x -> 0, which is what implies dim0 X <= x
 EDGE: thm:1.8.euclid#assign-squares | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1378-L1380 | cover of X by B_{4abs(S)}(S) with diameter <= cabs(S)
 EDGE: thm:1.8.euclid#bc-closure | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1372-L1372 | abs(S) <= 2^{-t_0 m} for S in R_m, m>=m_0, so max diameter -> 0
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1383-L1387 | H^x(X)=0 implies dimension <= x
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:ballcontent | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1383-L1387 | carrier change: covers with sum diam^x -> 0 give dim0 X <= x for the paper ball-content dimension identified with dimH (AUTO-2)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1913,9 +1927,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#cover-to-dimension | source/paper.txt#thm-1.8.euclid-limit-ell-x@L1362-L1363 | dim0 X <= x for all admissible ell, x
 EDGE: thm:1.8.euclid#reduce-sum | source/paper.txt#thm-1.8.euclid-limit-ell-x@L1362-L1363 | continuity of ell -> h(ell) and arbitrariness of x subject to (4.22)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1944,9 +1958,9 @@ EDGE: red:normalize | source/paper.txt#thm-1.8.euclid-proof@L1095-L1096 | normal
 EDGE: thm:1.8#reduce-unit-square | source/paper.txt#thm-1.8.euclid-proof@L1095-L1103 | WLOG X ⊂ [0,1]^2
 EDGE: thm:1.8.euclid#bc-closure | source/paper.txt#thm-1.8.euclid-proof@L1345-L1355 | a.s. event (4.21), purely deterministic afterwards
 EDGE: thm:1.8.euclid#limit-ell-x | source/paper.txt#thm-1.8.euclid-proof@L1362-L1363 | final limits (Steps 2-4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1970,9 +1984,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1996,9 +2010,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2022,9 +2036,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2048,9 +2062,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2074,9 +2088,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2089,621 +2103,621 @@ KIND: heading
 SOURCE: source/paper.txt#inv-heading-L1004@L1004-L1004
 DISPOSITION: EXCLUDED
 REASON: section heading; no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1005:wlog-reduction
 KIND: claim
 SOURCE: source/paper.txt#inv-L1005-wlog-reduction@L1005-L1006
 DISPOSITION: NODE red:normalize
 REASON: WLOG X bounded deterministic and h normalized GFF; canonical shared node owned by slice B (spec §3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1009
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1009@L1009-L1019
 DISPOSITION: NODE thm:1.4#proof-upper, thm:1.4#upper-optimal-alpha, thm:1.4#upper-invert
 REASON: proof of the upper bound split into the application of Theorem 1.5 at alpha* and the inversion (SOURCE_GAP S2-2.1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:3.1
 KIND: display
 SOURCE: source/paper.txt#inv-eq-3.1@L1015-L1015
 DISPOSITION: NODE thm:1.4#upper-optimal-alpha
 REASON: (3.1) is the conclusion of the application at alpha*
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:3.1
 KIND: lemma
 SOURCE: source/paper.txt#inv-lemma-3.1@L1020-L1028
 DISPOSITION: NODE lem:3.1
 REASON: Lemma 3.1 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:3.2
 KIND: display
 SOURCE: source/paper.txt#inv-eq-3.2@L1025-L1025
 DISPOSITION: NODE lem:3.1, lem:3.1#q-to-one
 REASON: (3.2) is the statement of Lemma 3.1 and the output of the q -> 1 step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1029
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1029@L1029-L1066
 DISPOSITION: NODE lem:3.1#independence, lem:3.1#moment-scaled, lem:3.1#variance-bound, lem:3.1#holder, lem:3.1#q-to-one
 REASON: proof of Lemma 3.1 split into independence, moment bound, variance bound, Hölder, limit q->1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L1030:DS11
 KIND: citation
 SOURCE: source/paper.txt#inv-cite-L1030-DS11@L1030-L1030
 DISPOSITION: NODE ext:ds11-circleavg-indep
 REASON: cited result is used in the proof (independence of circle average increments)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:3.3
 KIND: display
 SOURCE: source/paper.txt#inv-eq-3.3@L1044-L1044
 DISPOSITION: NODE lem:3.1#moment-scaled
 REASON: (3.3) is the conclusion of the moment-scaled step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:3.4
 KIND: display
 SOURCE: source/paper.txt#inv-eq-3.4@L1061-L1061
 DISPOSITION: NODE lem:3.1#holder
 REASON: (3.4) is the conclusion of the Hölder step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1047:variance-claim
 KIND: claim
 SOURCE: source/paper.txt#inv-L1047-variance-claim@L1047-L1048
 DISPOSITION: NODE lem:3.1#variance-bound
 REASON: unlabeled claim that Var h_1(z) is bounded on K (SOURCE_GAP S2-G2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1067
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1067@L1067-L1091
 DISPOSITION: NODE thm:1.4#proof-lower, thm:1.4#lower-reduction, thm:1.4#lower-cover, thm:1.4#lower-expectation, thm:1.4#lower-markov-bc, thm:1.4#lower-content-to-dim, thm:1.4#lower-conclude, thm:1.4#lower-dgamma-bound
 REASON: proof of the lower bound split by substantive step; lower-dgamma-bound is the repaired by-product (S2-P2, AUTO-11)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1004:assembly-thm1.4
 KIND: proof-region
 SOURCE: source/paper.txt#inv-L1004-assembly-thm1.4@L1004-L1091
 DISPOSITION: NODE thm:1.4#proof
 REASON: assembly of Section 3: both bounds under the WLOG reduction
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L1094
 KIND: heading
 SOURCE: source/paper.txt#inv-heading-L1094@L1094-L1094
 DISPOSITION: EXCLUDED
 REASON: section heading; no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1095:reduce-unit-square
 KIND: claim
 SOURCE: source/paper.txt#inv-L1095-reduce-unit-square@L1095-L1103
 DISPOSITION: NODE thm:1.8#reduce-unit-square, thm:1.8#bounds-monotone
 REASON: WLOG U=C, normalized h, X in [0,1]^2; uses monotonicity of the bounds (SOURCE_GAP S2-G4, S2-P5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L1104
 KIND: heading
 SOURCE: source/paper.txt#inv-heading-L1104@L1104-L1104
 DISPOSITION: EXCLUDED
 REASON: subsection heading; no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1105:def-Dn
 KIND: definition
 SOURCE: source/paper.txt#inv-L1105-def-Dn@L1105-L1106
 DISPOSITION: NODE def:Dn
 REASON: definition of the dyadic squares D_n
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1106:sketch-quantum
 KIND: proof-region
 SOURCE: source/paper.txt#inv-L1106-sketch-quantum@L1106-L1115
 DISPOSITION: EXCLUDED
 REASON: strategy overview of the proof of (1.14); every step is covered at its place in the proof (nodes thm:1.8.quantum#*)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:4.1
 KIND: lemma
 SOURCE: source/paper.txt#inv-lemma-4.1@L1116-L1131
 DISPOSITION: NODE lem:4.1
 REASON: Lemma 4.1 statement including the empty-set case
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.1
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.1@L1124-L1124
 DISPOSITION: NODE lem:4.1, lem:4.1#markov-count
 REASON: (4.1) is the conclusion of Lemma 4.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1133
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1133@L1133-L1146
 DISPOSITION: NODE lem:4.1#per-square, lem:4.1#markov-count, lem:4.1#empty
 REASON: proof split into the DFG+19 application, the Markov count, the empty case
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.2
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.2@L1140-L1140
 DISPOSITION: NODE lem:4.1#per-square
 REASON: (4.2) is the conclusion of the per-square step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1148
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1148@L1148-L1259
 DISPOSITION: NODE thm:1.8.quantum#proof, thm:1.8.quantum#partition, thm:1.8.quantum#bc-closure, thm:1.8.quantum#dgamma-branch, thm:1.8.quantum#choose-x-ell, thm:1.8.quantum#dyadic-cover, thm:1.8.quantum#count-bound, thm:1.8.quantum#worst-case, thm:1.8.quantum#class-sum, thm:1.8.quantum#dominant-term, thm:1.8.quantum#sum-over-n, thm:1.8.quantum#cover-to-dimension, thm:1.8.quantum#limit-x-ell
 REASON: proof of (1.14) split into Steps 1-4 with the repairs S2-F1, S2-P6, S2-P8..P11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.3
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.3@L1151-L1151
 DISPOSITION: NODE thm:1.8.quantum#partition
 REASON: parameter partition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.4
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.4@L1160-L1160
 DISPOSITION: NODE thm:1.8.quantum#partition
 REASON: class definition D_{n,k}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.5
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.5@L1165-L1165
 DISPOSITION: NODE thm:1.8.quantum#partition
 REASON: class definition D_{n,K+1}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.6
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.6@L1174-L1174
 DISPOSITION: NODE thm:1.8.quantum#bc-closure
 REASON: counting event closed under Borel-Cantelli
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.7
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.7@L1184-L1184
 DISPOSITION: NODE thm:1.8.quantum#choose-x-ell
 REASON: choice of ell
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1179:dgamma-branch
 KIND: claim
 SOURCE: source/paper.txt#inv-L1179-dgamma-branch@L1179-L1181
 DISPOSITION: NODE thm:1.8.quantum#dgamma-branch
 REASON: first branch of (1.14): dimγ X <= d_γ when dim0 X >= 2-γ^2/2 (SOURCE_GAP S2-P6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.8
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.8@L1191-L1191
 DISPOSITION: NODE thm:1.8.quantum#dyadic-cover
 REASON: dyadic cover S(n_0)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.9
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.9@L1200-L1200
 DISPOSITION: NODE thm:1.8.quantum#cover-to-dimension, thm:1.8.quantum#sum-over-n
 REASON: claim (4.9): the sum tends to 0, and its consequence dimγ X <= ell
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.10
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.10@L1207-L1207
 DISPOSITION: NODE thm:1.8.quantum#count-bound
 REASON: count bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1208:worst-case-rearrangement
 KIND: claim
 SOURCE: source/paper.txt#inv-L1208-worst-case-rearrangement@L1208-L1209
 DISPOSITION: NODE thm:1.8.quantum#worst-case
 REASON: unlabeled claim that the sum is maximized by the 2^{xn} largest squares
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.11
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.11@L1214-L1214
 DISPOSITION: NODE thm:1.8.quantum#class-sum
 REASON: definition of k(x) and s_{k(x)}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.12
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.12@L1225-L1225
 DISPOSITION: NODE thm:1.8.quantum#class-sum
 REASON: class-wise bound (repaired, SOURCE_GAP S2-F1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.13
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.13@L1246-L1246
 DISPOSITION: NODE thm:1.8.quantum#dominant-term
 REASON: dominant-term bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.14
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.14@L1255-L1255
 DISPOSITION: NODE thm:1.8.quantum#sum-over-n
 REASON: summation over n
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L1261
 KIND: heading
 SOURCE: source/paper.txt#inv-heading-L1261@L1261-L1261
 DISPOSITION: EXCLUDED
 REASON: subsection heading; no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1262:sketch-euclid
 KIND: proof-region
 SOURCE: source/paper.txt#inv-L1262-sketch-euclid@L1262-L1278
 DISPOSITION: EXCLUDED
 REASON: strategy overview of the proof of (1.15); every step is covered at its place in the proof (nodes thm:1.8.euclid#*)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1279:def-Rm-parent
 KIND: definition
 SOURCE: source/paper.txt#inv-L1279-def-Rm-parent@L1279-L1284
 DISPOSITION: NODE def:Rm
 REASON: definition of the dyadic parent S' and of R_m
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.15
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.15@L1284-L1284
 DISPOSITION: NODE def:Rm
 REASON: (4.15) is the defining display of R_m
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1285:tiling-claim
 KIND: claim
 SOURCE: source/paper.txt#inv-L1285-tiling-claim@L1285-L1286
 DISPOSITION: NODE def:Rm#covering
 REASON: claim that R_m is a tiling: only the covering part is used; the tiling claim is false/unused (S2-F2, AUTO-9)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:4.2
 KIND: lemma
 SOURCE: source/paper.txt#inv-lemma-4.2@L1287-L1288
 DISPOSITION: NODE lem:4.2
 REASON: Lemma 4.2 statement
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1289
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1289@L1289-L1292
 DISPOSITION: NODE lem:4.2, lem:4.2#boundary-distance
 REASON: proof of Lemma 4.2; the length-space equality is the bridge step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:4.3
 KIND: lemma
 SOURCE: source/paper.txt#inv-lemma-4.3@L1294-L1303
 DISPOSITION: NODE lem:4.3
 REASON: Lemma 4.3 statement including the empty-set case
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.16
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.16@L1301-L1301
 DISPOSITION: NODE lem:4.3, lem:4.3#markov-count
 REASON: (4.16) is the conclusion of Lemma 4.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1304
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1304@L1304-L1323
 DISPOSITION: NODE lem:4.3#prob-all-scales, lem:4.3#route-paper, lem:4.3#paper-apply-lem3.21, lem:4.3#paper-axiomIV-extension, lem:4.3#route-direct, lem:4.3#direct-geometry, lem:4.3#direct-gaussian-tail, lem:4.3#direct-combine, lem:4.3#sum-scales, lem:4.3#markov-count, lem:4.3#empty
 REASON: proof split: per-scale estimate (two routes, AUTO-12), summation, Markov, empty case
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.17
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.17@L1312-L1312
 DISPOSITION: NODE lem:4.3#prob-all-scales
 REASON: (4.17) per-scale bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1313:axiomIV-extension
 KIND: claim
 SOURCE: source/paper.txt#inv-L1313-axiomIV-extension@L1313-L1313
 DISPOSITION: NODE lem:4.3#paper-axiomIV-extension
 REASON: unlabeled claim 'easily seen with Axiom IV' (SOURCE_GAP S2-G6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.18
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.18@L1320-L1320
 DISPOSITION: NODE lem:4.3#sum-scales
 REASON: expectation bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L1326
 KIND: proof-region
 SOURCE: source/paper.txt#inv-proof-L1326@L1326-L1451
 DISPOSITION: NODE thm:1.8.euclid#proof, thm:1.8.euclid#partition, thm:1.8.euclid#bc-closure, thm:1.8.euclid#reduce-sum, thm:1.8.euclid#ball-cover, thm:1.8.euclid#assign-squares, thm:1.8.euclid#count-bound, thm:1.8.euclid#worst-case, thm:1.8.euclid#class-sum, thm:1.8.euclid#monotone, thm:1.8.euclid#dominant-term, thm:1.8.euclid#sum-over-m, thm:1.8.euclid#cover-to-dimension, thm:1.8.euclid#limit-ell-x
 REASON: proof of (1.15) split into Steps 1-4 with the repairs S2-F1', S2-F3, S2-T8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.19
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.19@L1329-L1329
 DISPOSITION: NODE thm:1.8.euclid#partition
 REASON: parameter partition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.20
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.20@L1339-L1339
 DISPOSITION: NODE thm:1.8.euclid#partition
 REASON: class definition R_{m,k}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.21
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.21@L1351-L1351
 DISPOSITION: NODE thm:1.8.euclid#bc-closure
 REASON: counting event closed under Borel-Cantelli
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.22
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.22@L1360-L1360
 DISPOSITION: NODE thm:1.8.euclid#reduce-sum
 REASON: choice of x
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.23
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.23@L1368-L1368
 DISPOSITION: NODE thm:1.8.euclid#ball-cover
 REASON: D_h-ball cover
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.24
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.24@L1382-L1382
 DISPOSITION: NODE thm:1.8.euclid#cover-to-dimension, thm:1.8.euclid#sum-over-m
 REASON: claim (4.24) and its consequence dim0 X <= x
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1373:square-assignment
 KIND: claim
 SOURCE: source/paper.txt#inv-L1373-square-assignment@L1373-L1381
 DISPOSITION: NODE thm:1.8.euclid#assign-squares
 REASON: assignment S_A and Lemma 4.2 application
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.25
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.25@L1399-L1399
 DISPOSITION: NODE thm:1.8.euclid#count-bound
 REASON: count bound (repaired, SOURCE_GAP S2-F3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1407:eq4.26
 KIND: display
 SOURCE: source/paper.txt#inv-L1407-eq4.26@L1405-L1407
 DISPOSITION: NODE thm:1.8.euclid#class-sum
 REASON: definition of k(ell) and t_{k(ell)}; display (4.26) missing from the mechanical inventory
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.27
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.27@L1418-L1418
 DISPOSITION: NODE thm:1.8.euclid#class-sum
 REASON: class-wise bound (repaired, SOURCE_GAP S2-F1')
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1423:monotone-claim
 KIND: claim
 SOURCE: source/paper.txt#inv-L1423-monotone-claim@L1423-L1431
 DISPOSITION: NODE thm:1.8.euclid#monotone
 REASON: unlabeled claim that t -> 2t-(1-tξQ)^2/(2ξ^2 t)-xt is increasing (SOURCE_GAP S2-G12)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1435:eq4.28
 KIND: display
 SOURCE: source/paper.txt#inv-L1435-eq4.28@L1435-L1435
 DISPOSITION: NODE thm:1.8.euclid#dominant-term
 REASON: dominant-term bound (4.28); display missing from the mechanical inventory
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:4.29
 KIND: display
 SOURCE: source/paper.txt#inv-eq-4.29@L1448-L1448
 DISPOSITION: NODE thm:1.8.euclid#sum-over-m
 REASON: summation over m
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1362:limit-ell-x
 KIND: claim
 SOURCE: source/paper.txt#inv-L1362-limit-ell-x@L1362-L1363
 DISPOSITION: NODE thm:1.8.euclid#limit-ell-x
 REASON: final limiting argument in Step 2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1133:cite-DFG19-lem3.19
 KIND: citation
 SOURCE: source/paper.txt#inv-L1133-cite-DFG19-lem3.19@L1133-L1134
 DISPOSITION: NODE ext:dfg19-lem3.19
 REASON: cited result [DFG+19, Lemma 3.19] used with r=1, K=[0,1]^2; added citation item (not in the mechanical inventory)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1304:cite-DFG19-lem3.21
 KIND: citation
 SOURCE: source/paper.txt#inv-L1304-cite-DFG19-lem3.21@L1304-L1305
 DISPOSITION: NODE ext:dfg19-lem3.21
 REASON: cited result [DFG+19, Lemma 3.21] used by the paper's route; added citation item
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1034:gaussian-mgf
 KIND: citation
 SOURCE: source/paper.txt#inv-L1034-gaussian-mgf@L1034-L1034
 DISPOSITION: NODE ext:standard-gaussian-mgf
 REASON: named standard formula E[e^Z]=e^{Var(Z)/2} explicitly invoked
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L1048:holder
 KIND: citation
 SOURCE: source/paper.txt#inv-L1048-holder@L1048-L1048
 DISPOSITION: NODE ext:standard-holder-inequality
 REASON: Hölder inequality explicitly invoked
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ## Report
 

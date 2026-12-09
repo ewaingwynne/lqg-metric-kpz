@@ -83,15 +83,6 @@ COVERAGE_STATUS: PROPOSED
 EXTRACTOR: orchestrator/opus-5.5/session-ffa92d9a
 REVIEWER: -
 
-ITEM: inv:orch:ext:standard-kolmogorov-centsov
-KIND: citation
-SOURCE: external:standard#kolmogorov-centsov
-DISPOSITION: NODE ext:standard-kolmogorov-centsov
-REASON: external input invoked by a consumer proof: Kolmogorov-Centsov continuity/chaining theorem
-COVERAGE_STATUS: PROPOSED
-EXTRACTOR: orchestrator/opus-5.5/session-ffa92d9a
-REVIEWER: -
-
 ITEM: inv:orch:ext:standard-paley-zygmund
 KIND: citation
 SOURCE: external:standard#paley-zygmund
@@ -187,6 +178,24 @@ KIND: citation
 SOURCE: external:DS11#wpgff-affine-invariance
 DISPOSITION: NODE ext:ds11-wpgff-affine-invariance
 REASON: external input invoked by a consumer proof: Translation and scale invariance of the whole-plane GFF modulo additive constants
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: orchestrator/opus-5.5/session-ffa92d9a
+REVIEWER: -
+
+ITEM: inv:orch:ext:ds08-circleavg-cov-zero-boundary
+KIND: citation
+SOURCE: external:ds08#circleavg-cov-zero-boundary
+DISPOSITION: NODE ext:ds08-circleavg-cov-zero-boundary
+REASON: external input invoked by a consumer proof: zero-boundary GFF circle-average covariance (added by reviewer-E, F2b)
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: orchestrator/opus-5.5/session-ffa92d9a
+REVIEWER: -
+
+ITEM: inv:orch:ext:standard-bm-slln
+KIND: citation
+SOURCE: external:standard#bm-slln
+DISPOSITION: NODE ext:standard-bm-slln
+REASON: external input invoked by a consumer proof: strong law of large numbers for Brownian motion (added by reviewer-E, F17b)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: orchestrator/opus-5.5/session-ffa92d9a
 REVIEWER: -

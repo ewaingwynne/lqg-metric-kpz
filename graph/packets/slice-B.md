@@ -21,9 +21,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | defines h, circle averages h_eps(z) and the thick-point set
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -49,9 +49,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:thickPts | source/paper.txt#eq-2.2@L592-L598 | inclusion unfolds the limit definition (1.10) of T^alpha
 EDGE: eq:2.1 | source/paper.txt#eq-2.2@L592-L598 | each member of the union is X^{alpha,zeta} with eps-bar = 1/n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -79,9 +79,9 @@ EDGE: lem:2.1#thick-cover | source/paper.txt#proof-lem2.1-stability@L600-L601 | 
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#proof-lem2.1-stability@L600-L600 | countable stability of Hausdorff dimension
 EDGE: aux:ballcontent | source/paper.txt#proof-lem2.1-stability@L600-L602 | dimension is the paper ball-content dimension; identified with dimH (AUTO-2)
 EDGE: def:dimQ | source/paper.txt#proof-lem2.1-stability@L600-L602 | quantum dimension dim^gamma_H is the one stabilized
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -109,9 +109,9 @@ EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting: h, circ
 EDGE: eq:2.1 | source/paper.txt#lem2.1@L582-L588 | defines X^{alpha,zeta}
 EDGE: lem:2.1#thick-cover | source/paper.txt#proof-lem2.1@L592-L598 | inclusion (2.2)
 EDGE: lem:2.1#countable-stability | source/paper.txt#proof-lem2.1@L600-L602 | dimension lower bounds
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -135,9 +135,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -162,9 +162,9 @@ DEPS: ghm15:lem3.15
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.15 | source/paper.txt#lem2.3-intro@L617-L618 | the cited continuity estimate; monotone limit gives a.s. existence
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -191,9 +191,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting
 EDGE: ghm15:lem3.15 | source/paper.txt#lem2.3-intro@L617-L618 | "immediate consequence of [GHM15, Lemma 3.15]"
 EDGE: lem:2.3#as-from-prob | source/paper.txt#lem2.3-intro@L617-L618 | passage from probability to almost sure with random delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -218,9 +218,9 @@ DEPS: lem:2.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.3 | source/paper.txt#proof-lem2.2-eq2.5@L634-L637 | applied with B_1(X) in place of X and rho = zeta^2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -248,9 +248,9 @@ EDGE: lem:2.1 | source/paper.txt#proof-lem2.2-eq2.4@L627-L632 | gives (2.4): cir
 EDGE: lem:2.2#apply-lem2.3 | source/paper.txt#proof-lem2.2-combine@L639-L646 | supplies (2.5) to pass from scale r^{1-zeta^2} at w to scale r at z
 EDGE: eq:2.3 | source/paper.txt#proof-lem2.2-combine@L642-L646 | final bounds identify m and M
 EDGE: eq:2.1 | source/paper.txt#proof-lem2.2-eq2.4@L627-L632 | definition of X^{alpha,zeta} used to read off (2.4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -271,17 +271,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, eq:2.1, eq:2.3, lem:2.2#apply-lem2.3, lem:2.2#combine
+DEPS: asm:setting, eq:2.1, eq:2.3, lem:2.2#combine
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting
 EDGE: eq:2.1 | source/paper.txt#lem2.2@L606-L611 | statement concerns X^{alpha,zeta}
 EDGE: eq:2.3 | source/paper.txt#lem2.2@L612-L614 | m, M
-EDGE: lem:2.2#apply-lem2.3 | source/paper.txt#proof-lem2.2@L634-L637 | continuity estimate (2.5)
 EDGE: lem:2.2#combine | source/paper.txt#proof-lem2.2@L639-L647 | combination of (2.4) and (2.5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -302,15 +301,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:ms17-prop2.8, ext:standard-hausdorff-measure
+DEPS: asm:setting, ext:ms17-prop2.8, ext:standard-hausdorff-measure, aux:ballcontent, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.2-reductions@L651-L658 | h is a GFF plus continuous function; Axiom III (Weyl) for the random continuous part
 EDGE: ext:ms17-prop2.8 | source/paper.txt#sec2.2-reductions@L654-L656 | Markov property of whole-plane GFF cited to compare with zero-boundary GFF
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability to reduce X to a bounded or compact piece
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:ballcontent | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the Euclidean dimension (paper ball-content dimension, AUTO-2)
+EDGE: def:dimQ | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the quantum dimension dim^gamma_H
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -334,9 +335,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -362,9 +363,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dfg19-prop3.9 | source/paper.txt#proof-lem2.4@L673-L674 | cited with c_r = r^{xi Q}, U = B_2(0), K = B_1(0)
 EDGE: asm:setting | source/paper.txt#proof-lem2.4@L673-L674 | h, D_h, xi, Q, d_gamma and the scaling c_r = r^{xi Q}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -390,9 +391,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.4#instantiate | source/paper.txt#proof-lem2.4-centre@L674-L677 | case z = 0
 EDGE: asm:setting | source/paper.txt#proof-lem2.4-centre@L674-L677 | Axiom IV (translation) and Weyl; translation invariance of whole-plane GFF modulo constants
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -419,9 +420,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem2.4@L663-L669 | setting
 EDGE: lem:2.4#instantiate | source/paper.txt#proof-lem2.4@L673-L675 | z = 0 estimate
 EDGE: lem:2.4#general-centre | source/paper.txt#proof-lem2.4@L674-L677 | general z
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -446,9 +447,9 @@ DEPS: eq:2.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:2.3 | source/paper.txt#proof-upper-params@L679-L696 | m, M define the threshold (2.7)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -476,9 +477,9 @@ EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-cover@L705-L708 | x ch
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#proof-upper-cover@L708-L712 | definition of Euclidean Hausdorff dimension gives the cover
 EDGE: aux:ballcontent | source/paper.txt#proof-upper-cover@L708-L712 | ball-content definition (1.8) with centres in X
 EDGE: eq:2.1 | source/paper.txt#proof-upper-cover@L714-L717 | I^{alpha,zeta} defined through X^{alpha,zeta}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -504,9 +505,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.2 | source/paper.txt#proof-upper-eq2.11@L751-L756 | with prob >= 1-eps, circle averages at centres of balls meeting X^{alpha,zeta} lie in [m,M]
 EDGE: thm:1.5#upper-euclid-cover | source/paper.txt#proof-upper-eq2.11@L751-L752 | r_i < delta^{1/x} from (2.9)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -532,9 +533,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#proof-upper-eq2.12@L787-L788 | cited independence of circle average and lateral field
 EDGE: asm:setting | source/paper.txt#proof-upper-eq2.12@L788-L792 | Axioms II and III: internal metric is a measurable function of (h - h_{2r_i}(z_i)) on B_{2r_i}(z_i)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -558,9 +559,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -581,13 +582,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.4
+DEPS: lem:2.4, thm:1.5#upper-params
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.4 | source/paper.txt#proof-upper-eq2.13@L803-L810 | Lemma 2.4 with p = l; O_r(r^{xi Q l}) absorbed into r^{o_delta(1)}
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-eq2.13@L803-L805 | the chosen l lies in (0,4 d_gamma/gamma^2), the range of p in Lemma 2.4
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -613,9 +615,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:2.3 | source/paper.txt#proof-upper-eq2.14@L811-L822 | M bounds the exponential on the event; m, M enter the tail
 EDGE: ext:standard-gaussian-tail | source/paper.txt#proof-upper-eq2.15@L823-L831 | Gaussian tail bound for h_{2r_i}(z_i) / log(1/2r_i)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -639,9 +641,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -662,16 +664,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.5#upper-independence, thm:1.5#upper-first-moment, thm:1.5#upper-second-moment, thm:1.5#upper-params
+DEPS: thm:1.5#upper-independence, thm:1.5#upper-first-moment, thm:1.5#upper-second-moment, thm:1.5#upper-params, thm:1.5#upper-euclid-cover
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5#upper-independence | source/paper.txt#proof-upper-exponent@L833-L838 | (2.12) equals the product of the two expectations
 EDGE: thm:1.5#upper-first-moment | source/paper.txt#proof-upper-exponent@L833-L838 | (2.13) exponent xi Q l
 EDGE: thm:1.5#upper-second-moment | source/paper.txt#proof-upper-exponent@L833-L838 | (2.14)-(2.15) exponents -l xi M and (m^2 and M^2)/2
 EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-exponent@L840-L844 | choice of x makes the exponent strictly larger than x
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.5#upper-euclid-cover | source/paper.txt#proof-upper-exponent@L842-L844 | (2.9) with delta <= eps^2 bounds eps^-1 sum r_i^x by eps
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -698,9 +701,9 @@ ROUTE_FOR: -
 EDGE: thm:1.5#upper-euclid-cover | source/paper.txt#eq-2.10@L717-L720 | the covers satisfying (2.9)
 EDGE: thm:1.5#upper-markov | source/paper.txt#proof-upper-eq2.11@L751-L776 | Markov step (2.11)
 EDGE: thm:1.5#upper-exponent | source/paper.txt#proof-upper-exponent@L833-L844 | bound of the sum of expectations
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -724,9 +727,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -755,9 +758,9 @@ EDGE: ext:standard-borel-cantelli | source/paper.txt#proof-upper-bc@L845-L846 | 
 EDGE: def:dimQ | source/paper.txt#eq-2.8@L698-L699 | conclusion is a bound on the quantum dimension (carrier change: Euclidean balls measured by sup of D_h to D_h content)
 EDGE: aux:ballcontent | source/paper.txt#proof-upper-bc@L845-L846 | content-to-dimension passage
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#proof-upper-bc@L845-L846 | H^l-content small at arbitrarily small scales implies dimension at most l
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -784,9 +787,9 @@ ROUTE_FOR: -
 EDGE: thm:1.5#upper-cover-to-dim | source/paper.txt#proof-upper-limit@L698-L704 | (2.8) at each l, zeta
 EDGE: lem:2.1 | source/paper.txt#proof-upper-limit@L700-L701 | dim^gamma(X cap T^alpha) <= dim^gamma X^{alpha,zeta} + zeta
 EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-limit@L698-L704 | range of admissible l; right side of (2.7) tends to the target as zeta tends to 0 (m, M continuous in zeta)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -813,9 +816,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#proof-upper@L679-L682 | setting
 EDGE: red:normalize | source/paper.txt#proof-upper@L650-L659 | standing reductions made at the start of Section 2.2
 EDGE: thm:1.5#upper-limit | source/paper.txt#proof-upper@L698-L704 | conclusion of the argument
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -839,9 +842,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -865,9 +868,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -893,9 +896,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dfg19-prop3.1 | source/paper.txt#proof-lem2.7@L885-L886 | cited with the stated K1, K2, A, c_r
 EDGE: asm:setting | source/paper.txt#proof-lem2.7@L885-L886 | c_r = r^{xi Q} scaling and setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -921,9 +924,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.7#instantiate | source/paper.txt#proof-lem2.7-centre@L886-L888 | case z = 0
 EDGE: asm:setting | source/paper.txt#proof-lem2.7-centre@L886-L888 | translation invariance, Axiom IV
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -950,9 +953,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem2.7@L876-L880 | setting
 EDGE: lem:2.7#instantiate | source/paper.txt#proof-lem2.7@L885-L886 | z = 0
 EDGE: lem:2.7#general-centre | source/paper.txt#proof-lem2.7@L886-L888 | general z
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -977,9 +980,9 @@ DEPS: lem:2.7
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.7 | source/paper.txt#proof-lem2.6-eq2.19@L889-L902 | Lemma 2.7 (with zeta/2) summed over polynomially many points and scales
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1000,14 +1003,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ghm15:lem3.13, hmp10:prop2.1
+DEPS: ghm15:lem3.13
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.13 | source/paper.txt#eq-2.21@L904-L905 | "see e.g. [GHM15, Lemma 3.13]": continuity modulus of the circle-average process
-EDGE: hmp10:prop2.1 | source/paper.txt#eq-2.21@L905-L905 | Lemma 3.13 itself follows from HMP Prop 2.1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1033,13 +1035,13 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.6#circleavg-continuity | source/paper.txt#eq-2.22@L915-L917 | (2.21) with r' = 1/n gives (2.22)
 EDGE: asm:setting | source/paper.txt#proof-lem2.6-annulus@L917-L919 | D_h is a length metric: every path from the inner to the outer circle crosses the thin annulus
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-G7/F3: the text says abs(1/n - r) <= 4r (typo for 4r^2); crossing argument (about 150 lines) is stated without proof; annulus inclusion checked for r < 0.0276 (S1 5.6).
+NOTE: SOURCE_GAP: S1-G7/F3: the crossing argument (about 150 lines) that an annulus inclusion B_{7/(8n)}(z') minus B_{5/(8n)}(z') in B_r(z) minus B_{r/2}(z) forces D_h(boundary B_r(z), boundary B_{r/2}(z)) >= D_h(boundary B_{7/(8n)}(z'), boundary B_{5/(8n)}(z')) is stated without proof (D_h is a length metric); the choice of n and z' has abs(1/n - r) <= 4r^2 in the TeX (paper.txt L911 shows 4r only because pdftotext drops the superscript); annulus inclusion checked for r < 0.0276 (S1 5.6).
 
 NODE: lem:2.6#conclude
 KIND: step
@@ -1061,9 +1063,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.6#lattice-union-bound | source/paper.txt#proof-lem2.6-conclude@L919-L923 | (2.20) at z' in place of z
 EDGE: lem:2.6#select-lattice-annulus | source/paper.txt#proof-lem2.6-conclude@L919-L923 | annulus inclusion and (2.22)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1089,9 +1091,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem2.6@L865-L870 | setting
 EDGE: lem:2.6#conclude | source/paper.txt#proof-lem2.6@L889-L927 | the proof concludes with the combination step
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1117,9 +1119,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: red:normalize | source/paper.txt#prop2.5-reduction@L858-L859 | "as in Section 2.2"
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#prop2.5-reduction@L858-L859 | countable stability on the Euclidean side, monotonicity on the quantum side for bounded pieces
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1146,9 +1148,9 @@ ROUTE_FOR: -
 EDGE: def:dimQ | source/paper.txt#prop2.5-quantum-cover@L939-L946 | definition of quantum dimension gives (2.24)
 EDGE: aux:ballcontent | source/paper.txt#prop2.5-quantum-cover@L939-L946 | ball-content definition with centres in the set
 EDGE: asm:setting | source/paper.txt#prop2.5-quantum-cover@L961-L965 | D_h is a length metric used for (2.27)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1174,9 +1176,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder | source/paper.txt#prop2.5-holder@L974-L977 | [DFG+19, Thm 1.7] as recalled in Remark 1.9: identity (U,D_h) to U is locally Holder with exponents chi < 1/(xi(Q+2))
 EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-holder@L973-L973 | tilde r_i < delta^{1/l} from (2.24)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1197,14 +1199,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.2, prop:2.5#holder-step
+DEPS: lem:2.2, prop:2.5#holder-step, prop:2.5#quantum-cover
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.2 | source/paper.txt#prop2.5-eq2.28@L978-L983 | lower bound of Lemma 2.2 at scale r_i < delta
 EDGE: prop:2.5#holder-step | source/paper.txt#prop2.5-eq2.28@L978-L979 | r_i < delta^{chi/l} makes the Lemma 2.2 threshold applicable
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-eq2.28@L978-L983 | each quantum ball meets X^{alpha,zeta} and r_i (2.25) is its Euclidean radius, so z_i is within r_i of X^{alpha,zeta}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1225,14 +1228,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.6, prop:2.5#quantum-cover
+DEPS: lem:2.6, prop:2.5#quantum-cover, prop:2.5#holder-step
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.6 | source/paper.txt#prop2.5-lem2.6@L984-L986 | lower bound of D_h(boundary B_{r_i}, boundary B_{r_i/2}) uniform over all centres and radii
 EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-lem2.6@L988-L990 | (2.27) upper bound by tilde r_i
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:2.5#holder-step | source/paper.txt#prop2.5-lem2.6@L984-L986 | r_i < delta^{chi/l} <= eps places the radii inside the range of Lemma 2.6
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1253,15 +1257,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.5#apply-lem2.2, prop:2.5#apply-lem2.6, prop:2.5#quantum-cover
+DEPS: prop:2.5#apply-lem2.2, prop:2.5#apply-lem2.6, prop:2.5#quantum-cover, eq:2.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.5#apply-lem2.2 | source/paper.txt#prop2.5-exponent@L992-L997 | (2.28) lower bound on h_{r_i}(z_i)
 EDGE: prop:2.5#apply-lem2.6 | source/paper.txt#prop2.5-exponent@L988-L1000 | tilde r_i >= r_i^{xi Q + zeta} e^{xi h}
 EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-exponent@L996-L1000 | sum of tilde r_i^l < delta from (2.24)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:2.3 | source/paper.txt#prop2.5-exponent@L991-L997 | m_{alpha,zeta} in the exponent xi(Q-m)+zeta
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1282,14 +1287,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.5#exponent-chain, aux:ballcontent
+DEPS: prop:2.5#exponent-chain, prop:2.5#quantum-cover, aux:ballcontent, eq:2.3
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:2.5#exponent-chain | source/paper.txt#prop2.5-claim@L1001-L1003 | (2.26) for every eps gives the Euclidean content of X^{alpha,zeta} at exponent (xi(Q-m)+zeta) l is zero
-EDGE: aux:ballcontent | source/paper.txt#prop2.5-claim@L1001-L1003 | translation of small sums of powers of Euclidean radii into dim^0 bound (carrier change D_h to Euclidean)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:2.5#exponent-chain | source/paper.txt#prop2.5-claim@L1000-L1003 | (2.26) for every eps gives the Euclidean content of X^{alpha,zeta} at exponent (xi(Q-m)+zeta) l is zero
+EDGE: aux:ballcontent | source/paper.txt#prop2.5-claim@L1000-L1003 | translation of small sums of powers of Euclidean radii into dim^0 bound (carrier change D_h to Euclidean)
+EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-claim@L1000-L1003 | the balls B_{r_i}(z_i) with sum of r_i powers small cover X^{alpha,zeta} (quantum balls lie in them)
+EDGE: eq:2.3 | source/paper.txt#prop2.5-claim@L932-L936 | m_{alpha,zeta} in the claim (2.23)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1318,9 +1325,9 @@ EDGE: lem:2.1 | source/paper.txt#prop2.5-limits@L937-L938 | dim^0 X^{alpha,zeta}
 EDGE: prop:2.5#reduce-bounded | source/paper.txt#prop2.5-limits@L928-L931 | extension from bounded pieces to arbitrary Borel X
 EDGE: def:thickPts | source/paper.txt#prop2.5-limits@L937-L938 | T^alpha of the set to which the claim is applied
 EDGE: eq:2.3 | source/paper.txt#prop2.5-limits@L937-L938 | m_{alpha,zeta} tends to alpha as zeta tends to 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1348,9 +1355,9 @@ EDGE: asm:setting | source/paper.txt#prop2.5@L851-L852 | setting of Theorem 1.5
 EDGE: def:thickPts | source/paper.txt#prop2.5@L851-L855 | T^alpha
 EDGE: def:dimQ | source/paper.txt#prop2.5@L851-L855 | dim^gamma_H
 EDGE: prop:2.5#limits | source/paper.txt#proof-prop2.5@L928-L1003 | conclusion of the proof
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1371,14 +1378,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.5, ghm15:thm4.1.lower
+DEPS: prop:2.5, ghm15:thm4.1.lower, red:normalize
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.5 | source/paper.txt#thm1.5-lower-proof@L856-L857 | "immediate consequence of Proposition 2.5"
 EDGE: ghm15:thm4.1.lower | source/paper.txt#thm1.5-lower-proof@L856-L857 | (1.11): dim^0(X cap T^alpha) = max(dim^0 X - alpha^2/2, 0); this is where independence of X and h enters
-TOPOLOGY_STATUS: PROPOSED
+EDGE: red:normalize | source/paper.txt#thm1.5-lower-proof@L856-L857 | (1.11) is for the normalized whole-plane GFF and deterministic bounded X; the consumer h is GFF plus continuous, so thick points and the additive constant are reduced first
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1404,9 +1412,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5#proof-upper | source/paper.txt#sec2.2@L649-L846 | upper bound (Section 2.2)
 EDGE: thm:1.5#proof-lower | source/paper.txt#sec2.3@L847-L857 | lower bound (Section 2.3)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1418,531 +1426,531 @@ KIND: heading
 SOURCE: source/paper.txt#heading:L570@L570-L570
 DISPOSITION: EXCLUDED
 REASON: section heading, no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:heading:L573
 KIND: heading
 SOURCE: source/paper.txt#heading:L573@L573-L573
 DISPOSITION: EXCLUDED
 REASON: subsection heading
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L575:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite:L575:GHM15@L575-L575
 DISPOSITION: EXCLUDED
 REASON: attribution only; the specific GHM results are modeled where used (ghm15:lem3.15, ghm15:lem3.13)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L579:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite:L579:GHM15@L579-L579
 DISPOSITION: EXCLUDED
 REASON: attribution only ("very similar to [GHM15, Lemma 4.3]"); not used as an input of any proof
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:lemma:2.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma:2.1@L582-L588
 DISPOSITION: NODE lem:2.1
 REASON: statement node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.1
 KIND: display
 SOURCE: source/paper.txt#eq:2.1@L586-L586
 DISPOSITION: NODE eq:2.1
 REASON: definition of X^{alpha,zeta}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L592
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L592@L592-L602
 DISPOSITION: NODE lem:2.1#thick-cover, lem:2.1#countable-stability
 REASON: proof split into the inclusion and the countable-stability step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.2
 KIND: display
 SOURCE: source/paper.txt#eq:2.2@L596-L596
 DISPOSITION: NODE lem:2.1#thick-cover
 REASON: inclusion (2.2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:lemma:2.2
 KIND: lemma
 SOURCE: source/paper.txt#lemma:2.2@L606-L614
 DISPOSITION: NODE lem:2.2
 REASON: statement node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.3
 KIND: display
 SOURCE: source/paper.txt#eq:2.3@L614-L614
 DISPOSITION: NODE eq:2.3
 REASON: definition of m and M
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L618:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite:L618:GHM15@L618-L618
 DISPOSITION: NODE lem:2.3#as-from-prob
 REASON: cited input of Lemma 2.3 (edge to ghm15:lem3.15)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:lemma:2.3
 KIND: lemma
 SOURCE: source/paper.txt#lemma:2.3@L620-L624
 DISPOSITION: NODE lem:2.3
 REASON: statement node = GHM15 Lemma 3.15
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L620:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite:L620:GHM15@L620-L620
 DISPOSITION: NODE lem:2.3
 REASON: same citation as the statement header of Lemma 2.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L627
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L627@L627-L647
 DISPOSITION: NODE lem:2.2#apply-lem2.3, lem:2.2#combine
 REASON: proof split into the application of Lemma 2.3 and the combination
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.4
 KIND: display
 SOURCE: source/paper.txt#eq:2.4@L631-L631
 DISPOSITION: NODE lem:2.2#combine
 REASON: estimate (2.4) from Lemma 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.5
 KIND: display
 SOURCE: source/paper.txt#eq:2.5@L636-L637
 DISPOSITION: NODE lem:2.2#apply-lem2.3
 REASON: added item: display (2.5) missing from the mechanical inventory
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:heading:L649
 KIND: heading
 SOURCE: source/paper.txt#heading:L649@L649-L649
 DISPOSITION: EXCLUDED
 REASON: subsection heading
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:L650:reductions-2.2
 KIND: proof-region
 SOURCE: source/paper.txt#L650:reductions-2.2@L650-L659
 DISPOSITION: NODE red:normalize
 REASON: added item: standing reductions of Section 2.2 (conditioning on X, countable stability, Markov property, Weyl scaling)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L654:MS17
 KIND: citation
 SOURCE: source/paper.txt#cite:L654:MS17@L654-L654
 DISPOSITION: NODE ext:ms17-prop2.8
 REASON: cited standard result used in the reduction
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:lemma:2.4
 KIND: lemma
 SOURCE: source/paper.txt#lemma:2.4@L663-L669
 DISPOSITION: NODE lem:2.4
 REASON: statement node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.6
 KIND: display
 SOURCE: source/paper.txt#eq:2.6@L665-L666
 DISPOSITION: NODE lem:2.4
 REASON: display (2.6) is the statement of Lemma 2.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L673
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L673@L673-L677
 DISPOSITION: NODE lem:2.4#instantiate, lem:2.4#general-centre, ext:dfg19-prop3.9
 REASON: proof split into the DFG+19 Prop 3.9 application and the general-centre transfer
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L679
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L679@L679-L846
 DISPOSITION: NODE thm:1.5#proof-upper, thm:1.5#upper-params, thm:1.5#upper-euclid-cover, thm:1.5#upper-markov, thm:1.5#upper-independence, thm:1.5#upper-first-moment, thm:1.5#upper-second-moment, thm:1.5#upper-exponent, thm:1.5#upper-tail-2.10, thm:1.5#upper-cover-to-dim, thm:1.5#upper-limit
 REASON: proof of the upper bound, split into its parameter choice, covers, Markov, factorization, two expectations, exponent, Borel-Cantelli and limit steps
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.7
 KIND: display
 SOURCE: source/paper.txt#eq:2.7@L690-L696
 DISPOSITION: NODE thm:1.5#upper-params
 REASON: threshold for l
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.8
 KIND: display
 SOURCE: source/paper.txt#eq:2.8@L699-L699
 DISPOSITION: NODE thm:1.5#upper-cover-to-dim
 REASON: claim dim^gamma X^{alpha,zeta} <= l
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.9
 KIND: display
 SOURCE: source/paper.txt#eq:2.9@L711-L711
 DISPOSITION: NODE thm:1.5#upper-euclid-cover
 REASON: Euclidean cover condition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.10
 KIND: display
 SOURCE: source/paper.txt#eq:2.10@L723-L723
 DISPOSITION: NODE thm:1.5#upper-tail-2.10
 REASON: claim (2.10)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.11
 KIND: display
 SOURCE: source/paper.txt#eq:2.11@L765-L775
 DISPOSITION: NODE thm:1.5#upper-markov
 REASON: Markov bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.12
 KIND: display
 SOURCE: source/paper.txt#eq:2.12@L780-L782
 DISPOSITION: NODE thm:1.5#upper-independence
 REASON: summand and its factorization
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L787:DS11
 KIND: citation
 SOURCE: source/paper.txt#cite:L787:DS11@L787-L787
 DISPOSITION: NODE ext:ds11-circleavg-indep
 REASON: cited independence used in the factorization
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.13
 KIND: display
 SOURCE: source/paper.txt#eq:2.13@L804-L808
 DISPOSITION: NODE thm:1.5#upper-first-moment
 REASON: first expectation
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.14
 KIND: display
 SOURCE: source/paper.txt#eq:2.14@L811-L818
 DISPOSITION: NODE thm:1.5#upper-second-moment
 REASON: second expectation bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.15
 KIND: display
 SOURCE: source/paper.txt#eq:2.15@L825-L831
 DISPOSITION: NODE thm:1.5#upper-second-moment
 REASON: Gaussian tail bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:heading:L847
 KIND: heading
 SOURCE: source/paper.txt#heading:L847@L847-L847
 DISPOSITION: EXCLUDED
 REASON: subsection heading
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proposition:2.5
 KIND: proposition
 SOURCE: source/paper.txt#proposition:2.5@L851-L855
 DISPOSITION: NODE prop:2.5
 REASON: frozen anchor (root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.16
 KIND: display
 SOURCE: source/paper.txt#eq:2.16@L854-L854
 DISPOSITION: NODE prop:2.5
 REASON: display is the conclusion of Prop 2.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:L856:thm1.5-lower-deduction
 KIND: proof-region
 SOURCE: source/paper.txt#L856:thm1.5-lower-deduction@L856-L857
 DISPOSITION: NODE thm:1.5#proof-lower
 REASON: added item: lower bound of Thm 1.5 as consequence of Prop 2.5 and (1.11)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:L858:reductions-2.3
 KIND: proof-region
 SOURCE: source/paper.txt#L858:reductions-2.3@L858-L863
 DISPOSITION: NODE prop:2.5#reduce-bounded
 REASON: added item: reduction of Prop 2.5 to the whole-plane GFF and bounded X
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:lemma:2.6
 KIND: lemma
 SOURCE: source/paper.txt#lemma:2.6@L865-L870
 DISPOSITION: NODE lem:2.6
 REASON: statement node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.17
 KIND: display
 SOURCE: source/paper.txt#eq:2.17@L870-L870
 DISPOSITION: NODE lem:2.6
 REASON: conclusion of Lemma 2.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:lemma:2.7
 KIND: lemma
 SOURCE: source/paper.txt#lemma:2.7@L876-L880
 DISPOSITION: NODE lem:2.7
 REASON: statement node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.18
 KIND: display
 SOURCE: source/paper.txt#eq:2.18@L881-L881
 DISPOSITION: NODE lem:2.7
 REASON: conclusion of Lemma 2.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L885
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L885@L885-L888
 DISPOSITION: NODE lem:2.7#instantiate, lem:2.7#general-centre, ext:dfg19-prop3.1
 REASON: proof split into the DFG+19 Prop 3.1 application and the general-centre transfer
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L889
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L889@L889-L927
 DISPOSITION: NODE lem:2.6#lattice-union-bound, lem:2.6#circleavg-continuity, lem:2.6#select-lattice-annulus, lem:2.6#conclude
 REASON: proof of Lemma 2.6 split into union bound, continuity input, lattice and annulus choice, and the closing combination
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.19
 KIND: display
 SOURCE: source/paper.txt#eq:2.19@L893-L893
 DISPOSITION: NODE lem:2.6#lattice-union-bound
 REASON: union bound over lattice
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.20
 KIND: display
 SOURCE: source/paper.txt#eq:2.20@L903-L903
 DISPOSITION: NODE lem:2.6#lattice-union-bound
 REASON: union bound over n
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L904:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite:L904:GHM15@L904-L904
 DISPOSITION: NODE lem:2.6#circleavg-continuity
 REASON: cited continuity lemma (edge to ghm15:lem3.13)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:cite:L905:HMP10
 KIND: citation
 SOURCE: source/paper.txt#cite:L905:HMP10@L905-L905
 DISPOSITION: NODE lem:2.6#circleavg-continuity
 REASON: cited modulus (edge to hmp10:prop2.1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.21
 KIND: display
 SOURCE: source/paper.txt#eq:2.21@L906-L908
 DISPOSITION: NODE lem:2.6#circleavg-continuity
 REASON: added item: display (2.21) missing from the mechanical inventory
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.22
 KIND: display
 SOURCE: source/paper.txt#eq:2.22@L916-L916
 DISPOSITION: NODE lem:2.6#select-lattice-annulus
 REASON: comparison (2.22)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:proof:L928
 KIND: proof-region
 SOURCE: source/paper.txt#proof:L928@L928-L1003
-DISPOSITION: NODE prop:2.5, prop:2.5#quantum-cover, prop:2.5#holder-step, prop:2.5#apply-lem2.2, prop:2.5#apply-lem2.6, prop:2.5#exponent-chain, prop:2.5#claim-2.23, prop:2.5#limits, thm:1.5#proof-lower
-REASON: proof of the lower bound (proof of Prop 2.5) split into its cover, Holder, two applications, exponent chain, claim and limits
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE prop:2.5, prop:2.5#quantum-cover, prop:2.5#holder-step, prop:2.5#apply-lem2.2, prop:2.5#apply-lem2.6, prop:2.5#exponent-chain, prop:2.5#claim-2.23, prop:2.5#limits
+REASON: proof of the lower bound (this is the proof of Prop 2.5) split into its cover, Holder, two applications, exponent chain, claim and limits; the short deduction of the Thm 1.5 lower bound is item inv:L856:thm1.5-lower-deduction
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.23
 KIND: display
 SOURCE: source/paper.txt#eq:2.23@L936-L936
 DISPOSITION: NODE prop:2.5#claim-2.23
 REASON: claim (2.23)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.24
 KIND: display
 SOURCE: source/paper.txt#eq:2.24@L945-L945
 DISPOSITION: NODE prop:2.5#quantum-cover
 REASON: quantum cover condition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.25
 KIND: display
 SOURCE: source/paper.txt#eq:2.25@L949-L949
 DISPOSITION: NODE prop:2.5#quantum-cover
 REASON: definition of r_i
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.26
 KIND: display
 SOURCE: source/paper.txt#eq:2.26@L958-L958
 DISPOSITION: NODE prop:2.5#exponent-chain
 REASON: claim (2.26)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.27
 KIND: display
 SOURCE: source/paper.txt#eq:2.27@L964-L964
 DISPOSITION: NODE prop:2.5#quantum-cover
 REASON: upper bound (2.27)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:eq:2.28
 KIND: display
 SOURCE: source/paper.txt#eq:2.28@L982-L982
 DISPOSITION: NODE prop:2.5#apply-lem2.2
 REASON: lower bound on circle averages
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:L973:holder-step
 KIND: proof-region
 SOURCE: source/paper.txt#L973:holder-step@L973-L978
 DISPOSITION: NODE prop:2.5#holder-step
 REASON: added item: Holder continuity input (DFG+19 Thm 1.7) for the Euclidean radii
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ITEM: inv:L1001:thm1.5-assembly
 KIND: proof-region
 SOURCE: source/paper.txt#L1001:thm1.5-assembly@L570-L1003
 DISPOSITION: NODE thm:1.5#proof
 REASON: added item: assembly of Section 2 into the proof of Theorem 1.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 
 ## Report
 

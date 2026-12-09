@@ -36,9 +36,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -62,9 +62,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -88,9 +88,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -116,9 +116,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dzz18-dgamma | source/paper.txt#eq-1.5@L242-L242 | d_gamma>2 as the LQG dimension exponent is imported from [DG18, DZZ18, GHS17]
 EDGE: ext:dg18-dgamma | source/paper.txt#eq-1.5@L242-L242 | same exponent, [DG18] reference for the existence of d_gamma
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -142,9 +142,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: ASSUMED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -169,9 +169,9 @@ DEPS: eq:1.5
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.5 | source/paper.txt#eq-1.5@L239-L246 | uses Q=2/gamma+gamma/2 (>2 because gamma<2) and xi=gamma/d_gamma with d_gamma>2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -186,7 +186,7 @@ CONTRACT_ID: A.ext_standard_hausdorff_measure
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (X,d) metric space
 SOURCE_QUANTIFIERS: X, Delta
-SOURCE_CONCLUSION: H^Delta is an outer measure; dimension is monotone and countably stable; dim_H X = inf{Delta : H^Delta(X)=0}; dim_H C = 2
+SOURCE_CONCLUSION: H^Delta is an outer measure; dimension is monotone and countably stable; dim_H X = inf{Delta : H^Delta(X)=0}; dim_H C = 2; dim_H of an interval of R is 1 (<=1 suffices)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -195,9 +195,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -210,7 +210,7 @@ STATEMENT_SOURCE: external:standard#holder-dim
 PROOF_SOURCE: -
 CONTRACT_ID: A.ext_standard_holder_dim
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: f:(X,d)->(Y,d') locally Hoelder with exponent a in (0,1] on a set A
+SOURCE_HYPOTHESES: f:(X,d)->(Y,d') locally Hoelder with exponent a>0 on a set A
 SOURCE_QUANTIFIERS: f, A, a
 SOURCE_CONCLUSION: dim_H f(A) <= dim_H A / a (local version via countable stability)
 CONSTANT_SCOPE: none
@@ -221,9 +221,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -247,9 +247,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -273,9 +273,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -299,9 +299,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -325,9 +325,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -352,9 +352,9 @@ DEPS: ext:standard-hausdorff-measure
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#eq-1.8@L303-L309 | comparison of ball covers with covers by arbitrary sets: diam(B_r)<=2r and a set E_j is inside the ball B(x_j,diam E_j+eta_j); dimension = threshold of H^Delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -380,9 +380,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.8 | source/paper.txt#dim-defs@L303-L309 | the Hausdorff dimension of (X,D_h) is defined from the content (1.8)
 EDGE: aux:ballcontent | source/paper.txt#dim-defs@L303-L309 | carrier change: the paper's ball-content dimension is represented by Mathlib dimH (AUTO-2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -407,9 +407,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L336-L338 | h is the whole-plane GFF plus continuous function whose circle averages h_eps(z) are used
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -435,9 +435,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L312-L314 | GFF plus a continuous function decomposition h=g+f (Definition 1.2)
 EDGE: ext:base-circleavg-version | source/paper.txt#eq-1.10@L336-L338 | continuous version H_g for the GFF part g
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -464,9 +464,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L312-L314 | h is a GFF plus a continuous function
 EDGE: ext:base-circleavg-version | source/paper.txt#eq-1.10@L336-L338 | GFF case
 EDGE: aux:circleAvgVersion#add-continuous | source/paper.txt#eq-1.10@L336-L338 | extend from the GFF part to g+f
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -491,9 +491,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L336-L338 | definition of version of h_eps(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -520,9 +520,9 @@ ROUTE_FOR: -
 EDGE: thm:1.3 | source/paper.txt#thm1.3@L284-L285 | existence of D (the existence half of Theorem 1.3)
 EDGE: ext:base-gff-existence | source/paper.txt#thm1.3@L284-L285 | the field h (take f=0)
 EDGE: aux:circleAvgVersion | source/paper.txt#eq-1.10@L336-L338 | version H for that h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -547,9 +547,9 @@ DEPS: ext:gm19c-thm1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:gm19c-thm1.2 | source/paper.txt#thm1.3@L286-L289 | the cited existence/uniqueness result
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -575,9 +575,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:gm19c-thm1.2 | source/paper.txt#thm1.3@L286-L289 | existence and uniqueness is the cited theorem
 EDGE: thm:1.3#reexport | source/paper.txt#thm1.3@L286-L294 | bridge to the base predicate (R6)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -605,9 +605,9 @@ EDGE: rem:1.9 | source/paper.txt#rem1.9@L471-L480 | apply the upper Hoelder dime
 EDGE: def:dimQ | source/paper.txt#dim-defs@L303-L314 | monotonicity of dimension: A subset of C
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#dim-defs@L303-L314 | monotonicity of Hausdorff dimension and dim_H C = 2
 EDGE: par:gamma-facts | source/paper.txt#rem1.9@L471-L480 | xi(Q-2)>0 so the bound is finite
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -632,9 +632,9 @@ DEPS: thm:1.4.det
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4.det | source/paper.txt#thm1.4@L317-L326 | deterministic statement applied to the deterministic Borel set X(omega')
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -664,9 +664,9 @@ EDGE: aux:ballcontent | source/paper.txt#thm1.4@L312-L316 | dim^0_H X is the pap
 EDGE: par:gamma-facts | source/paper.txt#thm1.4@L322-L326 | xi,Q constants of (1.9)
 EDGE: thm:1.4#proof | source/paper.txt#sec3@L1004-L1093 | proof of Section 3 (upper bound for dim^0 from Theorem 1.5, lower bound for dim^0)
 EDGE: aux:dimQ-finite | source/paper.txt#thm1.4@L322-L326 | finiteness of dim^gamma_H X needed for the formula to be meaningful
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -676,7 +676,7 @@ NODE: thm:1.4.indep
 KIND: theorem
 TITLE: Theorem 1.4, random Borel set independent from h (R2 product form)
 STATEMENT_SOURCE: source/paper.txt#thm1.4@L322-L326
-PROOF_SOURCE: source/paper.txt#thm1.4@L322-L326
+PROOF_SOURCE: source/paper.txt#L317@L317-L321
 CONTRACT_ID: paper.thm_1_4_indep
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (Omega',P') probability space; X(omega') Borel for every omega'; h on (Omega,P) independent of X by the product structure; asm:setting
@@ -692,9 +692,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.4@L312-L326 | setting
 EDGE: thm:1.4#indep-reduce | source/paper.txt#thm1.4@L317-L326 | reduce to the deterministic case for each omega'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -719,9 +719,9 @@ DEPS: thm:1.5.det
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5.det | source/paper.txt#thm1.5@L355-L362 | deterministic statement applied to X(omega') for every omega'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -753,9 +753,9 @@ EDGE: par:gamma-facts | source/paper.txt#thm1.5@L355-L362 | Q-alpha>=Q-2>0 so th
 EDGE: aux:version-unique | source/paper.txt#thm1.5@L336-L338 | anchor holds for every version H while the proof of Section 2 uses one continuous version
 EDGE: aux:dimQ-finite | source/paper.txt#thm1.5@L355-L362 | finiteness conjunct of the anchor
 EDGE: thm:1.5#proof | source/paper.txt#sec2@L570-L1003 | upper bound (Section 2.2) and lower bound (Section 2.3)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -765,7 +765,7 @@ NODE: thm:1.5.indep
 KIND: theorem
 TITLE: Theorem 1.5, random Borel set independent from h (R2 product form)
 STATEMENT_SOURCE: source/paper.txt#thm1.5@L355-L362
-PROOF_SOURCE: source/paper.txt#thm1.5@L355-L362
+PROOF_SOURCE: source/paper.txt#L317@L317-L321
 CONTRACT_ID: paper.thm_1_5_indep
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: product space; X(omega') Borel; alpha in [-2,2]; H version; asm:setting
@@ -781,9 +781,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.5@L346-L362 | setting
 EDGE: thm:1.5#indep-reduce | source/paper.txt#thm1.5@L346-L362 | reduce to the deterministic case for each omega'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -809,13 +809,13 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: par:gamma-facts | source/paper.txt#cor1.6@L367-L370 | Q^2-2x>=Q^2-4>=0 and Q-alpha*>0
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.6@L367-L370 | dim^0_H X<=dim_H C=2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Closed-form check in S1 section 3 (Cor 1.6). The paper says 'immediate corollary'; this algebra is not displayed.
+NOTE: SOURCE_GAP: S1-G14 (the paper calls Cor 1.6 an 'immediate corollary' and does not display this algebra: radicand Q^2-2x >= Q^2-4 >= 0, alpha* in [0,gamma], x-alpha*^2/2 = alpha*(Q-alpha*) >= 0 so the max is inactive, alpha*/xi solves the KPZ quadratic). Closed-form check in S1 section 3 (Cor 1.6).
 
 NODE: cor:1.6#select-root
 KIND: step
@@ -832,19 +832,22 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#lower-dgamma-bound, par:gamma-facts, cor:1.6#alpha-star
+DEPS: thm:1.4#lower-dgamma-bound, red:normalize, ext:standard-hausdorff-measure, asm:setting, par:gamma-facts, cor:1.6#alpha-star
 ROUTES: -
 ROUTE_FOR: -
-EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#cor1.6@L365-L370 | a.s. dim^gamma_H X<=d_gamma for the Borel set X (the a-priori bound established in the proof of Thm 1.4)
+EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#cor1.6@L365-L370 | a.s. dim^gamma_H X<=d_gamma for bounded deterministic X with normalized h (the a-priori bound of the proof of Thm 1.4)
 EDGE: par:gamma-facts | source/paper.txt#cor1.6@L367-L370 | d_gamma=gamma/xi<Q/xi because gamma<2<Q
 EDGE: cor:1.6#alpha-star | source/paper.txt#cor1.6@L367-L370 | the two roots are alpha*/xi and (2Q-alpha*)/xi
-TOPOLOGY_STATUS: PROPOSED
+EDGE: red:normalize | source/paper.txt#cor1.6@L365-L370 | transfer of the bound from bounded X and normalized h to arbitrary Borel X and h = GFF plus continuous function
+EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.6@L365-L370 | countable stability: dim^gamma_H X = sup_n dim^gamma_H (X cap B_n(0)) <= d_gamma
+EDGE: asm:setting | source/paper.txt#cor1.6@L365-L370 | setting
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-section-3 (paper calls Cor 1.6 immediate from Thms 1.4 and 1.5 but Theorem 1.4 as an equation determines s only up to two roots). The a.s. bound s<=d_gamma cannot come from Cor 1.7 (circular: Cor 1.7 uses Cor 1.6 with X=C); Writer: it comes from the a-priori bound thm:1.4#lower-dgamma-bound (slice C, AUTO-11), not from a root.
+NOTE: SOURCE_GAP: S1-section-3 / S2-P6 (the paper calls Cor 1.6 immediate from Thms 1.4 and 1.5, but (1.9) determines s = dim^gamma_H X only up to two roots; the a.s. bound s<=d_gamma for arbitrary Borel X cannot come from Cor 1.7, which is circular, so it comes from the a-priori bound thm:1.4#lower-dgamma-bound (slice C, AUTO-11, bounded normalized case) extended by red:normalize and countable stability).
 
 NODE: cor:1.6.det
 KIND: theorem
@@ -872,9 +875,9 @@ EDGE: thm:1.4.det | source/paper.txt#cor1.6@L365-L366 | 'immediate corollary of 
 EDGE: thm:1.5.det | source/paper.txt#cor1.6@L365-L366 | (1.12) at alpha=alpha* gives dim^gamma(X cap T^alpha*)
 EDGE: cor:1.6#alpha-star | source/paper.txt#cor1.6@L367-L370 | alpha* in [-2,2], max inactive, alpha*/xi solves KPZ
 EDGE: cor:1.6#select-root | source/paper.txt#cor1.6@L365-L370 | identify dim^gamma X with the root alpha*/xi
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -899,9 +902,9 @@ DEPS: cor:1.6.det
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:1.6.det | source/paper.txt#cor1.6@L365-L370 | deterministic statement applied to X(omega')
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -911,7 +914,7 @@ NODE: cor:1.6.indep
 KIND: theorem
 TITLE: Corollary 1.6, random Borel set independent from h (R2 product form)
 STATEMENT_SOURCE: source/paper.txt#cor1.6@L367-L370
-PROOF_SOURCE: source/paper.txt#cor1.6@L367-L370
+PROOF_SOURCE: source/paper.txt#L317@L317-L321
 CONTRACT_ID: paper.cor_1_6_indep
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: product space; X(omega') Borel; H version; asm:setting
@@ -927,9 +930,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.6@L365-L370 | setting
 EDGE: cor:1.6#indep-reduce | source/paper.txt#cor1.6@L365-L370 | reduction to deterministic case
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -956,13 +959,13 @@ ROUTE_FOR: -
 EDGE: cor:1.6.det | source/paper.txt#cor1.7@L372-L373 | Corollary 1.6 applied with X=U=C
 EDGE: par:gamma-facts | source/paper.txt#cor1.7@L372-L374 | sqrt(Q^2-4)=2/gamma-gamma/2 uses gamma<=2
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.7@L372-L374 | dim_H C=2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Paper's one-line argument (L372-L374) leaves this algebra undisplayed; checked in S1 section 3.
+NOTE: SOURCE_GAP: S1-G14 (the paper's one-line argument at L372-L374 leaves undisplayed that alpha*(2)=Q-sqrt(Q^2-4)=Q-(2/gamma-gamma/2)=gamma, using gamma<2); checked in S1 section 3.
 
 NODE: cor:1.7#value-d
 KIND: step
@@ -979,19 +982,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.5.det, par:gamma-facts, cor:1.7#apply-1.6
+DEPS: thm:1.5.det, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5.det | source/paper.txt#cor1.7@L372-L375 | (1.12) with X=C and alpha=gamma
-EDGE: par:gamma-facts | source/paper.txt#cor1.7@L372-L375 | Q-gamma=2*(4-gamma^2)/(2*gamma)>0 and (2-gamma^2/2)*2*gamma/(4-gamma^2)=gamma
-EDGE: cor:1.7#apply-1.6 | source/paper.txt#cor1.7@L372-L375 | transfer the value from T^gamma to the whole plane
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#cor1.7@L372-L375 | Q-gamma=(4-gamma^2)/(2*gamma)>0 and (2-gamma^2/2)*2*gamma/(4-gamma^2)=gamma
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S1 section 3 (Cor 1.7). NOTE: EXTRACTION_SPEC lists (1.11) with X=C as an input of Cor 1.7; the paper text L372-L375 uses only Cor 1.6 (and Thm 1.5 via the value gamma/xi); I did not add an edge to ghm15:thm4.1.lower (it is already below thm:1.5.det). Orchestrator to confirm.
+NOTE: SOURCE_GAP: S1-G14 (closed-form evaluation of (1.12) at X=C, alpha=gamma, not displayed in the paper; checked in S1 section 3). EXTRACTION_SPEC lists (1.11) with X=C as an input of Cor 1.7; the paper's argument (L372-L375) uses only Cor 1.6 and (1.12), so no edge to ghm15:thm4.1.lower is added (it is below thm:1.5.det).
 
 NODE: cor:1.7
 KIND: theorem
@@ -1016,9 +1018,9 @@ EDGE: def:thickPts | source/paper.txt#cor1.7@L375-L375 | T_h^gamma
 EDGE: def:dimQ | source/paper.txt#cor1.7@L375-L375 | quantum dimension
 EDGE: cor:1.7#apply-1.6 | source/paper.txt#cor1.7@L372-L374 | dim^gamma C equals dim^gamma T^gamma
 EDGE: cor:1.7#value-d | source/paper.txt#cor1.7@L372-L375 | common value d_gamma
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1047,9 +1049,9 @@ EDGE: def:dimQ | source/paper.txt#thm1.8@L405-L425 | quantum dimension
 EDGE: aux:ballcontent | source/paper.txt#thm1.8@L405-L425 | Euclidean dimension via dimH
 EDGE: par:gamma-facts | source/paper.txt#thm1.8@L405-L425 | real square roots and positive denominators in (1.14)
 EDGE: thm:1.8.quantum#proof | source/paper.txt#sec4@L1148-L1260 | proof of (1.14)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1078,9 +1080,9 @@ EDGE: def:dimQ | source/paper.txt#thm1.8@L426-L440 | quantum dimension
 EDGE: aux:ballcontent | source/paper.txt#thm1.8@L426-L440 | Euclidean dimension via dimH
 EDGE: par:gamma-facts | source/paper.txt#thm1.8@L426-L440 | radicand positivity and thresholds in (1.15)
 EDGE: thm:1.8.euclid#proof | source/paper.txt#sec4@L1326-L1457 | proof of (1.15)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1105,10 +1107,10 @@ DEPS: dfg19:thm1.7.holder, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder | source/paper.txt#rem1.9@L471-L477 | the cited bi-Hoelder statement, existence halves
-EDGE: par:gamma-facts | source/paper.txt#rem1.9@L471-L477 | xi(Q-2)>0 and the exponents are in (0,1]
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#rem1.9@L471-L477 | xi(Q-2)>0 and 1/(xi(Q+2))>0, so the exponent ranges are nonempty (no restriction to exponents <=1 is needed, see ext:standard-holder-dim)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1135,9 +1137,9 @@ ROUTE_FOR: -
 EDGE: rem:1.9#exponents-countable | source/paper.txt#rem1.9@L476-L477 | simultaneous local Hoelder exponents
 EDGE: ext:standard-holder-dim | source/paper.txt#rem1.9@L476-L480 | dim f(X) <= dim X / a for locally a-Hoelder f
 EDGE: def:dimQ | source/paper.txt#rem1.9@L476-L480 | carrier change: dimQ X is the dimension of the image of X in (C,D_h)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1164,9 +1166,9 @@ ROUTE_FOR: -
 EDGE: rem:1.9#exponents-countable | source/paper.txt#rem1.9@L476-L477 | simultaneous local Hoelder exponents for the inverse
 EDGE: ext:standard-holder-dim | source/paper.txt#rem1.9@L476-L480 | Hoelder-image bound applied to the inverse map on D_h(X)
 EDGE: def:dimQ | source/paper.txt#rem1.9@L476-L480 | carrier change between (C,D_h) and (C,Euclid)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1195,9 +1197,9 @@ EDGE: def:dimQ | source/paper.txt#rem1.9@L471-L480 | quantum dimension
 EDGE: aux:ballcontent | source/paper.txt#rem1.9@L471-L480 | Euclidean dimension via dimH
 EDGE: rem:1.9#upper | source/paper.txt#rem1.9@L476-L480 | upper half
 EDGE: rem:1.9#lower | source/paper.txt#rem1.9@L476-L480 | lower half
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1222,9 +1224,9 @@ DEPS: par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: par:gamma-facts | source/paper.txt#thm1.8@L426-L440 | radicand 4-2Q*xi*s+xi^2*s^2>0 for s<2/(xi*Q); signs of Q and xi
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1249,9 +1251,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L490-L497 | D_h is a continuous metric: D_h-topology equals the Euclidean topology (carrier change)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1272,20 +1274,21 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:1.1, def:dimQ, ext:standard-holder-dim, asm:setting
+DEPS: def:1.1, def:dimQ, ext:standard-holder-dim, ext:standard-hausdorff-measure, asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:1.1 | source/paper.txt#cor1.10@L497-L498 | D_h-length of a curve and D_h-rectifiable
 EDGE: def:dimQ | source/paper.txt#cor1.10@L497-L498 | dimension in the metric space (X,D_h)
 EDGE: ext:standard-holder-dim | source/paper.txt#cor1.10@L497-L498 | Lipschitz images do not raise dimension
 EDGE: asm:setting | source/paper.txt#cor1.10@L497-L498 | D_h a length-type metric with finite values
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.10@L497-L498 | the Euclidean dimension of the parameter interval [0,len] is <= 1
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: G13 (S1): arc-length reparametrization and Lipschitz image; the paper's one-line proof asserts the dimension 'is 1' (only <=1 is needed; constant paths have dimension 0).
+NOTE: SOURCE_GAP: S1-G13 (the paper's one-line proof asserts that the D_h-Hausdorff dimension of a rectifiable curve 'is 1'; the arc-length reparametrization as a 1-Lipschitz surjection [0,len] -> image and the Lipschitz-image dimension bound are made explicit here; only <=1 is needed, constant paths have dimension 0).
 
 NODE: cor:1.10#apply-1.15
 KIND: step
@@ -1310,9 +1313,9 @@ EDGE: cor:1.10#rect-dim | source/paper.txt#cor1.10@L497-L498 | s<=1
 EDGE: cor:1.10#image-borel | source/paper.txt#cor1.10@L497-L498 | image is Borel so Theorem 1.8 applies
 EDGE: eq:1.15#h-monotone | source/paper.txt#cor1.10@L497-L498 | h(s)<=h(1) for s<=1
 EDGE: par:gamma-facts | source/paper.txt#cor1.10@L497-L498 | xi*Q<2 gives 1<2/(xi*Q); radicand xi^2-2Q*xi+4>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1340,9 +1343,9 @@ EDGE: asm:setting | source/paper.txt#cor1.10@L490-L496 | setting
 EDGE: def:1.1 | source/paper.txt#cor1.10@L490-L496 | D_h-length and rectifiable
 EDGE: aux:ballcontent | source/paper.txt#cor1.10@L490-L496 | Euclidean dimension via dimH
 EDGE: cor:1.10#apply-1.15 | source/paper.txt#cor1.10@L497-L498 | the proof
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1367,9 +1370,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L490-L496 | D_h finite continuous metric on C
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1396,9 +1399,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L490-L496 | setting
 EDGE: cor:1.10.rectifiable | source/paper.txt#cor1.10@L490-L496 | geodesics are rectifiable
 EDGE: cor:1.10#geodesic-rectifiable | source/paper.txt#cor1.10@L490-L496 | finite length
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1423,9 +1426,9 @@ DEPS: eq:1.5
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.5 | source/paper.txt#cor1.10@L503-L506 | definitions of Q and xi evaluated at gamma=sqrt(8/3)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1446,18 +1449,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: par:sqrt83-values, cor:1.10.rectifiable
+DEPS: par:sqrt83-values
 ROUTES: -
 ROUTE_FOR: -
-EDGE: par:sqrt83-values | source/paper.txt#cor1.10@L503-L506 | the parameter values
-EDGE: cor:1.10.rectifiable | source/paper.txt#cor1.10@L503-L506 | bound (1.17) at the specialised parameters
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:sqrt83-values | source/paper.txt#cor1.10@L503-L506 | the parameter values xi=1/sqrt6, Q=5/sqrt6 substituted into xi*(Q-xi+sqrt(xi^2-2*Q*xi+4))
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Arithmetic checked in S1 section 3. Overlaps the pre-marked exposition range L503-L512 only for the frozen range L503-L506.
+NOTE: SOURCE_GAP: S1-G14 (arithmetic (4+sqrt15)/6 stated at L504-L506 without display; checked in S1 section 3). Overlaps the pre-marked exposition range L503-L512 only for the frozen range L503-L506.
 
 NODE: cor:1.10.sqrt83
 KIND: theorem
@@ -1480,9 +1482,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L503-L506 | setting at gamma=sqrt(8/3)
 EDGE: cor:1.10.rectifiable | source/paper.txt#cor1.10@L503-L506 | general bound (1.17)
 EDGE: cor:1.10#sqrt83-arith | source/paper.txt#cor1.10@L503-L506 | evaluate (1.17) at xi=1/sqrt6, Q=5/sqrt6
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1507,9 +1509,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.11@L523-L527 | D_h continuous metric so the open set U exists
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1537,9 +1539,9 @@ EDGE: thm:1.8.euclid | source/paper.txt#cor1.11@L520-L527 | 'from this and Theor
 EDGE: cor:1.11#boundary-borel | source/paper.txt#cor1.11@L520-L527 | X Borel
 EDGE: eq:1.15#h-monotone | source/paper.txt#cor1.11@L520-L527 | h(s)<=h(2) for s<=2
 EDGE: par:sqrt83-values | source/paper.txt#cor1.11@L520-L527 | xi*Q=5/6 so 2<12/5
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1564,13 +1566,13 @@ DEPS: par:sqrt83-values
 ROUTES: -
 ROUTE_FOR: -
 EDGE: par:sqrt83-values | source/paper.txt#cor1.11@L523-L527 | the parameter values
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Arithmetic checked in S1 section 3; the Mathematica comment at tex:L527 uses the inverse form and is consistent.
+NOTE: SOURCE_GAP: S1-G14 (the value (3+2 sqrt2)/3 is stated at L528 without display; arithmetic checked in S1 section 3; the Mathematica comment at tex:L527 uses the inverse form and is consistent).
 
 NODE: cor:1.11
 KIND: theorem
@@ -1587,16 +1589,17 @@ FROZEN_FILE: LQGMetricKPZ/Frozen/Anchors/cor_1_11_of_dGamma.lean
 FROZEN_DECL: LQGMetricKPZ.cor_1_11_of_dGamma
 FROZEN_ANCHOR_ID: thm.cor_1_11_of_dGamma.v1
 FROZEN_ABI_SHA256: 2fb4a74ed6b76e1edd8d826d79e5a8eb230b3ad376066495969b6652115ce588
-DEPS: asm:setting, def:dimQ, cor:1.11#apply-1.15, cor:1.11#arith
+DEPS: asm:setting, def:dimQ, aux:ballcontent, cor:1.11#apply-1.15, cor:1.11#arith
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.11@L523-L527 | setting at gamma=sqrt(8/3)
 EDGE: def:dimQ | source/paper.txt#cor1.11@L520-L527 | quantum dimension of the boundary
 EDGE: cor:1.11#apply-1.15 | source/paper.txt#cor1.11@L520-L527 | Theorem 1.8 bound
 EDGE: cor:1.11#arith | source/paper.txt#cor1.11@L523-L527 | value h(2)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:ballcontent | source/paper.txt#cor1.11@L523-L527 | Euclidean dimension of the boundary via dimH (AUTO-2)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1621,9 +1624,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | defines h, circle averages h_eps(z) and the thick-point set
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1649,9 +1652,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:thickPts | source/paper.txt#eq-2.2@L592-L598 | inclusion unfolds the limit definition (1.10) of T^alpha
 EDGE: eq:2.1 | source/paper.txt#eq-2.2@L592-L598 | each member of the union is X^{alpha,zeta} with eps-bar = 1/n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1679,9 +1682,9 @@ EDGE: lem:2.1#thick-cover | source/paper.txt#proof-lem2.1-stability@L600-L601 | 
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#proof-lem2.1-stability@L600-L600 | countable stability of Hausdorff dimension
 EDGE: aux:ballcontent | source/paper.txt#proof-lem2.1-stability@L600-L602 | dimension is the paper ball-content dimension; identified with dimH (AUTO-2)
 EDGE: def:dimQ | source/paper.txt#proof-lem2.1-stability@L600-L602 | quantum dimension dim^gamma_H is the one stabilized
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1709,9 +1712,9 @@ EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting: h, circ
 EDGE: eq:2.1 | source/paper.txt#lem2.1@L582-L588 | defines X^{alpha,zeta}
 EDGE: lem:2.1#thick-cover | source/paper.txt#proof-lem2.1@L592-L598 | inclusion (2.2)
 EDGE: lem:2.1#countable-stability | source/paper.txt#proof-lem2.1@L600-L602 | dimension lower bounds
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1735,9 +1738,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1762,9 +1765,9 @@ DEPS: ghm15:lem3.15
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.15 | source/paper.txt#lem2.3-intro@L617-L618 | the cited continuity estimate; monotone limit gives a.s. existence
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1791,9 +1794,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting
 EDGE: ghm15:lem3.15 | source/paper.txt#lem2.3-intro@L617-L618 | "immediate consequence of [GHM15, Lemma 3.15]"
 EDGE: lem:2.3#as-from-prob | source/paper.txt#lem2.3-intro@L617-L618 | passage from probability to almost sure with random delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1818,9 +1821,9 @@ DEPS: lem:2.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.3 | source/paper.txt#proof-lem2.2-eq2.5@L634-L637 | applied with B_1(X) in place of X and rho = zeta^2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1848,9 +1851,9 @@ EDGE: lem:2.1 | source/paper.txt#proof-lem2.2-eq2.4@L627-L632 | gives (2.4): cir
 EDGE: lem:2.2#apply-lem2.3 | source/paper.txt#proof-lem2.2-combine@L639-L646 | supplies (2.5) to pass from scale r^{1-zeta^2} at w to scale r at z
 EDGE: eq:2.3 | source/paper.txt#proof-lem2.2-combine@L642-L646 | final bounds identify m and M
 EDGE: eq:2.1 | source/paper.txt#proof-lem2.2-eq2.4@L627-L632 | definition of X^{alpha,zeta} used to read off (2.4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1871,17 +1874,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, eq:2.1, eq:2.3, lem:2.2#apply-lem2.3, lem:2.2#combine
+DEPS: asm:setting, eq:2.1, eq:2.3, lem:2.2#combine
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.1-setting@L574-L576 | setting
 EDGE: eq:2.1 | source/paper.txt#lem2.2@L606-L611 | statement concerns X^{alpha,zeta}
 EDGE: eq:2.3 | source/paper.txt#lem2.2@L612-L614 | m, M
-EDGE: lem:2.2#apply-lem2.3 | source/paper.txt#proof-lem2.2@L634-L637 | continuity estimate (2.5)
 EDGE: lem:2.2#combine | source/paper.txt#proof-lem2.2@L639-L647 | combination of (2.4) and (2.5)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1902,15 +1904,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:ms17-prop2.8, ext:standard-hausdorff-measure
+DEPS: asm:setting, ext:ms17-prop2.8, ext:standard-hausdorff-measure, aux:ballcontent, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#sec2.2-reductions@L651-L658 | h is a GFF plus continuous function; Axiom III (Weyl) for the random continuous part
 EDGE: ext:ms17-prop2.8 | source/paper.txt#sec2.2-reductions@L654-L656 | Markov property of whole-plane GFF cited to compare with zero-boundary GFF
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability to reduce X to a bounded or compact piece
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:ballcontent | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the Euclidean dimension (paper ball-content dimension, AUTO-2)
+EDGE: def:dimQ | source/paper.txt#sec2.2-reductions@L652-L653 | countable stability of the quantum dimension dim^gamma_H
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1934,9 +1938,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1962,9 +1966,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dfg19-prop3.9 | source/paper.txt#proof-lem2.4@L673-L674 | cited with c_r = r^{xi Q}, U = B_2(0), K = B_1(0)
 EDGE: asm:setting | source/paper.txt#proof-lem2.4@L673-L674 | h, D_h, xi, Q, d_gamma and the scaling c_r = r^{xi Q}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1990,9 +1994,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.4#instantiate | source/paper.txt#proof-lem2.4-centre@L674-L677 | case z = 0
 EDGE: asm:setting | source/paper.txt#proof-lem2.4-centre@L674-L677 | Axiom IV (translation) and Weyl; translation invariance of whole-plane GFF modulo constants
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2019,9 +2023,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem2.4@L663-L669 | setting
 EDGE: lem:2.4#instantiate | source/paper.txt#proof-lem2.4@L673-L675 | z = 0 estimate
 EDGE: lem:2.4#general-centre | source/paper.txt#proof-lem2.4@L674-L677 | general z
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2046,9 +2050,9 @@ DEPS: eq:2.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:2.3 | source/paper.txt#proof-upper-params@L679-L696 | m, M define the threshold (2.7)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2076,9 +2080,9 @@ EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-cover@L705-L708 | x ch
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#proof-upper-cover@L708-L712 | definition of Euclidean Hausdorff dimension gives the cover
 EDGE: aux:ballcontent | source/paper.txt#proof-upper-cover@L708-L712 | ball-content definition (1.8) with centres in X
 EDGE: eq:2.1 | source/paper.txt#proof-upper-cover@L714-L717 | I^{alpha,zeta} defined through X^{alpha,zeta}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2104,9 +2108,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.2 | source/paper.txt#proof-upper-eq2.11@L751-L756 | with prob >= 1-eps, circle averages at centres of balls meeting X^{alpha,zeta} lie in [m,M]
 EDGE: thm:1.5#upper-euclid-cover | source/paper.txt#proof-upper-eq2.11@L751-L752 | r_i < delta^{1/x} from (2.9)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2132,9 +2136,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#proof-upper-eq2.12@L787-L788 | cited independence of circle average and lateral field
 EDGE: asm:setting | source/paper.txt#proof-upper-eq2.12@L788-L792 | Axioms II and III: internal metric is a measurable function of (h - h_{2r_i}(z_i)) on B_{2r_i}(z_i)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2158,9 +2162,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2181,13 +2185,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.4
+DEPS: lem:2.4, thm:1.5#upper-params
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.4 | source/paper.txt#proof-upper-eq2.13@L803-L810 | Lemma 2.4 with p = l; O_r(r^{xi Q l}) absorbed into r^{o_delta(1)}
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-eq2.13@L803-L805 | the chosen l lies in (0,4 d_gamma/gamma^2), the range of p in Lemma 2.4
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2213,9 +2218,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:2.3 | source/paper.txt#proof-upper-eq2.14@L811-L822 | M bounds the exponential on the event; m, M enter the tail
 EDGE: ext:standard-gaussian-tail | source/paper.txt#proof-upper-eq2.15@L823-L831 | Gaussian tail bound for h_{2r_i}(z_i) / log(1/2r_i)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2239,9 +2244,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2262,16 +2267,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.5#upper-independence, thm:1.5#upper-first-moment, thm:1.5#upper-second-moment, thm:1.5#upper-params
+DEPS: thm:1.5#upper-independence, thm:1.5#upper-first-moment, thm:1.5#upper-second-moment, thm:1.5#upper-params, thm:1.5#upper-euclid-cover
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5#upper-independence | source/paper.txt#proof-upper-exponent@L833-L838 | (2.12) equals the product of the two expectations
 EDGE: thm:1.5#upper-first-moment | source/paper.txt#proof-upper-exponent@L833-L838 | (2.13) exponent xi Q l
 EDGE: thm:1.5#upper-second-moment | source/paper.txt#proof-upper-exponent@L833-L838 | (2.14)-(2.15) exponents -l xi M and (m^2 and M^2)/2
 EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-exponent@L840-L844 | choice of x makes the exponent strictly larger than x
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.5#upper-euclid-cover | source/paper.txt#proof-upper-exponent@L842-L844 | (2.9) with delta <= eps^2 bounds eps^-1 sum r_i^x by eps
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2298,9 +2304,9 @@ ROUTE_FOR: -
 EDGE: thm:1.5#upper-euclid-cover | source/paper.txt#eq-2.10@L717-L720 | the covers satisfying (2.9)
 EDGE: thm:1.5#upper-markov | source/paper.txt#proof-upper-eq2.11@L751-L776 | Markov step (2.11)
 EDGE: thm:1.5#upper-exponent | source/paper.txt#proof-upper-exponent@L833-L844 | bound of the sum of expectations
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2324,9 +2330,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2355,9 +2361,9 @@ EDGE: ext:standard-borel-cantelli | source/paper.txt#proof-upper-bc@L845-L846 | 
 EDGE: def:dimQ | source/paper.txt#eq-2.8@L698-L699 | conclusion is a bound on the quantum dimension (carrier change: Euclidean balls measured by sup of D_h to D_h content)
 EDGE: aux:ballcontent | source/paper.txt#proof-upper-bc@L845-L846 | content-to-dimension passage
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#proof-upper-bc@L845-L846 | H^l-content small at arbitrarily small scales implies dimension at most l
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2384,9 +2390,9 @@ ROUTE_FOR: -
 EDGE: thm:1.5#upper-cover-to-dim | source/paper.txt#proof-upper-limit@L698-L704 | (2.8) at each l, zeta
 EDGE: lem:2.1 | source/paper.txt#proof-upper-limit@L700-L701 | dim^gamma(X cap T^alpha) <= dim^gamma X^{alpha,zeta} + zeta
 EDGE: thm:1.5#upper-params | source/paper.txt#proof-upper-limit@L698-L704 | range of admissible l; right side of (2.7) tends to the target as zeta tends to 0 (m, M continuous in zeta)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2413,9 +2419,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#proof-upper@L679-L682 | setting
 EDGE: red:normalize | source/paper.txt#proof-upper@L650-L659 | standing reductions made at the start of Section 2.2
 EDGE: thm:1.5#upper-limit | source/paper.txt#proof-upper@L698-L704 | conclusion of the argument
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2439,9 +2445,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2465,9 +2471,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2493,9 +2499,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dfg19-prop3.1 | source/paper.txt#proof-lem2.7@L885-L886 | cited with the stated K1, K2, A, c_r
 EDGE: asm:setting | source/paper.txt#proof-lem2.7@L885-L886 | c_r = r^{xi Q} scaling and setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2521,9 +2527,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.7#instantiate | source/paper.txt#proof-lem2.7-centre@L886-L888 | case z = 0
 EDGE: asm:setting | source/paper.txt#proof-lem2.7-centre@L886-L888 | translation invariance, Axiom IV
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2550,9 +2556,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem2.7@L876-L880 | setting
 EDGE: lem:2.7#instantiate | source/paper.txt#proof-lem2.7@L885-L886 | z = 0
 EDGE: lem:2.7#general-centre | source/paper.txt#proof-lem2.7@L886-L888 | general z
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2577,9 +2583,9 @@ DEPS: lem:2.7
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.7 | source/paper.txt#proof-lem2.6-eq2.19@L889-L902 | Lemma 2.7 (with zeta/2) summed over polynomially many points and scales
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2600,14 +2606,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ghm15:lem3.13, hmp10:prop2.1
+DEPS: ghm15:lem3.13
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.13 | source/paper.txt#eq-2.21@L904-L905 | "see e.g. [GHM15, Lemma 3.13]": continuity modulus of the circle-average process
-EDGE: hmp10:prop2.1 | source/paper.txt#eq-2.21@L905-L905 | Lemma 3.13 itself follows from HMP Prop 2.1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2633,13 +2638,13 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.6#circleavg-continuity | source/paper.txt#eq-2.22@L915-L917 | (2.21) with r' = 1/n gives (2.22)
 EDGE: asm:setting | source/paper.txt#proof-lem2.6-annulus@L917-L919 | D_h is a length metric: every path from the inner to the outer circle crosses the thin annulus
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-G7/F3: the text says abs(1/n - r) <= 4r (typo for 4r^2); crossing argument (about 150 lines) is stated without proof; annulus inclusion checked for r < 0.0276 (S1 5.6).
+NOTE: SOURCE_GAP: S1-G7/F3: the crossing argument (about 150 lines) that an annulus inclusion B_{7/(8n)}(z') minus B_{5/(8n)}(z') in B_r(z) minus B_{r/2}(z) forces D_h(boundary B_r(z), boundary B_{r/2}(z)) >= D_h(boundary B_{7/(8n)}(z'), boundary B_{5/(8n)}(z')) is stated without proof (D_h is a length metric); the choice of n and z' has abs(1/n - r) <= 4r^2 in the TeX (paper.txt L911 shows 4r only because pdftotext drops the superscript); annulus inclusion checked for r < 0.0276 (S1 5.6).
 
 NODE: lem:2.6#conclude
 KIND: step
@@ -2661,9 +2666,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.6#lattice-union-bound | source/paper.txt#proof-lem2.6-conclude@L919-L923 | (2.20) at z' in place of z
 EDGE: lem:2.6#select-lattice-annulus | source/paper.txt#proof-lem2.6-conclude@L919-L923 | annulus inclusion and (2.22)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2689,9 +2694,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem2.6@L865-L870 | setting
 EDGE: lem:2.6#conclude | source/paper.txt#proof-lem2.6@L889-L927 | the proof concludes with the combination step
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2717,9 +2722,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: red:normalize | source/paper.txt#prop2.5-reduction@L858-L859 | "as in Section 2.2"
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#prop2.5-reduction@L858-L859 | countable stability on the Euclidean side, monotonicity on the quantum side for bounded pieces
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2746,9 +2751,9 @@ ROUTE_FOR: -
 EDGE: def:dimQ | source/paper.txt#prop2.5-quantum-cover@L939-L946 | definition of quantum dimension gives (2.24)
 EDGE: aux:ballcontent | source/paper.txt#prop2.5-quantum-cover@L939-L946 | ball-content definition with centres in the set
 EDGE: asm:setting | source/paper.txt#prop2.5-quantum-cover@L961-L965 | D_h is a length metric used for (2.27)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2774,9 +2779,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder | source/paper.txt#prop2.5-holder@L974-L977 | [DFG+19, Thm 1.7] as recalled in Remark 1.9: identity (U,D_h) to U is locally Holder with exponents chi < 1/(xi(Q+2))
 EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-holder@L973-L973 | tilde r_i < delta^{1/l} from (2.24)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2797,14 +2802,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.2, prop:2.5#holder-step
+DEPS: lem:2.2, prop:2.5#holder-step, prop:2.5#quantum-cover
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.2 | source/paper.txt#prop2.5-eq2.28@L978-L983 | lower bound of Lemma 2.2 at scale r_i < delta
 EDGE: prop:2.5#holder-step | source/paper.txt#prop2.5-eq2.28@L978-L979 | r_i < delta^{chi/l} makes the Lemma 2.2 threshold applicable
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-eq2.28@L978-L983 | each quantum ball meets X^{alpha,zeta} and r_i (2.25) is its Euclidean radius, so z_i is within r_i of X^{alpha,zeta}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2825,14 +2831,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:2.6, prop:2.5#quantum-cover
+DEPS: lem:2.6, prop:2.5#quantum-cover, prop:2.5#holder-step
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:2.6 | source/paper.txt#prop2.5-lem2.6@L984-L986 | lower bound of D_h(boundary B_{r_i}, boundary B_{r_i/2}) uniform over all centres and radii
 EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-lem2.6@L988-L990 | (2.27) upper bound by tilde r_i
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:2.5#holder-step | source/paper.txt#prop2.5-lem2.6@L984-L986 | r_i < delta^{chi/l} <= eps places the radii inside the range of Lemma 2.6
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2853,15 +2860,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.5#apply-lem2.2, prop:2.5#apply-lem2.6, prop:2.5#quantum-cover
+DEPS: prop:2.5#apply-lem2.2, prop:2.5#apply-lem2.6, prop:2.5#quantum-cover, eq:2.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.5#apply-lem2.2 | source/paper.txt#prop2.5-exponent@L992-L997 | (2.28) lower bound on h_{r_i}(z_i)
 EDGE: prop:2.5#apply-lem2.6 | source/paper.txt#prop2.5-exponent@L988-L1000 | tilde r_i >= r_i^{xi Q + zeta} e^{xi h}
 EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-exponent@L996-L1000 | sum of tilde r_i^l < delta from (2.24)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:2.3 | source/paper.txt#prop2.5-exponent@L991-L997 | m_{alpha,zeta} in the exponent xi(Q-m)+zeta
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2882,14 +2890,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.5#exponent-chain, aux:ballcontent
+DEPS: prop:2.5#exponent-chain, prop:2.5#quantum-cover, aux:ballcontent, eq:2.3
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:2.5#exponent-chain | source/paper.txt#prop2.5-claim@L1001-L1003 | (2.26) for every eps gives the Euclidean content of X^{alpha,zeta} at exponent (xi(Q-m)+zeta) l is zero
-EDGE: aux:ballcontent | source/paper.txt#prop2.5-claim@L1001-L1003 | translation of small sums of powers of Euclidean radii into dim^0 bound (carrier change D_h to Euclidean)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:2.5#exponent-chain | source/paper.txt#prop2.5-claim@L1000-L1003 | (2.26) for every eps gives the Euclidean content of X^{alpha,zeta} at exponent (xi(Q-m)+zeta) l is zero
+EDGE: aux:ballcontent | source/paper.txt#prop2.5-claim@L1000-L1003 | translation of small sums of powers of Euclidean radii into dim^0 bound (carrier change D_h to Euclidean)
+EDGE: prop:2.5#quantum-cover | source/paper.txt#prop2.5-claim@L1000-L1003 | the balls B_{r_i}(z_i) with sum of r_i powers small cover X^{alpha,zeta} (quantum balls lie in them)
+EDGE: eq:2.3 | source/paper.txt#prop2.5-claim@L932-L936 | m_{alpha,zeta} in the claim (2.23)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2918,9 +2928,9 @@ EDGE: lem:2.1 | source/paper.txt#prop2.5-limits@L937-L938 | dim^0 X^{alpha,zeta}
 EDGE: prop:2.5#reduce-bounded | source/paper.txt#prop2.5-limits@L928-L931 | extension from bounded pieces to arbitrary Borel X
 EDGE: def:thickPts | source/paper.txt#prop2.5-limits@L937-L938 | T^alpha of the set to which the claim is applied
 EDGE: eq:2.3 | source/paper.txt#prop2.5-limits@L937-L938 | m_{alpha,zeta} tends to alpha as zeta tends to 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2948,9 +2958,9 @@ EDGE: asm:setting | source/paper.txt#prop2.5@L851-L852 | setting of Theorem 1.5
 EDGE: def:thickPts | source/paper.txt#prop2.5@L851-L855 | T^alpha
 EDGE: def:dimQ | source/paper.txt#prop2.5@L851-L855 | dim^gamma_H
 EDGE: prop:2.5#limits | source/paper.txt#proof-prop2.5@L928-L1003 | conclusion of the proof
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2971,14 +2981,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.5, ghm15:thm4.1.lower
+DEPS: prop:2.5, ghm15:thm4.1.lower, red:normalize
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.5 | source/paper.txt#thm1.5-lower-proof@L856-L857 | "immediate consequence of Proposition 2.5"
 EDGE: ghm15:thm4.1.lower | source/paper.txt#thm1.5-lower-proof@L856-L857 | (1.11): dim^0(X cap T^alpha) = max(dim^0 X - alpha^2/2, 0); this is where independence of X and h enters
-TOPOLOGY_STATUS: PROPOSED
+EDGE: red:normalize | source/paper.txt#thm1.5-lower-proof@L856-L857 | (1.11) is for the normalized whole-plane GFF and deterministic bounded X; the consumer h is GFF plus continuous, so thick points and the additive constant are reduced first
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3004,9 +3015,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5#proof-upper | source/paper.txt#sec2.2@L649-L846 | upper bound (Section 2.2)
 EDGE: thm:1.5#proof-lower | source/paper.txt#sec2.3@L847-L857 | lower bound (Section 2.3)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: -
+REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3027,15 +3038,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, thm:1.5#proof-lower
+DEPS: asm:setting, red:normalize, thm:1.5#proof-lower, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.4-upper-optimal-alpha@L1005-L1006 | setting of Section 3 (gamma, D, h, Q, xi)
 EDGE: red:normalize | source/paper.txt#thm-1.4-upper-optimal-alpha@L1005-L1006 | WLOG X bounded deterministic and h normalized
 EDGE: thm:1.5#proof-lower | source/paper.txt#thm-1.4-upper-optimal-alpha@L1009-L1016 | lower bound on dimγ(X ∩ T_h^alpha) from Section 2.3, evaluated at its maximizer alpha*; maximization is elementary calculus
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.4-upper-optimal-alpha@L1009-L1016 | Q^2-2 dim0 X >= 0 for dim0 X <= 2, so alpha* = Q - sqrt(Q^2-2 dim0 X) is defined and lies in the alpha range [-2,2] required by Theorem 1.5
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3056,15 +3068,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#upper-optimal-alpha, thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure
+DEPS: thm:1.4#upper-optimal-alpha, thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#upper-optimal-alpha | source/paper.txt#thm-1.4-upper-invert@L1017-L1018 | (3.1) gives dimγ X >= alpha*/xi
 EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#thm-1.4-upper-invert@L1017-L1018 | a-priori dimγ X <= d_γ (finite, at most (2Q-alpha*)/xi) so that F(s) >= F(alpha*/xi) = dim0 X on the increasing branch (S2 2.1)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.4-upper-invert@L1017-L1017 | monotonicity dimγ(X ∩ T) <= dimγ X
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.4-upper-invert@L1017-L1017 | dimγ is the Hausdorff dimension of (X,D_h); monotonicity dimγ(X cap T) <= dimγ X is applied to this quantity
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3092,9 +3105,9 @@ EDGE: asm:setting | source/paper.txt#thm-1.4-proof-upper@L1005-L1006 | setting
 EDGE: red:normalize | source/paper.txt#thm-1.4-proof-upper@L1005-L1006 | WLOG reduction
 EDGE: thm:1.4#upper-optimal-alpha | source/paper.txt#thm-1.4-proof-upper@L1009-L1016 | choice of alpha* and (3.1)
 EDGE: thm:1.4#upper-invert | source/paper.txt#thm-1.4-proof-upper@L1017-L1018 | final inversion step
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3121,9 +3134,9 @@ ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/paper.txt#lem-3.1-independence@L1029-L1030 | circle-average increment independent of the field minus its circle average inside the ball [DS11, Section 3.1]
 EDGE: asm:setting | source/paper.txt#lem-3.1-independence@L1030-L1033 | Axioms II (locality) and III (Weyl scaling) of the LQG metric, with a random additive constant h_{2r}(z)
 EDGE: red:normalize | source/paper.txt#lem-3.1-independence@L1029-L1029 | normalization h_1(0)=0 and whole-plane GFF law
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3150,9 +3163,9 @@ ROUTE_FOR: -
 EDGE: lem:2.4 | source/paper.txt#lem-3.1-moment-scaled@L1034-L1034 | moment bound (2.6) for e^{-xi h_{2r}(z)} sup D_h(.;B_{2r}(z)) with exponent p
 EDGE: lem:3.1#independence | source/paper.txt#lem-3.1-moment-scaled@L1035-L1042 | factorization of the expectation into E[e^{ξp(h_{2r}(z)-h_1(z))}] times the Lemma 2.4 moment
 EDGE: ext:standard-gaussian-mgf | source/paper.txt#lem-3.1-moment-scaled@L1034-L1034 | E[e^Z]=e^{Var(Z)/2} for the Gaussian h_{2r}(z)-h_1(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3178,9 +3191,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | h is a whole-plane GFF so circle averages are jointly Gaussian with explicit covariance
 EDGE: red:normalize | source/paper.txt#lem-3.1-variance-bound@L1047-L1048 | normalization h_1(0)=0 makes h_1(z) a centered Gaussian increment
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3207,9 +3220,9 @@ ROUTE_FOR: -
 EDGE: lem:3.1#moment-scaled | source/paper.txt#lem-3.1-holder@L1048-L1062 | (3.3) applied with exponent pq in place of p
 EDGE: lem:3.1#variance-bound | source/paper.txt#lem-3.1-holder@L1047-L1048 | Gaussian mgf of h_1(z) controlled by the variance bound V(K)
 EDGE: ext:standard-holder-inequality | source/paper.txt#lem-3.1-holder@L1048-L1060 | Hölder inequality with conjugate exponents q and q/(q-1)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3235,9 +3248,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:3.1#holder | source/paper.txt#lem-3.1-q-to-one@L1065-L1066 | (3.4) for every admissible q>1, then q=q(r) -> 1 with (q-1) log(1/r) -> infinity
 EDGE: lem:2.4 | source/paper.txt#lem-3.1-q-to-one@L1065-L1066 | the O_r constant of (3.3) at exponent pq must be uniform for pq in a compact subinterval of (0,4d_γ/γ^2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3264,9 +3277,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-3.1@L1020-L1028 | setting
 EDGE: red:normalize | source/paper.txt#lem-3.1@L1005-L1006 | WLOG normalization of h
 EDGE: lem:3.1#q-to-one | source/paper.txt#lem-3.1@L1065-L1066 | final limiting argument yields (3.2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3292,9 +3305,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.4-lower-reduction@L1067-L1068 | xi, Q, d_γ and the definition of dimγ
 EDGE: ext:dzz18-dgamma | source/paper.txt#thm-1.4-lower-reduction@L1068-L1068 | d_γ>2 and F(d_γ)=2 used to decide which ell are admissible
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3320,9 +3333,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: aux:ballcontent | source/paper.txt#thm-1.4-lower-cover@L1069-L1073 | definition of Euclidean Hausdorff dimension in terms of ball covers (content) with centres in X
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.4-lower-cover@L1069-L1073 | Hausdorff content vanishes below the dimension
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3349,9 +3362,9 @@ ROUTE_FOR: -
 EDGE: lem:3.1 | source/paper.txt#thm-1.4-lower-expectation@L1074-L1081 | Lemma 3.1 with p=ell and K=closure of X bounds each term (z_i in X is in K)
 EDGE: thm:1.4#lower-cover | source/paper.txt#thm-1.4-lower-expectation@L1074-L1075 | the cover B_{r_i}(z_i) with sum r_i^x<eps
 EDGE: asm:setting | source/paper.txt#thm-1.4-lower-expectation@L1074-L1075 | setting
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3377,9 +3390,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#lower-expectation | source/paper.txt#thm-1.4-lower-markov-bc@L1083-L1089 | Markov: P[sum <= sqrt(eps)] >= 1 - sqrt(eps)
 EDGE: ext:standard-borel-cantelli | source/paper.txt#thm-1.4-lower-markov-bc@L1090-L1091 | sum_n 2^{-n/2}<infinity
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3400,15 +3413,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#lower-markov-bc, aux:ballcontent, ext:standard-hausdorff-measure
+DEPS: thm:1.4#lower-markov-bc, aux:ballcontent, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#lower-markov-bc | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | covers with summable small sums
 EDGE: aux:ballcontent | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | dimγ (D_h-Hausdorff dimension) via covers; carrier change Euclidean balls -> D_h-diameters
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | H^ell_{D_h}(X)=0 implies dimension <= ell; max D_h-diameter <= (sum)^{1/ell} -> 0
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.4-lower-content-to-dim@L1090-L1091 | the conclusion dimγ X <= ell is a statement about the quantum dimension of the frozen definition
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3435,9 +3449,9 @@ ROUTE_FOR: -
 EDGE: thm:1.4#lower-reduction | source/paper.txt#thm-1.4-lower-dgamma-bound@L1067-L1068 | extended range ell in (d_γ,4d_γ/γ^2), where F(ell)>2>=dim0 X
 EDGE: thm:1.4#lower-content-to-dim | source/paper.txt#thm-1.4-lower-dgamma-bound@L1067-L1091 | the same argument gives dimγ X <= ell for each rational ell in that range
 EDGE: ext:dzz18-dgamma | source/paper.txt#thm-1.4-lower-dgamma-bound@L1068-L1068 | F(ell)>2 for ell in (d_γ,4d_γ/γ^2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3464,9 +3478,9 @@ ROUTE_FOR: -
 EDGE: thm:1.4#lower-reduction | source/paper.txt#thm-1.4-lower-conclude@L1067-L1068 | equivalence with the statements for each ell
 EDGE: thm:1.4#lower-content-to-dim | source/paper.txt#thm-1.4-lower-conclude@L1067-L1091 | a.s. dimγ X <= ell for each admissible rational ell
 EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#thm-1.4-lower-conclude@L1067-L1068 | dimγ X <= d_γ finite so F(dimγ X) is defined, and the case dim0 X = 2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3494,9 +3508,9 @@ EDGE: asm:setting | source/paper.txt#thm-1.4-proof-lower@L1005-L1006 | setting
 EDGE: red:normalize | source/paper.txt#thm-1.4-proof-lower@L1005-L1006 | WLOG reduction
 EDGE: thm:1.4#lower-reduction | source/paper.txt#thm-1.4-proof-lower@L1067-L1068 | opening equivalence
 EDGE: thm:1.4#lower-conclude | source/paper.txt#thm-1.4-proof-lower@L1090-L1091 | conclusion of the argument
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3524,9 +3538,9 @@ EDGE: asm:setting | source/paper.txt#thm-1.4-proof@L1005-L1006 | setting
 EDGE: red:normalize | source/paper.txt#thm-1.4-proof@L1005-L1006 | WLOG reduction stated at the start of Section 3
 EDGE: thm:1.4#proof-upper | source/paper.txt#thm-1.4-proof@L1007-L1018 | upper bound for dim0 X
 EDGE: thm:1.4#proof-lower | source/paper.txt#thm-1.4-proof@L1018-L1091 | lower bound for dim0 X
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3550,9 +3564,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3573,13 +3587,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting
+DEPS: asm:setting, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8-bounds-monotone@L1098-L1100 | xi=γ/d_γ, Q: continuity at the threshold x=2-γ^2/2 uses (2-γ^2/2)/(ξ(Q-γ)) = d_γ
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8-bounds-monotone@L1098-L1100 | Q>2, xi(Q-2)>0 and positivity of the radicands 4-2x (x<2) and 4-2Q xi ell+xi^2 ell^2 (ell<2/(xi Q)) make both bounds real-valued and continuous
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3600,16 +3615,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure
+DEPS: asm:setting, red:normalize, thm:1.8#bounds-monotone, ext:standard-hausdorff-measure, def:dimQ, aux:ballcontent
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1100 | Axioms III (Weyl) and IV (translation) for a countable family of translations
 EDGE: red:normalize | source/paper.txt#thm-1.8-reduce-unit-square@L1095-L1096 | normalization of h (Weyl with random constants, S1-G1)
 EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8-reduce-unit-square@L1098-L1100 | dim(X) = sup_j dim(X_j) and monotone bounds give the claim for X from the claims for X_j
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | countable stability of dimension for the pieces z_j+[0,1]^2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dimγ(X) = sup_j dimγ(X cap (z_j+[0,1]^2)) for the quantum dimension of the frozen definition
+EDGE: aux:ballcontent | source/paper.txt#thm-1.8-reduce-unit-square@L1096-L1100 | dim0 as the paper ball-content dimension identified with dimH (AUTO-2) for the same countable-stability step
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3637,9 +3654,9 @@ EDGE: ext:dfg19-lem3.19 | source/paper.txt#lem-4.1-per-square@L1133-L1134 | squa
 EDGE: red:normalize | source/paper.txt#lem-4.1-per-square@L1133-L1134 | c_1 e^{ξ h_1(0)} = 1 a.s., so the threshold is exactly 2^{-sn}
 EDGE: asm:setting | source/paper.txt#lem-4.1-per-square@L1133-L1134 | c_r = r^{ξQ} for a strong gamma-LQG metric
 EDGE: def:Dn | source/paper.txt#lem-4.1-per-square@L1133-L1133 | the squares S in D_n over which the bound is uniform
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3665,9 +3682,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.1#per-square | source/paper.txt#lem-4.1-markov-count@L1144-L1144 | E[count] <= 4^n 2^{-n(a-zeta/2)} from (4.2) summed over the 4^n squares
 EDGE: def:Dn | source/paper.txt#lem-4.1-markov-count@L1144-L1144 | #D_n = 4^n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3693,9 +3710,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.1#markov-count | source/paper.txt#lem-4.1-empty@L1144-L1146 | (4.1) with zeta small makes the bound 2^{(negative)n} < 1
 EDGE: asm:setting | source/paper.txt#lem-4.1-empty@L1145-L1146 | (ξQ-s)^2 > 4ξ^2 iff s < ξ(Q-2), so 2-(ξQ-s)^2/(2ξ^2) < 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3724,9 +3741,9 @@ EDGE: red:normalize | source/paper.txt#lem-4.1@L1095-L1096 | normalized h
 EDGE: def:Dn | source/paper.txt#lem-4.1@L1116-L1117 | the squares counted
 EDGE: lem:4.1#markov-count | source/paper.txt#lem-4.1@L1144-L1144 | (4.1)
 EDGE: lem:4.1#empty | source/paper.txt#lem-4.1@L1144-L1146 | the last statement
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3747,14 +3764,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:Dn, asm:setting
+DEPS: def:Dn, asm:setting, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Dn | source/paper.txt#thm-1.8.quantum-partition@L1156-L1157 | classes partition the squares of D_n
 EDGE: asm:setting | source/paper.txt#thm-1.8.quantum-partition@L1148-L1155 | ξ,Q for the partition endpoints
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8.quantum-partition@L1148-L1155 | xi(Q-2)>0, so that s_0 = xi(Q-2)-zeta > 0 for zeta < xi(Q-2) and the partition lies in (0,xi Q]
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3781,9 +3799,9 @@ ROUTE_FOR: -
 EDGE: lem:4.1 | source/paper.txt#thm-1.8.quantum-bc-closure@L1168-L1170 | applied at each s_k (k=1..K) for the counts and, via the empty case at s_0<ξ(Q-2), for the union claim
 EDGE: thm:1.8.quantum#partition | source/paper.txt#thm-1.8.quantum-bc-closure@L1156-L1170 | classes whose sizes are bounded
 EDGE: ext:standard-borel-cantelli | source/paper.txt#thm-1.8.quantum-bc-closure@L1177-L1178 | failure probabilities 2^{-alpha n} summable, so (4.6) holds for large n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3804,14 +3822,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure
+DEPS: thm:1.4#lower-dgamma-bound, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#thm-1.8.quantum-dgamma-branch@L1179-L1181 | dimγ [0,1]^2 <= d_γ a.s. (AUTO-11 edge from Theorem 1.4 lower half)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.quantum-dgamma-branch@L1179-L1181 | dimγ X <= dimγ [0,1]^2 for X ⊂ [0,1]^2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8.quantum-dgamma-branch@L1179-L1181 | monotonicity dimγ X <= dimγ [0,1]^2 of the quantum dimension of the frozen definition
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3832,14 +3851,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.quantum#dgamma-branch, asm:setting
+DEPS: thm:1.8.quantum#dgamma-branch, asm:setting, thm:1.8#bounds-monotone
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#dgamma-branch | source/paper.txt#thm-1.8.quantum-choose-x-ell@L1179-L1182 | WLOG dim0 X<2-γ^2/2
 EDGE: asm:setting | source/paper.txt#thm-1.8.quantum-choose-x-ell@L1182-L1186 | ξ, Q, γ in (4.7)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8.quantum-choose-x-ell@L1186-L1188 | continuity of x -> x/(xi(Q-sqrt(4-2x))) on [0,2-γ^2/2) lets x -> dim0 X and ell -> the bound
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3866,9 +3886,9 @@ ROUTE_FOR: -
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8.quantum-dyadic-cover@L1189-L1191 | dim0 X < x gives covers with small sum of diameters^x
 EDGE: def:Dn | source/paper.txt#thm-1.8.quantum-dyadic-cover@L1189-L1191 | the squares are dyadic squares of D_n, n >= n_0
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.quantum-dyadic-cover@L1189-L1191 | Hausdorff content of dimension x is zero
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3894,9 +3914,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#dyadic-cover | source/paper.txt#thm-1.8.quantum-count-bound@L1205-L1206 | sum_{n>=n_0} 2^{-xn} #(S ∩ D_n) <= 1
 EDGE: def:Dn | source/paper.txt#thm-1.8.quantum-count-bound@L1205-L1207 | abs(S)=2^{-n} for S in D_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3921,9 +3941,9 @@ DEPS: thm:1.8.quantum#count-bound
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#count-bound | source/paper.txt#thm-1.8.quantum-worst-case@L1208-L1209 | (4.10) bounds the number of squares of S in D_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3950,9 +3970,9 @@ ROUTE_FOR: -
 EDGE: thm:1.8.quantum#worst-case | source/paper.txt#thm-1.8.quantum-class-sum@L1217-L1218 | the top squares are the ones summed
 EDGE: thm:1.8.quantum#bc-closure | source/paper.txt#thm-1.8.quantum-class-sum@L1218-L1219 | class counts #D_{n,k} from (4.6) for k<k(x)
 EDGE: thm:1.8.quantum#partition | source/paper.txt#thm-1.8.quantum-class-sum@L1211-L1218 | classes and diameter bounds 2^{-ell s_{k-1} n}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3978,9 +3998,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#class-sum | source/paper.txt#thm-1.8.quantum-dominant-term@L1239-L1246 | (4.12) bounded by constant times the k(x) summand, then (4.11)
 EDGE: asm:setting | source/paper.txt#thm-1.8.quantum-dominant-term@L1229-L1239 | Q^2-4=(2/γ-γ/2)^2 so Q-sqrt(Q^2-4)=γ; roots of a^2-2Qa+4 are γ and 4/γ
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4005,9 +4025,9 @@ DEPS: thm:1.8.quantum#dominant-term
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#dominant-term | source/paper.txt#thm-1.8.quantum-sum-over-n@L1249-L1252 | (4.13) summed over n >= n_0, negativity from (4.7)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4017,7 +4037,7 @@ NODE: thm:1.8.quantum#cover-to-dimension
 KIND: step
 TITLE: From (4.9) to dimγ X <= ell (carrier change)
 STATEMENT_SOURCE: source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203
-PROOF_SOURCE: source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1258-L1258
+PROOF_SOURCE: source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203
 CONTRACT_ID: C.thm_1_8_quantum_cover_to_dimension
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (4.9): sums over S(n_0) of (sup D_h)^ell tend to 0; S(n_0) covers X with max |S| <= 2^{-n_0}
@@ -4028,16 +4048,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.quantum#sum-over-n, thm:1.8.quantum#dyadic-cover, aux:ballcontent, ext:standard-hausdorff-measure
+DEPS: thm:1.8.quantum#sum-over-n, thm:1.8.quantum#dyadic-cover, aux:ballcontent, ext:standard-hausdorff-measure, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
-EDGE: thm:1.8.quantum#sum-over-n | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1258-L1258 | (4.9)
+EDGE: thm:1.8.quantum#sum-over-n | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203 | (4.9): the sums over S(n_0) tend to 0, which is what implies dimγ X <= ell
 EDGE: thm:1.8.quantum#dyadic-cover | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1189-L1196 | the squares of S(n_0) cover X
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1199-L1203 | dimγ via covers by sets of small D_h-diameter (dimH = content dimension)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1199-L1203 | max D_h diameter <= (sum)^{1/ell} -> 0 so H^ell_{D_h}(X)=0
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8.quantum-cover-to-dimension@L1197-L1203 | the conclusion dimγ X <= ell concerns the quantum dimension of the frozen definition
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4063,9 +4084,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.quantum#cover-to-dimension | source/paper.txt#thm-1.8.quantum-limit-x-ell@L1187-L1188 | dimγ X <= ell for all admissible ell, x
 EDGE: thm:1.8.quantum#choose-x-ell | source/paper.txt#thm-1.8.quantum-limit-x-ell@L1187-L1188 | continuity of x/(ξ(Q-sqrt(4-2x))) lets x, ell approach the infimum
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4095,9 +4116,9 @@ EDGE: thm:1.8#reduce-unit-square | source/paper.txt#thm-1.8.quantum-proof@L1095-
 EDGE: thm:1.8.quantum#bc-closure | source/paper.txt#thm-1.8.quantum-proof@L1168-L1178 | a.s. event (4.6), purely deterministic afterwards
 EDGE: thm:1.8.quantum#dgamma-branch | source/paper.txt#thm-1.8.quantum-proof@L1179-L1181 | second branch
 EDGE: thm:1.8.quantum#limit-x-ell | source/paper.txt#thm-1.8.quantum-proof@L1187-L1188 | first branch, final limit (Steps 2-4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4122,9 +4143,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#def-Rm@L1279-L1284 | D_h and Euclidean neighbourhoods B_r(S)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4150,9 +4171,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Rm | source/paper.txt#def-Rm-covering@L1285-L1286 | the definition (4.15)
 EDGE: asm:setting | source/paper.txt#def-Rm-covering@L1285-L1286 | D_h is a continuous length metric: D_h(S,∂B_{abs(S)}(S)) -> 0 uniformly as abs(S) -> 0 and D_h([0,1]^2,∂B_1([0,1]^2))>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4177,9 +4198,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-4.2-boundary-distance@L1289-L1291 | D_h is a length metric (Axiom I): a path from S' to the complement hits the frontier
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4206,9 +4227,9 @@ ROUTE_FOR: -
 EDGE: def:Rm | source/paper.txt#lem-4.2@L1289-L1292 | S in R_m gives D_h(S',∂B_{abs(S')}(S')) > 2^{-m}
 EDGE: lem:4.2#boundary-distance | source/paper.txt#lem-4.2@L1289-L1291 | D_h(S', C\B(S')) = D_h(S',∂B(S')) > 2^{-m}, so A ⊂ B_{abs(S')}(S')
 EDGE: asm:setting | source/paper.txt#lem-4.2@L1289-L1292 | D_h metric/diameter
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4238,9 +4259,9 @@ EDGE: def:Rm | source/paper.txt#lem-4.3-prob-all-scales@L1309-L1309 | S in R_m i
 EDGE: def:Dn | source/paper.txt#lem-4.3-prob-all-scales@L1304-L1305 | S in D_n
 EDGE: lem:4.3#route-paper | source/paper.txt#lem-4.3-prob-all-scales@L1304-L1313 | alternative route to the per-scale estimate (4.17); one route suffices
 EDGE: lem:4.3#route-direct | source/paper.txt#lem-4.3-prob-all-scales@L1304-L1313 | alternative route to the per-scale estimate (4.17); one route suffices
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4265,9 +4286,9 @@ DEPS: lem:4.3#paper-axiomIV-extension
 ROUTES: -
 ROUTE_FOR: lem:4.3#prob-all-scales
 EDGE: lem:4.3#paper-axiomIV-extension | source/paper.txt#lem-4.3-route-paper@L1313-L1313 | extension of (4.17) from n=floor(tm) to all n<=tm
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4294,9 +4315,9 @@ ROUTE_FOR: -
 EDGE: ext:dfg19-lem3.21 | source/paper.txt#lem-4.3-paper-apply-lem3.21@L1304-L1305 | Lemma 3.21 with r=1, eps=2^{-floor(tm)}, s=1/t: eps^s = 2^{-floor(tm)/t} >= 2^{-m}, exponent (s-ξQ)^2/(2ξ^2) at eps gives m(1-tξQ)^2/(2ξ^2 t)
 EDGE: red:normalize | source/paper.txt#lem-4.3-paper-apply-lem3.21@L1304-L1305 | c_1 e^{ξ h_1(0)} = 1
 EDGE: asm:setting | source/paper.txt#lem-4.3-paper-apply-lem3.21@L1304-L1305 | c_r = r^{ξQ}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4322,9 +4343,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.3#paper-apply-lem3.21 | source/paper.txt#lem-4.3-paper-axiomIV-extension@L1313-L1313 | (4.17) at n=floor(tm) is the input
 EDGE: asm:setting | source/paper.txt#lem-4.3-paper-axiomIV-extension@L1313-L1313 | Axiom IV (translation and scaling) to move S to the origin
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4349,9 +4370,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-4.3-direct-geometry@L1304-L1312 | D_h length metric (Axiom I): a path from S to ∂B_s(S) hits sphere(z,3s/2) while inside ball(z,3s/2) ⊂ ball(z,2s)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4378,9 +4399,9 @@ ROUTE_FOR: -
 EDGE: red:normalize | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | h_1(0)=0 a.s., so the Gaussian is h_{2^{-n}}(z)-h_1(0)
 EDGE: asm:setting | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | variance of circle-average increments from the whole-plane GFF covariance
 EDGE: ext:standard-gaussian-tail | source/paper.txt#lem-4.3-direct-gaussian-tail@L1304-L1312 | Gaussian upper tail bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4390,7 +4411,7 @@ NODE: lem:4.3#direct-combine
 KIND: step
 TITLE: Prop 3.1 at every centre combined with the Gaussian tail: P[S in R_m] <= 2^{-g(n)+o(m)}
 STATEMENT_SOURCE: source/paper.txt#lem-4.3-direct-combine@L1304-L1313
-PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L160
+PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L161
 CONTRACT_ID: C.lem_4_3_direct_combine
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: t in (0,1/(ξQ)); n<=tm; S in D_n; g(n)=(m-nξQ)^2/(2ξ^2 n)
@@ -4409,9 +4430,9 @@ EDGE: lem:4.3#direct-geometry | source/paper.txt#lem-4.3-direct-combine@L1304-L1
 EDGE: lem:4.3#direct-gaussian-tail | source/paper.txt#lem-4.3-direct-combine@L1304-L1312 | Gaussian tail of the scale factor c_{2^{-n}} e^{ξ h_{2^{-n}}(z)}
 EDGE: asm:setting | source/paper.txt#lem-4.3-direct-combine@L1304-L1313 | c_r=r^{ξQ}
 EDGE: red:normalize | source/paper.txt#lem-4.3-direct-combine@L1304-L1313 | normalized h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4421,7 +4442,7 @@ NODE: lem:4.3#route-direct
 KIND: route
 TITLE: Direct route (AUTO-12): Prop 3.1 at every centre, geometry, Gaussian tail
 STATEMENT_SOURCE: source/paper.txt#lem-4.3-route-direct@L1304-L1313
-PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L160
+PROOF_SOURCE: review/source-audit/S2.md#g6@L159-L161
 CONTRACT_ID: C.lem_4_3_route_direct
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: as prob-all-scales
@@ -4436,9 +4457,9 @@ DEPS: lem:4.3#direct-combine
 ROUTES: -
 ROUTE_FOR: lem:4.3#prob-all-scales
 EDGE: lem:4.3#direct-combine | source/paper.txt#lem-4.3-route-direct@L1304-L1313 | the full per-scale probability estimate
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4465,9 +4486,9 @@ ROUTE_FOR: -
 EDGE: lem:4.3#prob-all-scales | source/paper.txt#lem-4.3-sum-scales@L1314-L1315 | (4.17) summed over n=0..floor(tm) and S in D_n
 EDGE: def:Dn | source/paper.txt#lem-4.3-sum-scales@L1314-L1315 | #D_n=4^n; abs(S)>2^{-tm} iff n<tm
 EDGE: def:Rm | source/paper.txt#lem-4.3-sum-scales@L1314-L1315 | counting squares of R_m
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4492,9 +4513,9 @@ DEPS: lem:4.3#sum-scales
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.3#sum-scales | source/paper.txt#lem-4.3-markov-count@L1321-L1321 | (4.18) and Markov's inequality
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4520,9 +4541,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:4.3#markov-count | source/paper.txt#lem-4.3-empty@L1321-L1323 | (4.16) with zeta small gives exponent < 0
 EDGE: asm:setting | source/paper.txt#lem-4.3-empty@L1321-L1323 | 2t-(1-tξQ)^2/(2ξ^2 t) < 0 iff t < 1/(ξ(Q+2))
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4543,19 +4564,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, red:normalize, def:Dn, def:Rm, lem:4.3#sum-scales, lem:4.3#markov-count, lem:4.3#empty
+DEPS: asm:setting, red:normalize, def:Dn, def:Rm, lem:4.3#markov-count, lem:4.3#empty
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#lem-4.3@L1294-L1303 | setting
 EDGE: red:normalize | source/paper.txt#lem-4.3@L1095-L1096 | normalized h
 EDGE: def:Dn | source/paper.txt#lem-4.3@L1294-L1295 | squares of D_n
 EDGE: def:Rm | source/paper.txt#lem-4.3@L1294-L1300 | the set R_m
-EDGE: lem:4.3#sum-scales | source/paper.txt#lem-4.3@L1314-L1319 | (4.18)
 EDGE: lem:4.3#markov-count | source/paper.txt#lem-4.3@L1321-L1321 | (4.16)
 EDGE: lem:4.3#empty | source/paper.txt#lem-4.3@L1321-L1323 | empty case
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4581,9 +4601,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: def:Rm | source/paper.txt#thm-1.8.euclid-partition@L1334-L1335 | R_m and its partition by side length
 EDGE: asm:setting | source/paper.txt#thm-1.8.euclid-partition@L1326-L1333 | ξ,Q in the partition endpoints
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4610,9 +4630,9 @@ ROUTE_FOR: -
 EDGE: lem:4.3 | source/paper.txt#thm-1.8.euclid-bc-closure@L1345-L1351 | counts at t=t_k and the empty case at t_0<ξ^{-1}(Q+2)^{-1}; the source cites 'Lemma 4.1' here
 EDGE: thm:1.8.euclid#partition | source/paper.txt#thm-1.8.euclid-bc-closure@L1334-L1351 | classes whose sizes are bounded
 EDGE: ext:standard-borel-cantelli | source/paper.txt#thm-1.8.euclid-bc-closure@L1354-L1355 | summable failure probabilities
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4633,14 +4653,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:standard-hausdorff-measure
+DEPS: asm:setting, ext:standard-hausdorff-measure, par:gamma-facts, thm:1.8#bounds-monotone
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8.euclid-reduce-sum@L1356-L1360 | ξ, Q, γ in (4.22)
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.euclid-reduce-sum@L1357-L1358 | dim0 X <= 2 for X ⊂ [0,1]^2
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8.euclid-reduce-sum@L1356-L1360 | xi Q < 2 and positivity of the radicand 4-2Q xi ell+xi^2 ell^2 for ell < 2/(xi Q), so (4.22) is a real condition with h(ell) < 2
+EDGE: thm:1.8#bounds-monotone | source/paper.txt#thm-1.8.euclid-reduce-sum@L1360-L1363 | continuity of ell -> h(ell) lets ell -> dimγ X and x -> h(ell)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4661,14 +4683,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: aux:ballcontent, thm:1.8.euclid#reduce-sum
+DEPS: aux:ballcontent, thm:1.8.euclid#reduce-sum, def:dimQ
 ROUTES: -
 ROUTE_FOR: -
 EDGE: aux:ballcontent | source/paper.txt#thm-1.8.euclid-ball-cover@L1364-L1368 | dimγ X<ell gives D_h-ball covers with small sum of diameters^ell
 EDGE: thm:1.8.euclid#reduce-sum | source/paper.txt#thm-1.8.euclid-ball-cover@L1358-L1358 | ell > dimγ X
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dimQ | source/paper.txt#thm-1.8.euclid-ball-cover@L1364-L1368 | ell > dimγ X gives the D_h-ball covers (4.23) by definition of the quantum dimension
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4695,9 +4718,9 @@ ROUTE_FOR: -
 EDGE: lem:4.2 | source/paper.txt#thm-1.8.euclid-assign-squares@L1374-L1374 | A of D_h-diameter <= 2^{-m_A} meeting S_A lies in B_{4abs(S_A)}(S_A)
 EDGE: def:Rm#covering | source/paper.txt#thm-1.8.euclid-assign-squares@L1373-L1374 | existence of S_A in R_{m_A} meeting A (needs m_A >= m_1(omega))
 EDGE: thm:1.8.euclid#ball-cover | source/paper.txt#thm-1.8.euclid-assign-squares@L1373-L1373 | the sets A and their diameters
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4723,9 +4746,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#assign-squares | source/paper.txt#thm-1.8.euclid-count-bound@L1388-L1389 | each S in S ∩ R_m is S_A for an A with 2^{-m-1} <= sup D_h on A
 EDGE: thm:1.8.euclid#ball-cover | source/paper.txt#thm-1.8.euclid-count-bound@L1390-L1396 | (4.23): sum_A (sup D_h)^ell <= 1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4750,9 +4773,9 @@ DEPS: thm:1.8.euclid#count-bound
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#count-bound | source/paper.txt#thm-1.8.euclid-worst-case@L1400-L1401 | (4.25) bounds the number of squares
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4773,15 +4796,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.euclid#worst-case, thm:1.8.euclid#bc-closure, thm:1.8.euclid#partition
+DEPS: thm:1.8.euclid#worst-case, thm:1.8.euclid#bc-closure, thm:1.8.euclid#partition, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#worst-case | source/paper.txt#thm-1.8.euclid-class-sum@L1411-L1413 | the top squares are the ones summed
 EDGE: thm:1.8.euclid#bc-closure | source/paper.txt#thm-1.8.euclid-class-sum@L1411-L1413 | class counts #R_{m,k} from (4.21) for k<k(ell)
 EDGE: thm:1.8.euclid#partition | source/paper.txt#thm-1.8.euclid-class-sum@L1402-L1413 | classes and side length bounds 2^{-x t_{k-1} m}
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#thm-1.8.euclid-class-sum@L1405-L1407 | real radicand and t_{k(ell)} < 1/(xi Q) for ell < 2/(xi Q) in the formula (4.26) for t_{k(ell)}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4806,9 +4830,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm-1.8.euclid-monotone@L1423-L1428 | ξ, Q: 1/(2ξ^2 t^2) > Q^2/2 for t < 1/(ξQ)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4834,9 +4858,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#class-sum | source/paper.txt#thm-1.8.euclid-dominant-term@L1430-L1438 | (4.27) bounded by a zeta-dependent constant times the k(ell) summand, then (4.26)
 EDGE: thm:1.8.euclid#monotone | source/paper.txt#thm-1.8.euclid-dominant-term@L1423-L1431 | phi_x increasing makes the k(ell) summand dominant
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4861,9 +4885,9 @@ DEPS: thm:1.8.euclid#dominant-term
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#dominant-term | source/paper.txt#thm-1.8.euclid-sum-over-m@L1440-L1449 | (4.28) summed over m >= m_0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4873,7 +4897,7 @@ NODE: thm:1.8.euclid#cover-to-dimension
 KIND: step
 TITLE: From (4.24) to dim0 X <= x (Euclidean content)
 STATEMENT_SOURCE: source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1378-L1387
-PROOF_SOURCE: source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1451-L1451
+PROOF_SOURCE: source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1378-L1387
 CONTRACT_ID: C.thm_1_8_euclid_cover_to_dimension
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (4.24): sum_{S in S} |S|^x -> 0 as m_0 -> infinity; B_{4|S|}(S) cover X with diameter <= c|S|
@@ -4884,16 +4908,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.8.euclid#sum-over-m, thm:1.8.euclid#assign-squares, thm:1.8.euclid#bc-closure, ext:standard-hausdorff-measure
+DEPS: thm:1.8.euclid#sum-over-m, thm:1.8.euclid#assign-squares, thm:1.8.euclid#bc-closure, ext:standard-hausdorff-measure, aux:ballcontent
 ROUTES: -
 ROUTE_FOR: -
-EDGE: thm:1.8.euclid#sum-over-m | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1451-L1451 | (4.24)
+EDGE: thm:1.8.euclid#sum-over-m | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1382-L1387 | (4.24): sum abs(S)^x -> 0, which is what implies dim0 X <= x
 EDGE: thm:1.8.euclid#assign-squares | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1378-L1380 | cover of X by B_{4abs(S)}(S) with diameter <= cabs(S)
 EDGE: thm:1.8.euclid#bc-closure | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1372-L1372 | abs(S) <= 2^{-t_0 m} for S in R_m, m>=m_0, so max diameter -> 0
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1383-L1387 | H^x(X)=0 implies dimension <= x
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:ballcontent | source/paper.txt#thm-1.8.euclid-cover-to-dimension@L1383-L1387 | carrier change: covers with sum diam^x -> 0 give dim0 X <= x for the paper ball-content dimension identified with dimH (AUTO-2)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4919,9 +4944,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.8.euclid#cover-to-dimension | source/paper.txt#thm-1.8.euclid-limit-ell-x@L1362-L1363 | dim0 X <= x for all admissible ell, x
 EDGE: thm:1.8.euclid#reduce-sum | source/paper.txt#thm-1.8.euclid-limit-ell-x@L1362-L1363 | continuity of ell -> h(ell) and arbitrariness of x subject to (4.22)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4950,9 +4975,9 @@ EDGE: red:normalize | source/paper.txt#thm-1.8.euclid-proof@L1095-L1096 | normal
 EDGE: thm:1.8#reduce-unit-square | source/paper.txt#thm-1.8.euclid-proof@L1095-L1103 | WLOG X ⊂ [0,1]^2
 EDGE: thm:1.8.euclid#bc-closure | source/paper.txt#thm-1.8.euclid-proof@L1345-L1355 | a.s. event (4.21), purely deterministic afterwards
 EDGE: thm:1.8.euclid#limit-ell-x | source/paper.txt#thm-1.8.euclid-proof@L1362-L1363 | final limits (Steps 2-4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4976,9 +5001,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5002,9 +5027,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5028,9 +5053,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5054,9 +5079,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5070,24 +5095,23 @@ PROOF_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-kolm_centsov-proof@L
 CONTRACT_ID: E.hmp10_lemA_4_chaining
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: X random field on U x (0,1] with moment bound E abs(X(a)-X(b))^alpha <= C (abs(a-b)/(r wedge s))^(d+1+beta)
-SOURCE_QUANTIFIERS: alpha,beta fixed; T, n, i natural numbers; pairs a,b in dyadic grid R_n^T
+SOURCE_QUANTIFIERS: alpha,beta fixed; zeta > 1/alpha; gamma in (0,beta/alpha); T, n, i natural numbers; pairs a,b in dyadic grid R_n^T
 SOURCE_CONCLUSION: E K_i^alpha = O(2^(-i beta)) for K_i = sup_T 2^(-gamma~ T) T^(-zeta) sup over neighbouring pairs of abs(X(a)-X(b)); hence E A^alpha < infinity for A = sup of the normalised increment ratio
 CONSTANT_SCOPE: constants C, M depend on alpha, beta, zeta, gamma
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:standard-kolmogorov-centsov
+DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ext:standard-kolmogorov-centsov | source/secondary/0902.3842/tex/aop498.tex#lem-kolm_centsov-proof@L2172-L2176 | the proof follows the usual Kolmogorov-Centsov chaining (Revuz-Yor) with scale-dependent counting; standard theorem supplies the telescoping/chaining template
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Source asserts "almost exactly the same as the usual proof" and then writes it; the quantitative scale-dependent count (2^((i+1)(d+1)-T) pairs, 2^((T-i)(d+1+beta)) normalisation) is the substantive step.
+NOTE: Source asserts "almost exactly the same as the usual proof" and then writes it out; the quantitative scale-dependent count (2^((i+1)(d+1)-T) pairs, 2^((T-i)(d+1+beta)) normalisation) is the substantive step. zeta > 1/alpha makes the sum over T converge; gamma < beta/alpha makes sum 2^(gamma i) K_i converge in L^alpha. No external is invoked.
 
 NODE: hmp10:lemA.4
 KIND: lemma
@@ -5108,9 +5132,9 @@ DEPS: hmp10:lemA.4#chaining
 ROUTES: -
 ROUTE_FOR: -
 EDGE: hmp10:lemA.4#chaining | source/secondary/0902.3842/tex/aop498.tex#lem-kolm_centsov-proof@L2176-L2259 | the lemma is exactly the output of the chaining estimate (A finite a.s. then extend by continuity on R = union R^T)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5131,14 +5155,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds11-circleavg-cov, ext:standard-gaussian-moments
+DEPS: ext:ds08-circleavg-cov-zero-boundary, ext:standard-gaussian-moments
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ext:ds11-circleavg-cov | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L665 | covariance of circle averages is the Green function integrated on circles; xi_r^z = tau_r^z - psi_r^z (discussion after DS08 Prop 3.1)
 EDGE: ext:standard-gaussian-moments | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L718-L725 | second moment bound upgrades to alpha-th moment by Gaussianity
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ext:ds08-circleavg-cov-zero-boundary | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L665 | covariance of zero-boundary circle averages is xi_r^z = tau_r^z - psi_r^z (DS08 discussion after Prop 3.1); harmonic extension derivatives O(1/r) by the maximum principle
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5164,9 +5188,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: hmp10:prop2.1#moment-bound | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L715-L725 | puts F in the setting of the modified KC lemma with alpha,beta arbitrarily large and beta/alpha close to 1/2
 EDGE: hmp10:lemA.4 | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L721-L725 | applied to X = F to get the modification and the stated Holder modulus
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5191,9 +5215,9 @@ DEPS: ext:standard-girsanov-cm
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-girsanov-cm | source/secondary/0902.3842/tex/aop498.tex#lem-bm_bound-proof@L2051-L2060 | Girsanov change of measure for drifted BM; on B(T)>=sqrt T/2 the density is >= exp(mu sqrt T/2 - mu^2 T/2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5218,9 +5242,9 @@ DEPS: ext:standard-bm-tube
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-bm-tube | source/secondary/0902.3842/tex/aop498.tex#lem-bm_bound-proof@L2061-L2069 | positivity of the BM tube probability (support theorem / explicit series); Brownian scaling removes T
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5246,9 +5270,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: hmp10:lemA.3#girsanov | source/secondary/0902.3842/tex/aop498.tex#lem-bm_bound-proof@L2051-L2060 | first displayed inequality
 EDGE: hmp10:lemA.3#tube-constant | source/secondary/0902.3842/tex/aop498.tex#lem-bm_bound-proof@L2061-L2069 | choice of C
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5263,20 +5287,21 @@ CONTRACT_ID: E.hmp10_lem3_2
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: B(z,t) the log-scale circle average (continuous in (z,t)); E^n(z) the n-perfect events; z in P(a) := intersection over k of closure of union over n>=k and z in C_n(a) of S(z,s_n)
 SOURCE_QUANTIFIERS: for every omega (almost surely), for all z in P(a)
-SOURCE_CONCLUSION: z is an a-thick point: lim_{t->infinity} B(z,t)/t = sqrt(2a) (thick-point set T^C(a;U) in the HMP normalisation; GHM alpha^2/2 = a)
+SOURCE_CONCLUSION: z is an a-thick point in the HMP normalisation: lim_{t->infinity} B(z,t)/t = sqrt(2a); in the GHM normalisation alpha = sqrt(2a) this is z in thickPts(H, alpha), i.e. lim_{eps->0} H(eps,z)/log eps^-1 = alpha
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:base-circleavg-version, ghm15:def-perfect
+DEPS: ext:base-circleavg-version, ghm15:def-perfect, def:thickPts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:base-circleavg-version | source/secondary/0902.3842/tex/aop498.tex#lem-perfect-subset-thick-proof@L1031-L1053 | spatial continuity of the circle-average version in z at fixed t is used to pass z_{n_k} -> z
 EDGE: ghm15:def-perfect | source/secondary/0902.3842/tex/aop498.tex#lem-perfect-subset-thick-proof@L1031-L1040 | definitions of E_m, F_m, E^n(z), P(a)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:thickPts | source/secondary/0902.3842/tex/aop498.tex#lem-perfect-subset-thick-proof@L1049-L1053 | the final line concludes membership in the thick-point set; this is the carrier the consumers (thm:1.5 lower bound) use
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5302,9 +5327,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-indep | source/secondary/0902.3842/tex/aop498.tex#prop-markov@L839-L848 | one increment independent of the inner field (base lemma used for one increment only)
 EDGE: ext:ds11-circleavg-cov | source/secondary/0902.3842/tex/aop498.tex#prop-markov@L839-L848 | whole-plane replacement: covariance of increments over separated annuli is zero because the log potential of nu_eps - nu_eps' vanishes off the outer disc; Gaussian + zero covariance gives independence
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5317,7 +5342,7 @@ STATEMENT_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-two-point@L1059-
 PROOF_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-two-point-proof@L1072-L1133
 CONTRACT_ID: E.hmp10_lem3_3
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: z,w in H=[0,1]^2; l with w in S(z,s_l)\S(z,s_{l+1}); n>=l; a in (0,2] (alpha in (0,2]); E^n the perfect-point events
+SOURCE_HYPOTHESES: z,w in H=[0,1]^2; l with w in S(z,s_l)\S(z,s_{l+1}); n>=l; a in [0,2] (alpha in [-2,2]; a=0 uses the tube bound hmp10:lemA.3#alpha-zero); E^n the perfect-point events
 SOURCE_QUANTIFIERS: exists C>0 depending on D and a; for all l, z, w, n
 SOURCE_CONCLUSION: P(E^n(z) cap E^n(w)) <= C^l gamma_l^(-a) s_l^(-a) P(E^n(z)) P(E^n(w)), gamma_l=prod_{k<=l} exp((1/2) sqrt(log k))
 CONSTANT_SCOPE: C depends only on the domain (here fixed square) and a
@@ -5325,25 +5350,26 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: hmp10:lem3.3#annulus-indep, hmp10:lemA.3, ghm15:def-perfect
+DEPS: hmp10:lem3.3#annulus-indep, hmp10:lemA.3, hmp10:lemA.3#alpha-zero, ghm15:def-perfect
 ROUTES: -
 ROUTE_FOR: -
 EDGE: hmp10:lem3.3#annulus-indep | source/secondary/0902.3842/tex/aop498.tex#lem-two-point-proof@L1076-L1085 | independence of the retained families after dropping E_j(w), j in {l-1,l,l+1}, and E_i(z), i<=l+1
-EDGE: hmp10:lemA.3 | source/secondary/0902.3842/tex/aop498.tex#lem-two-point-proof@L1086-L1100 | lower bounds P(E_m) >= C exp((a/2) sqrt(log m))/m^a for the dropped events, multiplied back to restore the full product
+EDGE: hmp10:lemA.3 | source/secondary/0902.3842/tex/aop498.tex#lem-two-point-proof@L1086-L1100 | lower bounds P(E_m) >= C exp((a/2) sqrt(log m))/m^a for the dropped events when a>0
 EDGE: ghm15:def-perfect | source/secondary/0902.3842/tex/aop498.tex#lem-two-point@L1059-L1070 | definitions of E^n(z), S_l(z) (same events as GHM, up to the normalisation alpha = sqrt(2a))
-TOPOLOGY_STATUS: PROPOSED
+EDGE: hmp10:lemA.3#alpha-zero | source/secondary/0902.3842/tex/aop498.tex#lem-two-point-proof@L1086-L1100 | for a=0 the dropped events have probability >= c, giving the factor C^l
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: S3-T4: claimed coefficient (a/2) vs derived sqrt(a/2) in the exponent: claimed <= derived iff a<=2, true on our range alpha in [-2,2]. F_{n+1} independent of E_m (m<=n) with P(F)>=c uniform. Source Markov property is for the zero-boundary field; whole-plane reading via hmp10:lem3.3#annulus-indep.
 
 NODE: hmp10:lem3.4
-KIND: lemma
-TITLE: HMP Lemma 3.4: weak-limit argument: positive probability of a finite-energy measure supported on the perfect points (the usual argument)
-STATEMENT_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound@L1137-L1144
-PROOF_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound-proof@L1146-L1260
+KIND: step
+TITLE: Weak-limit argument inside the proof of HMP Lemma 3.4: positive probability of a finite-energy measure supported on the perfect points (the usual argument cited by GHM L1445)
+STATEMENT_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound-proof@L1146-L1211
+PROOF_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound-proof@L1146-L1211
 CONTRACT_ID: E.hmp10_lem3_4
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu_n measures from the n-perfect events with E nu_n(H)=1, E nu_n(H)^2 bounded, E I_b(nu_n) bounded uniformly in n
@@ -5360,40 +5386,13 @@ ROUTE_FOR: -
 EDGE: ext:standard-paley-zygmund | source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound-proof@L1177-L1186 | from E nu_n = 1 and bounded second moment: P(G_n) >= c>0 uniformly in n
 EDGE: ext:standard-prokhorov | source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound-proof@L1187-L1207 | compactness of M(b,d) in the weak topology (tightness on compact H), lower semicontinuity of I_b, support on P(a) via closed sets
 EDGE: ghm15:def-perfect | source/secondary/0902.3842/tex/aop498.tex#lem-lower-bound-proof@L1146-L1260 | definitions of nu_n, P(a) and the events
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3-G-A7 (GHM L1445 and HMP cite "the usual argument"; Paley-Zygmund + reverse Fatou + Prokhorov + Portmanteau, 400-600 lines). Only the first half of HMP Lemma 3.4 (positive probability) is used; the Hausdorff-measure-infinite part and the a=0 Fubini case are EXCLUDED (not used; S3-P8 treats alpha=0).
-
-NODE: ghm15:version-unique
-KIND: step
-TITLE: Two jointly continuous versions of the circle-average process agree almost surely everywhere (uniqueness of the continuous modification)
-STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont@L1104-L1110
-PROOF_SOURCE: source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L643-L646
-CONTRACT_ID: E.ghm15_version_unique
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: h whole-plane GFF; H, H~ : (0,infinity) x C -> R continuous in (eps,z) with H(eps,z)=h_eps(z)=H~(eps,z) almost surely for each fixed (eps,z)
-SOURCE_QUANTIFIERS: for almost every omega, for all (eps,z)
-SOURCE_CONCLUSION: H(eps,z)=H~(eps,z) for all (eps,z) simultaneously, almost surely
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: ext:base-circleavg-version
-ROUTES: -
-ROUTE_FOR: -
-EDGE: ext:base-circleavg-version | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L643-L646 | two modifications equal almost surely at each rational point; continuity extends to all points
-TOPOLOGY_STATUS: PROPOSED
-EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: S3 section 2 and S1-Q2 (AUTO-3 uniqueness lemma, about 20-40 lines). May coincide with a node of slice A for aux:circleAvgVersion: orchestrator to merge. Used by thick-point invariance under adding a continuous function and by identification of GHM T^alpha with thickPts of the chosen version.
+NOTE: SOURCE_GAP: S3-G-A7 (GHM L1445 and HMP cite "the usual argument"; Paley-Zygmund + reverse Fatou + Prokhorov + Portmanteau, 400-600 lines). This record is NOT the HMP Lemma 3.4 statement (which is P[nu_{2-a}(T)=infinity]=1 and is not used); it is the weak-limit sub-argument of its proof; the hypotheses are the moment bounds of nu_n, which are discharged by ghm15:thm4.1.lower#moments at the consumer. The a=0 Fubini case and the infinite Hausdorff measure part are EXCLUDED. Conclusion exports a measurable event G = limsup G_n with P(G)>0 on which nu exists (needed by ghm15:lem4.2#cm-saturation). The ID is kept for the existing edges.
 
 NODE: ghm15:lem3.13#exponent-matching
 KIND: step
@@ -5413,9 +5412,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5440,9 +5439,9 @@ DEPS: ext:ig1-prop3.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ig1-prop3.2 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont-proof@L1112-L1113 | Miller-Sheffield Prop 3.2 mutual absolute continuity of whole-plane and zero-boundary GFF on B_R
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5467,9 +5466,9 @@ DEPS: ext:ds11-circleavg-cov
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-cov | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L652-L690 | covariance Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+const); the difference of variances is bounded by the Lipschitz estimate of log
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5495,9 +5494,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.13#incr-var | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L715-L725 | second moment bound
 EDGE: ext:standard-gaussian-moments | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L715-L725 | even/absolute moments of a centred Gaussian
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5524,9 +5523,9 @@ ROUTE_FOR: ghm15:lem3.13
 EDGE: hmp10:prop2.1 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont-proof@L1112-L1112 | "follows from [HMP, Proposition 2.1]" for the zero-boundary GFF
 EDGE: ghm15:lem3.13#abscont-transfer | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont-proof@L1112-L1113 | "if h is whole-plane ... mutually absolutely continuous" 
 EDGE: ghm15:lem3.13#exponent-matching | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont-proof@L1112-L1113 | matches the HMP exponents to (1-r)/2 and r^(-1/2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5553,9 +5552,9 @@ ROUTE_FOR: ghm15:lem3.13
 EDGE: ghm15:lem3.13#incr-moment | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L715-L725 | moment hypothesis of the modified KC lemma with alpha large (alpha > 6/r)
 EDGE: hmp10:lemA.4 | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L721-L725 | applied with U=B_R(0), d=2, X = whole-plane circle average, alpha/2 = d+1+beta
 EDGE: ghm15:lem3.13#exponent-matching | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L721-L725 | converts the output form to the GHM form and P -> 1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5576,17 +5575,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ext:base-circleavg-version, ghm15:version-unique
+DEPS: asm:setting, ext:base-circleavg-version, aux:version-unique
 ROUTES: ghm15:lem3.13#route-paper, ghm15:lem3.13#route-direct
 ROUTE_FOR: -
 EDGE: asm:setting | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont@L1104-L1110 | whole-plane GFF h of the setting (field part only; continuous part f does not enter)
 EDGE: ext:base-circleavg-version | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont@L1104-L1106 | the modification is the jointly continuous circle-average version (AUTO-3)
-EDGE: ghm15:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont@L1104-L1106 | the bound for one continuous version transfers to any other (a.s. equal)
 EDGE: ghm15:lem3.13#route-paper | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont-proof@L1111-L1113 | source route
 EDGE: ghm15:lem3.13#route-direct | source/secondary/0902.3842/tex/aop498.tex#prop-holder-proof@L715-L725 | whole-plane route avoiding absolute continuity
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-cont@L1104-L1106 | the bound for one continuous version transfers to any other (a.s. equal)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5612,9 +5611,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-bm | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1128-L1131 | "by the calculations in [shef-kpz, Section 3.1], B is a standard linear Brownian motion"
 EDGE: ext:standard-gaussian-tail | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1131-L1133 | Gaussian tail P(abs(N(0,1)) >= x) <= 2 exp(-x^2/2) with variance r log eps^-1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5639,9 +5638,9 @@ DEPS: ghm15:lem3.13
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.13 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1126-L1127 | event C~(C) with eps' = eps = eps^(1-r), abs(Delta)<=c eps gives (c eps)^((1-r)/2) / eps^((1-r)/2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5669,9 +5668,9 @@ EDGE: asm:setting | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop
 EDGE: ghm15:lem3.13 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1126-L1127 | event C~(C) is the one of Lemma 3.13
 EDGE: ghm15:lem3.14#shift-continuity | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1126-L1127 | replace h_{eps^(1-r)}(z) by h_{eps^(1-r)}(w) at cost O(1) on C~(C)
 EDGE: ghm15:lem3.14#same-centre-bm | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1128-L1135 | tail of the same-centre difference, then the triangle inequality
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5696,9 +5695,9 @@ DEPS: ghm15:lem3.13
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.13 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1153-L1154 | modulus on C~(C) gives the two displayed bounds for nearby points
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5724,9 +5723,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.14 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1148-L1150 | per-pair probability bound delta^(a^2/(2r)) = delta^5 with a = sqrt(10 r)
 EDGE: ghm15:lem3.15#net | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1151-L1166 | reduction from arbitrary points to net points
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5736,10 +5735,10 @@ NODE: ghm15:lem3.15#pairfree-split
 KIND: step
 TITLE: Pair-free triangle split: abs(h_delta(w)-h_{delta^(1-r)}(z)) <= abs(h_delta(w)-h_delta(z)) + abs(h_delta(z)-h_{delta^(1-r)}(z))
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread@L1139-L1145
-PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164
+PROOF_SOURCE: review/source-audit/S3.md#sec4.4@L233-L235
 CONTRACT_ID: E.ghm15_lem3_15_pairfree_split
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: abs(z-w)<=2 delta; z,w in B_R(0)
+SOURCE_HYPOTHESES: z,w with abs(z-w)<=2 delta in B_R(0); applied at net points z', w' with abs(z'-w')<=4 delta
 SOURCE_QUANTIFIERS: pointwise
 SOURCE_CONCLUSION: the discrepancy of Lemma 3.15 is bounded by a same-scale term (two centres) plus a same-centre term (two scales)
 CONSTANT_SCOPE: none
@@ -5750,24 +5749,24 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Adopted route AUTO-16 / S3 section 4.4 (ii); not in the source.
+NOTE: Adopted route AUTO-16 / S3 section 4.4 (ii); not in the source text (the GHM L1157-L1164 is the literal union bound).
 
 NODE: ghm15:lem3.15#pairfree-first-term
 KIND: step
-TITLE: Same-scale term: P(abs(h_delta(w)-h_delta(z)) >= (3/2) sqrt(10 r) log delta^-1 ... ) is superpolynomially small (variance <= 8)
+TITLE: Same-scale term at net pairs: P(abs(h_delta(w')-h_delta(z')) >= (1/2) sqrt(10 r) log delta^-1) is superpolynomially small (variance <= 8)
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread@L1139-L1145
-PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164
+PROOF_SOURCE: review/source-audit/S3.md#sec4.4@L233-L235
 CONTRACT_ID: E.ghm15_lem3_15_pairfree_first_term
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: abs(z-w)<=2 delta; z,w in B_R(0)
+SOURCE_HYPOTHESES: net points z', w' in S_delta with abs(z'-w') <= 4 delta; z',w' in B_R(0)
 SOURCE_QUANTIFIERS: pointwise, then union over the net
-SOURCE_CONCLUSION: Var(h_delta(w)-h_delta(z)) <= 2(4 delta)/delta = 8, so P(abs(...) >= x log delta^-1) <= 2 exp(-x^2 (log delta^-1)^2/16)
+SOURCE_CONCLUSION: Var(h_delta(w')-h_delta(z')) <= 2(4 delta)/delta = 8, so P(abs(...) >= (1/2) sqrt(10r) log delta^-1) <= 2 exp(-(10 r/4)(log delta^-1)^2/16); union over the polynomially many net pairs is << delta
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5776,11 +5775,11 @@ FROZEN_ABI_SHA256: -
 DEPS: ghm15:lem3.13#incr-var, ext:standard-gaussian-tail
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ghm15:lem3.13#incr-var | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1160 | increment variance bound with abs(r-s)=0 and abs(z-w)<=2 delta
-EDGE: ext:standard-gaussian-tail | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1160 | Gaussian tail with variance 8
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ghm15:lem3.13#incr-var | review/source-audit/S3.md#sec4.4@L235-L235 | increment variance bound with abs(r-s)=0 and abs(z'-w')<=4 delta
+EDGE: ext:standard-gaussian-tail | review/source-audit/S3.md#sec4.4@L235-L235 | Gaussian tail with variance 8
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5788,14 +5787,14 @@ NOTE: Adopted route (S3 section 4.4 (ii)).
 
 NODE: ghm15:lem3.15#pairfree-second-term
 KIND: step
-TITLE: Same-centre term: P(abs(h_delta(z)-h_{delta^(1-r)}(z)) >= a log delta^-1) << delta^(a^2/(2r)) with a = 3 sqrt(10 r), exponent 45 > 2/(1-r)
+TITLE: Same-centre term at net points: P(abs(h_delta(z')-h_{delta^(1-r)}(z')) >= a log delta^-1) <= 2 delta^(a^2/(2r)) with a = sqrt(10 r), exponent 5 > 2/(1-r)
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread@L1139-L1145
-PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1128-L1135
+PROOF_SOURCE: review/source-audit/S3.md#sec4.4@L233-L235
 CONTRACT_ID: E.ghm15_lem3_15_pairfree_second_term
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: z in net; a=3 sqrt(10 r)
+SOURCE_HYPOTHESES: z' in net; a = sqrt(10 r)
 SOURCE_QUANTIFIERS: pointwise at net point
-SOURCE_CONCLUSION: P(abs(B_{r log delta^-1}) >= a log delta^-1) <= 2 delta^(a^2/(2r)) = 2 delta^45
+SOURCE_CONCLUSION: P(abs(B_{r log delta^-1}) >= sqrt(10r) log delta^-1) <= 2 delta^5; sum over the net (size delta^(-2/(1-r))) is <= delta^(5-2/(1-r)) << delta because 2/(1-r) < 4 for r < 1/2
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5805,24 +5804,24 @@ DEPS: ghm15:lem3.14#same-centre-bm
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.14#same-centre-bm | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-circle-shift-proof@L1128-L1135 | the same-centre Brownian tail with C=0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Adopted route (S3 section 4.4 (ii)).
+NOTE: Adopted route AUTO-16 / S3 section 4.4 (ii). S3 uses a = 3 sqrt(10r) (exponent 45); that constant leaves no slack: the discrete threshold must be strictly below the lemma's 3 sqrt(10r) (the paper's discrete event uses 2 sqrt(10r)), because ghm15:lem3.15#interpolate adds C o_eps(1) (an additive constant, not a multiple of log delta^-1). Same-centre term uses ghm15:lem3.14#same-centre-bm with C=0.
 
 NODE: ghm15:lem3.15#pairfree-union
 KIND: step
-TITLE: Pair-free union bound over the net S_delta (size delta^(-2/(1-r))) and net pairs: failure << delta; margin 45 vs 2/(1-r) <= 4
+TITLE: Pair-free union bound over the net S_delta (size delta^(-2/(1-r))) and net pairs: failure << delta; threshold (1/2 + 1) sqrt(10r) + 2C <= 2 sqrt(10r) for delta small
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread@L1139-L1145
-PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1155-L1166
+PROOF_SOURCE: review/source-audit/S3.md#sec4.4@L233-L235
 CONTRACT_ID: E.ghm15_lem3_15_pairfree_union
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: S_delta net; the two terms above
 SOURCE_QUANTIFIERS: delta small depending on r, C
-SOURCE_CONCLUSION: P((C_delta')^c and C~(C)) << delta with the constant 3 sqrt(10 r) (can even be improved)
+SOURCE_CONCLUSION: P((C_delta')^c and C~(C)) << delta where C_delta' = { abs(h_delta(w)-h_{delta^(1-r)}(z)) <= 2 sqrt(10 r) log delta^-1 for all abs(z-w)<=2 delta in B_R(0) } (the paper's discrete event); threshold = (1/2) sqrt(10r) + sqrt(10r) from the two terms plus 2C from the net replacement, which is <= 2 sqrt(10r) log delta^-1 for delta small (depending on r, C)
 CONSTANT_SCOPE: implicit constant depends on C, R, r
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5831,13 +5830,13 @@ FROZEN_ABI_SHA256: -
 DEPS: ghm15:lem3.15#pairfree-split, ghm15:lem3.15#pairfree-first-term, ghm15:lem3.15#pairfree-second-term, ghm15:lem3.15#net
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ghm15:lem3.15#pairfree-split | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164 | decomposition
-EDGE: ghm15:lem3.15#pairfree-first-term | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164 | first term
-EDGE: ghm15:lem3.15#pairfree-second-term | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164 | second term
-EDGE: ghm15:lem3.15#net | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1151-L1166 | passage from the net to all points of B_R(0) on C~(C)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ghm15:lem3.15#pairfree-split | review/source-audit/S3.md#sec4.4@L235-L235 | decomposition at net points
+EDGE: ghm15:lem3.15#pairfree-first-term | review/source-audit/S3.md#sec4.4@L235-L235 | same-scale term
+EDGE: ghm15:lem3.15#pairfree-second-term | review/source-audit/S3.md#sec4.4@L235-L235 | same-centre term
+EDGE: ghm15:lem3.15#net | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1151-L1154 | passage from the net to all points of B_R(0) on C~(C)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5852,7 +5851,7 @@ CONTRACT_ID: E.ghm15_lem3_15_route_paper
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: as ghm15:lem3.15
 SOURCE_QUANTIFIERS: as ghm15:lem3.15
-SOURCE_CONCLUSION: as ghm15:lem3.15
+SOURCE_CONCLUSION: discrete-good event: P((C_delta')^c and C~(C)) << delta for C_delta' = { abs(h_delta(w)-h_{delta^(1-r)}(z)) <= 2 sqrt(10 r) log delta^-1 for all abs(z-w)<=2 delta in B_R(0) } (the hypothesis of ghm15:lem3.15#interpolate; the lemma follows by combining it with the interpolation and ghm15:lem3.13)
 CONSTANT_SCOPE: as ghm15:lem3.15
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5862,9 +5861,9 @@ DEPS: ghm15:lem3.15#paper-union
 ROUTES: -
 ROUTE_FOR: ghm15:lem3.15
 EDGE: ghm15:lem3.15#paper-union | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1155-L1167 | discrete-good event (C_delta') with failure probability << delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5874,12 +5873,12 @@ NODE: ghm15:lem3.15#route-pairfree
 KIND: route
 TITLE: Lemma 3.15 by the pair-free triangle split (adopted re-route, AUTO-16)
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread@L1139-L1145
-PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164
+PROOF_SOURCE: review/source-audit/S3.md#sec4.4@L233-L235
 CONTRACT_ID: E.ghm15_lem3_15_route_pairfree
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: as ghm15:lem3.15
 SOURCE_QUANTIFIERS: as ghm15:lem3.15
-SOURCE_CONCLUSION: as ghm15:lem3.15
+SOURCE_CONCLUSION: discrete-good event: P((C_delta')^c and C~(C)) << delta for C_delta' as in ghm15:lem3.15#route-paper (the hypothesis of ghm15:lem3.15#interpolate)
 CONSTANT_SCOPE: as ghm15:lem3.15
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5888,10 +5887,10 @@ FROZEN_ABI_SHA256: -
 DEPS: ghm15:lem3.15#pairfree-union
 ROUTES: -
 ROUTE_FOR: ghm15:lem3.15
-EDGE: ghm15:lem3.15#pairfree-union | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1155-L1167 | discrete-good event (C_delta') with failure probability << delta
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ghm15:lem3.15#pairfree-union | review/source-audit/S3.md#sec4.4@L235-L235 | discrete-good event (C_delta') with failure probability << delta
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5904,7 +5903,7 @@ STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-g
 PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1169-L1187
 CONTRACT_ID: E.ghm15_lem3_15_interpolate
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: discrete-good events C_delta' with P((C_delta')^c and C~(C)) << delta; C~(C) with P -> 1 as C -> infinity
+SOURCE_HYPOTHESES: discrete-good events C_delta' (threshold 2 sqrt(10 r) log delta^-1, as in the paper's eqn-discrete-good) with P((C_delta')^c and C~(C)) << delta; C~(C) with P -> 1 as C -> infinity. The slack 3 sqrt(10 r) - 2 sqrt(10 r) is what absorbs the additive C o_eps(1) of the interpolation
 SOURCE_QUANTIFIERS: r in (0,1/2) (window for q nonempty iff r<1/2); eps in (0,1); n_eps = greatest n with zeta_n >= eps^(1-r)
 SOURCE_CONCLUSION: C~(C) cap bigcap_{n>=n_eps} C_{zeta_n}' subset C_eps, and P(C~(C) cap bigcap_n C_{zeta_n}') = P(C~(C)) - o_eps(1); consequently P(C_eps) -> 1 as eps -> 0
 CONSTANT_SCOPE: q depends on r; implicit constants depend on C, R, r
@@ -5916,9 +5915,9 @@ DEPS: ghm15:lem3.13
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem3.13 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1181-L1186 | modulus on C~(C) for abs(h_delta(w)-h_{zeta_n}(w)) <= C o_eps(1) and the analogue at scale delta^(1-r)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5947,9 +5946,9 @@ EDGE: ghm15:lem3.13 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#pr
 EDGE: ghm15:lem3.15#interpolate | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1169-L1187 | closure over scales once the discrete-good event has failure probability << delta
 EDGE: ghm15:lem3.15#route-paper | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1146-L1167 | source route to the discrete-good event (carries S3-F1)
 EDGE: ghm15:lem3.15#route-pairfree | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-gff-cont-spread-proof@L1157-L1164 | AUTO-16 route to the discrete-good event
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5975,9 +5974,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#def-perfect@L1345-L1348 | field h with circle averages
 EDGE: ext:base-circleavg-version | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#def-perfect@L1345-L1348 | events are expressed through the continuous version, measurable by continuity (supremum over rationals)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5998,15 +5997,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:ds11-circleavg-bm, ext:standard-bm-tube, ext:standard-borel-cantelli
+DEPS: ext:ds11-circleavg-bm, ext:standard-bm-tube, ext:standard-bm-slln
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:ds11-circleavg-bm | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1371-L1372 | log-scale circle average is a standard BM; the event only concerns increments after time t_{n+1}
 EDGE: ext:standard-bm-tube | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1376-L1377 | positivity of a cone/tube event on [0,T0] by the support theorem, combined with the Markov property
-EDGE: ext:standard-borel-cantelli | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1376-L1377 | almost sure B_t/t -> 0 controls the tail beyond T0
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ext:standard-bm-slln | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1376-L1377 | almost sure B_t/t -> 0 controls the tail beyond T0
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6027,15 +6026,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: hmp10:lemA.3, ghm15:lem4.5#cone-event, ext:ds11-circleavg-bm
+DEPS: hmp10:lemA.3, hmp10:lemA.3#alpha-zero, ghm15:lem4.5#cone-event, ext:ds11-circleavg-bm
 ROUTES: -
 ROUTE_FOR: -
-EDGE: hmp10:lemA.3 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1372-L1375 | each factor: P(E_{z,j}) >= (eps_{j+1}/eps_j)^(alpha^2/2+o_j(1)) with T=log eps_{j+1}^-1 - log eps_j^-1 = log(j+1), mu=alpha
+EDGE: hmp10:lemA.3 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1372-L1375 | each factor for alpha>0: P(E_{z,j}) >= (eps_{j+1}/eps_j)^(alpha^2/2+o_j(1)) with T=log eps_{j+1}^-1 - log eps_j^-1 = log(j+1), mu=alpha
 EDGE: ghm15:lem4.5#cone-event | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1375-L1377 | factor P(F_{n+1})
 EDGE: ext:ds11-circleavg-bm | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1371-L1377 | Markov property / independent increments of the BM over disjoint time intervals
-TOPOLOGY_STATUS: PROPOSED
+EDGE: hmp10:lemA.3#alpha-zero | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1372-L1375 | each factor for alpha=0 (S3-P8): P(E_{z,j}) >= c; alpha<0 follows by B -> -B
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6062,9 +6062,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt@L1363-L1369 | field h
 EDGE: ghm15:def-perfect | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt@L1363-L1369 | events E^n(z)
 EDGE: ghm15:lem4.5#product | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-1pt-proof@L1372-L1380 | the product bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6091,9 +6091,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-2pt@L1384-L1393 | field h
 EDGE: ghm15:def-perfect | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-2pt@L1384-L1393 | events E^n
 EDGE: hmp10:lem3.3 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-2pt@L1383-L1384 | "The following is a restatement of [HMP, Lemma 3.3]"
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6118,9 +6118,9 @@ DEPS: ghm15:lem4.6
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:lem4.6 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-2pt@L1395-L1403 | the two-point estimate in the (l,C^l,beta_l,eps_l) form
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6141,16 +6141,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:standard-frostman-borel, ext:standard-hausdorff-measure, ext:ds11-wpgff-affine-invariance, ghm15:version-unique
+DEPS: ext:standard-frostman-borel, ext:standard-hausdorff-measure, ext:ds11-wpgff-affine-invariance, aux:version-unique
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-frostman-borel | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#thm-thick-intersect@L1256-L1258 | replaces [Peres, Thm B.2.5] (closed subset of Hausdorff dimension >= d) by Davies: compact subset of positive H^d measure
 EDGE: ext:standard-hausdorff-measure | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#sec-thick-lower@L1343-L1344 | countable stability: one of countably many dyadic unit-square pieces has positive H^d measure
 EDGE: ext:ds11-wpgff-affine-invariance | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#sec-thick-lower@L1343-L1344 | translation (and scaling) invariance of the normalised whole-plane GFF modulo constants; thick points unchanged by constants
-EDGE: ghm15:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#sec-thick-lower@L1343-L1344 | invariance of T^alpha under the transformations needs the version to be canonical
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#sec-thick-lower@L1343-L1344 | invariance of T^alpha under the transformations needs the version to be canonical
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6175,9 +6175,9 @@ DEPS: ext:standard-frostman-borel
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-frostman-borel | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1406-L1409 | Frostman lemma for the compact set (finite energy at exponents below d)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6187,7 +6187,7 @@ NODE: ghm15:thm4.1.lower#moments
 KIND: step
 TITLE: Moments of nu_n: E nu_n(A)=1 (half-open squares), E nu_n(A)^2 <= K, E I_b(nu_n) <= K for b<d'-alpha^2/2
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1421-L1445
-PROOF_SOURCE: review/source-audit/S3.md#sec3.4@L116-L159
+PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1421-L1445
 CONTRACT_ID: E.ghm15_thm4_1_lower_moments
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu_n(dx)=sum_z 1_{E^n(z)} 1_{S_n(z)}(x)/P(E^n(z)) mu(dx); half-open squares S_n(z)
@@ -6205,13 +6205,13 @@ EDGE: ghm15:lem4.5 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#low
 EDGE: ghm15:lem4.6#distance-form | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1429-L1445 | off-diagonal terms: ratio <= abs(z-w)^(-alpha^2/2+o(1))
 EDGE: ghm15:thm4.1.lower#frostman-energy | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1417-L1419 | (frostman-2terms) with b=0, resp. b>0, bounds both sums
 EDGE: ghm15:def-perfect | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1421-L1428 | events E^n(z) and squares
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S3-P4 (closed squares make E nu_n(A)=2 when mu charges grid lines), S3-T2 (display typo dnu_n should be dmu in the diagonal term of E I_b(nu_n)); S3 section 3.4 step 6 (G-A6b, 500-800 lines with the splitting).
+NOTE: S3-P4 (closed squares make E nu_n(A)=2 when mu charges grid lines), S3-T2 (display typo dnu_n should be dmu in the diagonal term of E I_b(nu_n)); S3 section 3.4 step 6 (S3.md L146-L149; G-A6b, 500-800 lines with the splitting). The source computation is GHM L1421-L1445; the audit supplies the repairs.
 
 NODE: ghm15:thm4.1.lower#energy-dim
 KIND: step
@@ -6233,9 +6233,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-mass-distribution | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1449 | cited [Peres-Moerters, Thm 4.27]; derived from the mass distribution principle after restricting nu to {x : nu(B(x,r)) <= r^b for r<=r_0} (Egorov-type) and a factor 2 for centres off it
 EDGE: ext:standard-hausdorff-measure | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1449 | dimension via Hausdorff measure/content
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6245,12 +6245,12 @@ NODE: ghm15:thm4.1.lower#positive-prob
 KIND: step
 TITLE: Positive probability of the lower bound: P(dim_H(T^alpha cap K') >= b) > 0
 STATEMENT_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1445-L1449
-PROOF_SOURCE: review/source-audit/S3.md#sec3.4@L116-L159
+PROOF_SOURCE: source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1445-L1449
 CONTRACT_ID: E.ghm15_thm4_1_lower_positive_prob
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: moments of nu_n as above; K' compact subset of A
 SOURCE_QUANTIFIERS: b<d'-alpha^2/2
-SOURCE_CONCLUSION: P(dim_H(T^alpha cap K') >= b) > 0
+SOURCE_CONCLUSION: there is a measurable event G (= limsup G_n of hmp10:lem3.4) with P(G)>0 on which, pathwise and deterministically in omega (steps 3-8 use only continuity of H), dim_H(T^alpha cap K') >= b; in particular P(dim_H(T^alpha cap K') >= b) > 0 (outer measure)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -6261,11 +6261,11 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ghm15:thm4.1.lower#moments | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1445-L1447 | moment bounds feed the weak-limit lemma
 EDGE: hmp10:lem3.4 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1445-L1447 | "usual argument (proof of [HMP, Lemma 3.4])": weak limit nu on P^alpha with finite energy and positive mass, with positive probability
-EDGE: hmp10:lem3.2 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1356-L1359 | P^alpha subset T^alpha pathwise; K' closed so P^alpha subset K' (eqn-perfect-contain)
+EDGE: hmp10:lem3.2 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1449 | P^alpha subset T^alpha pathwise, and K' closed gives P^alpha subset K' (eqn-perfect-contain), used for the energy-dimension step
 EDGE: ghm15:thm4.1.lower#energy-dim | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1449 | finite energy => dimension >= b
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6286,14 +6286,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ghm15:version-unique, ext:base-circleavg-version
+DEPS: aux:version-unique, ext:base-circleavg-version
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ghm15:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | identifies the continuous version of h+f with H_h + continuous part
 EDGE: ext:base-circleavg-version | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | continuous version for the field and for continuous functions (circleAverage of a continuous function is continuous)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | identifies the continuous version of h+f with H_h + continuous part
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6319,9 +6319,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:base-zero-one-ratshift | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | Cameron-Martin 0-1 law for centred Gaussian processes: P(X in A) in {0,1} for A invariant under rational shifts
 EDGE: ghm15:lem4.2#cm-shift | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | G* is contained in {dim>=b} up to a null set by shift invariance
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6346,9 +6346,9 @@ DEPS: ext:standard-hewitt-savage
 ROUTES: -
 ROUTE_FOR: ghm15:lem4.2
 EDGE: ext:standard-hewitt-savage | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1265-L1266 | finite permutations of the iid coefficients a_j in h=sum a_j f_j do not change T^alpha or the dimensions
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6373,9 +6373,9 @@ DEPS: ghm15:lem4.2#cm-saturation
 ROUTES: -
 ROUTE_FOR: ghm15:lem4.2
 EDGE: ghm15:lem4.2#cm-saturation | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | G* saturation yields the a.s. statement without measurability of the dimension event
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6390,22 +6390,22 @@ CONTRACT_ID: E.ghm15_lem4_2
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: setting of GHM Thm 4.1 (zero-boundary GFF on simply connected D, A deterministic Borel); modelled: normalised whole-plane GFF, A compact in [0,1]^2, alpha in [-2,2]
 SOURCE_QUANTIFIERS: alpha, A fixed; constants a, a^ deterministic
-SOURCE_CONCLUSION: there are deterministic constants a,a^ >= 0 with dim_H(T^alpha cap A) = a and dim_H(T^^alpha cap A) = a^ almost surely; consumed form: for each b, P(dim_H(T^alpha cap A) >= b) > 0 implies dim_H(T^alpha cap A) >= b a.s.
+SOURCE_CONCLUSION: there are deterministic constants a,a^ >= 0 with dim_H(T^alpha cap A) = a and dim_H(T^^alpha cap A) = a^ almost surely (source shape); consumed form (AUTO-18): for each b, if G is a measurable event with P(G)>0 on which dim_H(T^alpha cap A) >= b holds for every omega in G, then dim_H(T^alpha cap A) >= b almost surely (outer-measure a.e.)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: asm:setting, ghm15:version-unique
+DEPS: asm:setting, aux:version-unique
 ROUTES: ghm15:lem4.2#route-paper, ghm15:lem4.2#route-cm
 ROUTE_FOR: -
 EDGE: asm:setting | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1261-L1263 | whole-plane GFF h of the setting (field part)
-EDGE: ghm15:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | T^alpha defined through the canonical continuous version
 EDGE: ghm15:lem4.2#route-paper | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | source route (Hewitt-Savage on ONB)
 EDGE: ghm15:lem4.2#route-cm | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | Cameron-Martin 0-1 route (AUTO-18)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:version-unique | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#prop-thick-zero-one@L1264-L1266 | T^alpha defined through the canonical continuous version
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6430,9 +6430,9 @@ DEPS: ext:standard-hausdorff-measure
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-hausdorff-measure | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1450 | monotonicity of dimension (K' subset A) and supremum over rational d, b
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6462,9 +6462,9 @@ EDGE: ghm15:thm4.1.lower#reduce | source/secondary/1512.01223/tex/brownian_motio
 EDGE: ghm15:thm4.1.lower#positive-prob | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1445-L1449 | positive probability of dim >= b
 EDGE: ghm15:lem4.2 | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1449 | positive probability upgraded to probability one
 EDGE: ghm15:thm4.1.lower#conclude | source/secondary/1512.01223/tex/brownian_motion_kpz.tex#lower-proof@L1449-L1450 | countable closure and sup
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6489,9 +6489,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | Weyl scaling / coordinate-change axiom of the metric (D_{h+f}=e^{xi f}D_h) and h = GFF plus continuous function
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6501,7 +6501,7 @@ NODE: dfg19:thm1.7.holder#apply-prop3.18
 KIND: application
 TITLE: Apply [DFG+19, Prop 3.18] with bold-r = 1, c_1 = 1, h_1(0) = 0: failure probability <= C eps^p for eps < eps_0
 STATEMENT_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2247-L2253
-PROOF_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2384-L2386
+PROOF_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2384-L2391
 CONTRACT_ID: E.dfg19_thm1_7_holder_apply_prop3_18
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: K compact in C; chi in (0,xi(Q-2)); chi' > xi(Q+2); D strong gamma-LQG metric with scaling constants c_r = r^(xi Q)
@@ -6515,12 +6515,12 @@ FROZEN_ABI_SHA256: -
 DEPS: ext:dfg19-prop3.18, ext:dfg19-thm1.5, dfg19:thm1.7.holder#reduce-normalized
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ext:dfg19-prop3.18 | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2247-L2253 | Proposition 3.18 (uniform bi-Holder estimate with polynomially high probability)
-EDGE: ext:dfg19-thm1.5 | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-metric-scaling@L429-L436 | identifies c_1 = 1 and the scaling c_r = r^(xi Q) used in Prop 3.18
+EDGE: ext:dfg19-prop3.18 | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2391-L2391 | Prop 3.18 (uniform bi-Holder estimate with polynomially high probability) is the quantitative form that gives the existence halves; instantiated with bold-r = 1
+EDGE: ext:dfg19-thm1.5 | review/source-audit/S2.md#sec5.5@L205-L205 | step (1): c_r = r^(xi Q) for the strong metric (so c_1 = 1)
 EDGE: dfg19:thm1.7.holder#reduce-normalized | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | Prop 3.18 is stated for the normalised whole-plane GFF
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6546,9 +6546,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder#apply-prop3.18 | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2247-L2253 | summable failure probabilities
 EDGE: ext:standard-borel-cantelli | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2247-L2253 | first Borel-Cantelli lemma (outer-measure form)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6573,9 +6573,9 @@ DEPS: dfg19:thm1.7.holder#borel-cantelli
 ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder#borel-cantelli | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | a.s. statement for each countable index
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6601,9 +6601,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder#countable-intersection | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | local bound for abs(u-v)<=eps
 EDGE: asm:setting | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | D_h is a continuous metric on C, hence bounded on compacts
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6616,9 +6616,9 @@ STATEMENT_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex
 PROOF_SOURCE: source/paper.txt#prop2.5-holder@L971-L977
 CONTRACT_ID: E.dfg19_thm1_7_holder_metric_to_euclid
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: D_h induces the Euclidean topology; K_j compact; bi-Holder lower bound for abs(u-v)<=eps_j
-SOURCE_QUANTIFIERS: K_j compact
-SOURCE_CONCLUSION: exists delta_j>0: D_h(u,v)<delta_j (u,v in K_j) implies abs(u-v)<=eps_j; and abs(u-v)^(chi') <= D_h(u,v), i.e. for D_h-radius r~<delta_j the ball lies in a Euclidean ball with radius sup abs(u-z) <= r~^(1/chi'), exponent 1/chi' < 1/(xi(Q+2))
+SOURCE_HYPOTHESES: D_h a length metric inducing the Euclidean topology on C; K_j = closed ball of radius j; bi-Holder lower bound abs(u-v)^chi' <= D_h(u,v) for u,v in K_{j+1}, abs(u-v) <= eps_{j+1}
+SOURCE_QUANTIFIERS: j in N; z in K_j; r~ < delta_j
+SOURCE_CONCLUSION: exists delta_j>0 such that for z in K_j and D_h-radius r~ < delta_j the D_h-ball B~_r~(z) lies in K_{j+1} (compactness of K_j and of the sphere of radius j+1, and D_h a length metric inducing the Euclidean topology) and sup over u in B~_r~(z) of abs(u-z) <= r~^(1/chi'), so the Euclidean radius is at most r~^(1/chi') with exponent 1/chi' < 1/(xi(Q+2))
 CONSTANT_SCOPE: delta_j random
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -6629,25 +6629,25 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder#countable-intersection | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | lower bi-Holder bound
 EDGE: asm:setting | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | D_h induces the Euclidean topology on C (continuous metric), so the function abs(u-v) tends to 0 uniformly on K_j x K_j as D_h(u,v) tends to 0 (compactness)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S2 section 5.5 (b). This is the form used in the proof of Prop 2.5 (paper.txt L971-L977).
+NOTE: S2 section 5.5 (b). SOURCE_GAP: S1-G8 (D_h-balls are Euclid-bounded: a D_h-ball of small radius around K_j stays in K_{j+1}); this localisation is what the consumer prop:2.5#holder-step needs and is not in the DFGPS statement. This is the form used in the proof of Prop 2.5 (paper.txt L971-L977).
 
 NODE: dfg19:thm1.7.holder
 KIND: theorem
 TITLE: DFG+19 Theorem 1.7 (positive Holder halves): D_h is locally bi-Holder with respect to the Euclidean metric with exponents chi<xi(Q-2) and 1/chi' with chi'>xi(Q+2)
 STATEMENT_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458
-PROOF_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2384-L2386
+PROOF_SOURCE: source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2384-L2391
 CONTRACT_ID: E.dfg19_thm1_7_holder
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: gamma in (0,2); D strong gamma-LQG metric; h whole-plane GFF plus continuous function (asm:setting, R1: U = C); K compact; chi in (0,xi(Q-2)); chi' > xi(Q+2)
-SOURCE_QUANTIFIERS: for all K, chi, chi' (rational suffices): then almost surely there exists eps>0 (random)
-SOURCE_CONCLUSION: a.s. for all u,v in K with abs(u-v)<=eps: abs(u-v)^(chi') <= D_h(u,v) <= abs(u-v)^chi (up to constants for h with continuous part); consequently D_h(u,v) <= C_j abs(u-v)^chi on K_j and D_h(u,v)<delta_j implies abs(u-v) <= D_h(u,v)^(1/chi'); id:(C,abs) -> (C,D_h) locally Holder with every exponent < xi(Q-2); inverse locally Holder with every exponent < 1/(xi(Q+2))
-CONSTANT_SCOPE: eps, C_j, delta_j random; exponents fixed before omega; sharpness (no Holder exponent above) EXCLUDED
+SOURCE_HYPOTHESES: gamma in (0,2); D a weak gamma-LQG metric (here: the strong metric of asm:setting, a special case); h a whole-plane GFF (here: GFF plus continuous function, R1: U = C); U open bounded (here U = C, exhausted by the compact balls K_j)
+SOURCE_QUANTIFIERS: almost surely; for every exponent chi < xi(Q-2), resp. every exponent chi' with 1/chi' < ... i.e. every chi'' < 1/(xi(Q+2)); the exponents are fixed before omega (rational exponents suffice)
+SOURCE_CONCLUSION: a.s. the identity map (U, Euclid) -> (U, D_h) is locally Holder continuous with every exponent smaller than xi(Q-2), and the inverse map (U, D_h) -> (U, Euclid) is locally Holder continuous with every exponent smaller than 1/(xi(Q+2)); the global-constant and radius forms are derived in the child steps global-const and metric-to-euclid
+CONSTANT_SCOPE: Holder constants and neighbourhoods are random; exponents fixed before omega; sharpness (no Holder exponent above) EXCLUDED
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
@@ -6659,9 +6659,9 @@ EDGE: asm:setting | source/secondary/1905.00380/tex/lqg-metric-estimates-final.t
 EDGE: dfg19:thm1.7.holder#countable-intersection | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#prop-holder-uniform@L2384-L2386 | a.s. bi-Holder bounds on every K_j for all rational exponents
 EDGE: dfg19:thm1.7.holder#global-const | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | constants form of the upper Holder bound
 EDGE: dfg19:thm1.7.holder#metric-to-euclid | source/secondary/1905.00380/tex/lqg-metric-estimates-final.tex#thm-optimal-holder@L453-L458 | metric-to-Euclidean form of the lower Holder bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6685,9 +6685,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6711,9 +6711,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6737,9 +6737,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6763,39 +6763,13 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Used in the derivation of the energy method (Peres-Moerters Thm 4.27) for ghm15:thm4.1.lower#energy-dim.
-
-NODE: ext:standard-kolmogorov-centsov
-KIND: external
-TITLE: Kolmogorov-Centsov continuity/chaining theorem
-STATEMENT_SOURCE: external:standard#kolmogorov-centsov
-PROOF_SOURCE: -
-CONTRACT_ID: E.ext_standard_kolmogorov_centsov
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: process with E abs(X_s-X_t)^p <= C abs(s-t)^(d+q)
-SOURCE_QUANTIFIERS: as stated in the cited source
-SOURCE_CONCLUSION: continuous (Holder) modification; chaining template
-CONSTANT_SCOPE: as in the cited source
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: -
-ROUTES: -
-ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
-EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
-LEAN_STATUS: EXTERNAL
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Cited by HMP Lemma A.4 ("almost exactly the same as the usual proof", [KS98, RY04]).
 
 NODE: ext:standard-paley-zygmund
 KIND: external
@@ -6815,9 +6789,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6841,9 +6815,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6867,9 +6841,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6893,9 +6867,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6919,9 +6893,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6945,9 +6919,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6971,9 +6945,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6988,7 +6962,7 @@ CONTRACT_ID: E.ext_ds11_circleavg_cov
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: h whole-plane GFF normalised h_1(0)=0; z,w in C; r,s>0
 SOURCE_QUANTIFIERS: as stated in the cited source
-SOURCE_CONCLUSION: Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (if r+s<=abs(z-w) or discs disjoint; general formula with the common-disc case); increments over separated annuli are uncorrelated
+SOURCE_CONCLUSION: Cov(h_r(z),h_s(w)) = -(1/(2 pi)) integral over the circle of radius s around w of log max(r, abs(y-z)) d(arc)(y) + (normalisation constant) for all r,s>0, z,w (equals -log max(r,s,abs(z-w)) + const when the two circles do not cross, i.e. abs(z-w) <= abs(r-s) or abs(z-w) >= r+s); increments over separated annuli are uncorrelated; the increment variance bound E abs(h_r(z)-h_s(w))^2 <= C (abs(z-w)+abs(r-s))/min(r,s) follows (base incCov_self_le, S3 N3)
 CONSTANT_SCOPE: as in the cited source
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -6997,13 +6971,13 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Used for increment variance bounds and independence over annuli. Zero-boundary analogue: [DS08] discussion after Prop 3.1 (HMP L652).
+NOTE: Used for increment variance bounds and independence over annuli. The "-log max" closed form is only for non-crossing circles; the exact statement is the integral form. Zero-boundary analogue: ext:ds08-circleavg-cov-zero-boundary.
 
 NODE: ext:standard-gaussian-moments
 KIND: external
@@ -7023,9 +6997,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -7049,9 +7023,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -7075,13 +7049,92 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Used to translate a dyadic unit square piece to [0,1]^2 and rescale in GHM L1343 (modelled via base affine invariance by S3, audit).
+
+NODE: ext:ds08-circleavg-cov-zero-boundary
+KIND: external
+TITLE: [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
+STATEMENT_SOURCE: external:DS08#prop3.1-discussion-covariance
+PROOF_SOURCE: -
+CONTRACT_ID: E.ext_ds08_circleavg_cov_zero_boundary
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: U bounded domain with smooth boundary; F zero-boundary GFF on U; circles D(z,r), D(w,s) contained in U
+SOURCE_QUANTIFIERS: as stated in the cited source
+SOURCE_CONCLUSION: Cov(F(z,r),F(w,s)) = integral of xi_s^w over the circle of radius r around z, with xi_r^z = tau_r^z - psi_r^z, tau_r^z(y) = -log max(r,abs(z-y)), psi_r^z the harmonic extension of tau_r^z from the boundary
+CONSTANT_SCOPE: as in the cited source
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-E/sonnet
+REVIEWER: -
+LEAN_STATUS: EXTERNAL
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Only needed on the paper route of ghm15:lem3.13 (via hmp10:prop2.1). Not in the base (no zero-boundary GFF there). The route-direct avoids it.
+
+NODE: hmp10:lemA.3#alpha-zero
+KIND: step
+TITLE: alpha = 0 tube bound: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c > 0 for T >= 1 (replaces Lemma A.3 when mu = 0)
+STATEMENT_SOURCE: source/secondary/0902.3842/tex/aop498.tex#lem-bm_bound@L2033-L2045
+PROOF_SOURCE: review/source-audit/S3.md#P8@L289-L289
+CONTRACT_ID: E.hmp10_lemA_3_alpha_zero
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: B standard BM; T >= 1
+SOURCE_QUANTIFIERS: T >= 1 fixed; c absolute
+SOURCE_CONCLUSION: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c := P(max_{[0,1]} abs(B) <= 1) > 0 (Brownian scaling is monotone in T since the barrier sqrt T grows)
+CONSTANT_SCOPE: c absolute
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: ext:standard-bm-tube
+ROUTES: -
+ROUTE_FOR: -
+EDGE: ext:standard-bm-tube | review/source-audit/S3.md#P8@L289-L289 | positivity of the BM tube probability; scaling removes T
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-E/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: SOURCE_GAP: S3-P8. GHM says "Fix alpha > 0" and HMP A.3 needs mu > 0, but Thm 1.5 is needed at alpha = 0 (Cor 1.6 at dim^0 X = 0 only trivially). HMP treats a = 0 only via Fubini for Lebesgue measure, which does not cover Borel A. Not in the source.
+
+NODE: ext:standard-bm-slln
+KIND: external
+TITLE: Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
+STATEMENT_SOURCE: external:standard#bm-slln
+PROOF_SOURCE: -
+CONTRACT_ID: E.ext_standard_bm_slln
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: B standard Brownian motion
+SOURCE_QUANTIFIERS: as stated in the cited source
+SOURCE_CONCLUSION: P(lim_{t->infinity} B_t/t = 0) = 1
+CONSTANT_SCOPE: as in the cited source
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-E/sonnet
+REVIEWER: -
+LEAN_STATUS: EXTERNAL
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Used for P(F_{z,n+1}) >= c in ghm15:lem4.5#cone-event (the extractor mislabelled this as Borel-Cantelli). Time inversion t B_{1/t} is a BM, so the statement follows from continuity at 0; may also be proved in the project via the base BM.
 
 ## Append-only structural amendments
 
@@ -7090,376 +7143,131 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Dashboard
 
-* Total nodes: **251**
+* Total nodes: **252**
 * Frozen anchors: **20**
-* Versioned statement contracts: **251**
-* Total edges: **539**
-* Root-closure nodes: **251**
-* Dependency leaves in root closure: **40**
+* Versioned statement contracts: **252**
+* Total edges: **566**
+* Root-closure nodes: **252**
+* Dependency leaves in root closure: **42**
 * Assumption boundary leaves: **1**
-* External boundary leaves: **33**
+* External boundary leaves: **34**
 * Alternative routes: **8**
-* Topology review queue: **251**
-* Explicit source gaps: **57**
-* Coverage items: **292**; excluded: **75**
+* Topology review queue: **3**
+* Explicit source gaps: **65**
+* Coverage items: **298**; excluded: **78**
 
 ### Roots
 
-* `thm:1.3` [PROPOSED; frozen] — contract `paper.thm_1_3@1`
-* `thm:1.4.det` [PROPOSED; frozen] — contract `paper.thm_1_4_det@1`
-* `thm:1.4.indep` [PROPOSED; frozen] — contract `paper.thm_1_4_indep@1`
-* `thm:1.5.det` [PROPOSED; frozen] — contract `paper.thm_1_5_det@1`
-* `thm:1.5.indep` [PROPOSED; frozen] — contract `paper.thm_1_5_indep@1`
-* `cor:1.6.det` [PROPOSED; frozen] — contract `paper.cor_1_6_det@1`
-* `cor:1.6.indep` [PROPOSED; frozen] — contract `paper.cor_1_6_indep@1`
-* `cor:1.7` [PROPOSED; frozen] — contract `paper.cor_1_7@1`
-* `thm:1.8.quantum` [PROPOSED; frozen] — contract `paper.thm_1_8_quantum@1`
-* `thm:1.8.euclid` [PROPOSED; frozen] — contract `paper.thm_1_8_euclid@1`
-* `rem:1.9` [PROPOSED; frozen] — contract `paper.remark_1_9@1`
-* `cor:1.10.rectifiable` [PROPOSED; frozen] — contract `paper.cor_1_10_rectifiable@1`
-* `cor:1.10.geodesic` [PROPOSED; frozen] — contract `paper.cor_1_10_geodesic@1`
-* `cor:1.10.sqrt83` [PROPOSED; frozen] — contract `paper.cor_1_10_sqrt83_of_dGamma@1`
-* `cor:1.11` [PROPOSED; frozen] — contract `paper.cor_1_11_of_dGamma@1`
-* `prop:2.5` [PROPOSED; frozen] — contract `paper.prop_2_5@1`
-* `aux:circleAvgVersion` [PROPOSED; frozen] — contract `paper.exists_circleAvgVersion@1`
-* `aux:nonvacuity` [PROPOSED; frozen] — contract `paper.hypotheses_satisfiable@1`
+* `thm:1.3` [REVIEWED; frozen] — contract `paper.thm_1_3@1`
+* `thm:1.4.det` [REVIEWED; frozen] — contract `paper.thm_1_4_det@1`
+* `thm:1.4.indep` [REVIEWED; frozen] — contract `paper.thm_1_4_indep@1`
+* `thm:1.5.det` [REVIEWED; frozen] — contract `paper.thm_1_5_det@1`
+* `thm:1.5.indep` [REVIEWED; frozen] — contract `paper.thm_1_5_indep@1`
+* `cor:1.6.det` [REVIEWED; frozen] — contract `paper.cor_1_6_det@1`
+* `cor:1.6.indep` [REVIEWED; frozen] — contract `paper.cor_1_6_indep@1`
+* `cor:1.7` [REVIEWED; frozen] — contract `paper.cor_1_7@1`
+* `thm:1.8.quantum` [REVIEWED; frozen] — contract `paper.thm_1_8_quantum@1`
+* `thm:1.8.euclid` [REVIEWED; frozen] — contract `paper.thm_1_8_euclid@1`
+* `rem:1.9` [REVIEWED; frozen] — contract `paper.remark_1_9@1`
+* `cor:1.10.rectifiable` [REVIEWED; frozen] — contract `paper.cor_1_10_rectifiable@1`
+* `cor:1.10.geodesic` [REVIEWED; frozen] — contract `paper.cor_1_10_geodesic@1`
+* `cor:1.10.sqrt83` [REVIEWED; frozen] — contract `paper.cor_1_10_sqrt83_of_dGamma@1`
+* `cor:1.11` [REVIEWED; frozen] — contract `paper.cor_1_11_of_dGamma@1`
+* `prop:2.5` [REVIEWED; frozen] — contract `paper.prop_2_5@1`
+* `aux:circleAvgVersion` [REVIEWED; frozen] — contract `paper.exists_circleAvgVersion@1`
+* `aux:nonvacuity` [REVIEWED; frozen] — contract `paper.hypotheses_satisfiable@1`
 
 ### Topology review queue
 
-* `asm:setting` [PROPOSED] — Standing setting: gamma-LQG metric D and field h (whole plane GFF plus a continuous function)
-* `aux:ballcontent` [PROPOSED] — Ball-content dimension of (1.8) equals Mathlib/Hausdorff-measure dimension dimH
-* `aux:circleAvgVersion` [PROPOSED] — Existence of a circle-average version for a whole-plane GFF plus a continuous function
-* `aux:circleAvgVersion#add-continuous` [PROPOSED] — Circle-average version for GFF plus continuous function: add the circle average of f to the GFF version
-* `aux:dimQ-finite` [PROPOSED] — A.s. the quantum dimension of every subset of C is finite
-* `aux:nonvacuity` [PROPOSED] — Non-vacuity: hypotheses of the anchors are jointly satisfiable for every gamma in (0,2)
-* `aux:version-unique` [PROPOSED] — Two circle-average versions agree a.s. everywhere (modification uniqueness)
-* `cor:1.10#apply-1.15` [PROPOSED] — Apply (1.15) to the path image: 1<2/(xi*Q), so dim^0 <= h(1)=xi*(Q-xi+sqrt(xi^2-2Q*xi+4))
-* `cor:1.10#geodesic-rectifiable` [PROPOSED] — A D_h-geodesic is D_h-rectifiable (finite length D_h(eta(a),eta(b)))
-* `cor:1.10#image-borel` [PROPOSED] — The image of a D_h-continuous curve on [a,b] is compact, hence Borel, in the Euclidean topology
-* `cor:1.10#rect-dim` [PROPOSED] — A D_h-rectifiable curve has D_h-Hausdorff dimension at most 1 (the paper says 'is 1')
-* `cor:1.10#sqrt83-arith` [PROPOSED] — Evaluate h(1) at gamma=sqrt(8/3): (4+sqrt15)/6 (about 1.31216)
-* `cor:1.10.geodesic` [PROPOSED] — Corollary 1.10 for D_h-geodesics
-* `cor:1.10.rectifiable` [PROPOSED] — Corollary 1.10: a.s. every D_h-rectifiable path has Euclidean Hausdorff dimension at most xi*(Q-xi+sqrt(xi^2-2Q*xi+4))
-* `cor:1.10.sqrt83` [PROPOSED] — Corollary 1.10 at gamma=sqrt(8/3): dimension at most (4+sqrt15)/6 (conditional on d=4, R3)
-* `cor:1.11` [PROPOSED] — Corollary 1.11: Euclidean dimension of boundaries of complementary components of the sqrt(8/3)-LQG metric ball is at most (3+2*sqrt2)/3 (conditional, R3 and R7)
-* `cor:1.11#apply-1.15` [PROPOSED] — Apply (1.15) to the boundary component with dim^gamma<=2: 2<2/(xi*Q)=12/5, so dim^0 <= h(2)
-* `cor:1.11#arith` [PROPOSED] — Evaluate h(2) at gamma=sqrt(8/3): (3+2*sqrt2)/3 (about 1.9428)
-* `cor:1.11#boundary-borel` [PROPOSED] — The frontier of a complementary component of the closed ball is closed, hence Borel
-* `cor:1.6#alpha-star` [PROPOSED] — Choice alpha*=Q-sqrt(Q^2-2 dim^0 X) lies in [0,gamma], is in [-2,2], and makes the max in (1.12) inactive
-* `cor:1.6#indep-reduce` [PROPOSED] — R2 reduction for Corollary 1.6
-* `cor:1.6#select-root` [PROPOSED] — Select the smaller root: the KPZ equation (1.9) has two roots in s and a.s. dim^gamma_H X<=d_gamma excludes the larger
-* `cor:1.6.det` [PROPOSED] — Corollary 1.6: dim^gamma X = dim^gamma(X cap T^alpha) for alpha=Q-sqrt(Q^2-2 dim^0 X), deterministic Borel set
-* `cor:1.6.indep` [PROPOSED] — Corollary 1.6, random Borel set independent from h (R2 product form)
-* `cor:1.7` [PROPOSED] — Corollary 1.7: a.s. dim^gamma_H(C)=dim^gamma_H(T_h^gamma)=d_gamma
-* `cor:1.7#apply-1.6` [PROPOSED] — Apply Cor 1.6 with X=C: dim^0 C=2, alpha*=gamma, so dim^gamma C = dim^gamma(C cap T^gamma)
-* `cor:1.7#value-d` [PROPOSED] — Evaluate (1.12) at X=C, alpha=gamma: dim^gamma T^gamma=(2-gamma^2/2)/(xi(Q-gamma))=gamma/xi=d_gamma
-* `def:1.1` [PROPOSED] — Definition 1.1: D-length of a curve, length space, internal metric, continuous metric
-* `def:Dn` [PROPOSED] — Dyadic squares D_n of side 2^{-n} in [0,1]^2
-* `def:Rm` [PROPOSED] — Random dyadic collection R_m (4.15)
-* `def:Rm#covering` [PROPOSED] — Covering of [0,1]^2 by R_m (the 'tiling' claim)
-* `def:dimQ` [PROPOSED] — Quantum dimension dim^gamma_H X of a set X as Hausdorff dimension of (X,D_h)
-* `def:thickPts` [PROPOSED] — alpha-thick points of the field via a circle-average version
-* `dfg19:thm1.7.holder` [PROPOSED] — DFG+19 Theorem 1.7 (positive Holder halves): D_h is locally bi-Holder with respect to the Euclidean metric with exponents chi<xi(Q-2) and 1/chi' with chi'>xi(Q+2)
-* `dfg19:thm1.7.holder#apply-prop3.18` [PROPOSED] — Apply [DFG+19, Prop 3.18] with bold-r = 1, c_1 = 1, h_1(0) = 0: failure probability <= C eps^p for eps < eps_0
-* `dfg19:thm1.7.holder#borel-cantelli` [PROPOSED] — Borel-Cantelli on eps_n = eps_0 2^-n (events monotone in eps): almost surely good_eps holds for some eps>0
-* `dfg19:thm1.7.holder#countable-intersection` [PROPOSED] — Countable intersection over compacts K_j = closed ball radius j, and rational chi, chi' (monotone in the exponents)
-* `dfg19:thm1.7.holder#global-const` [PROPOSED] — Global Holder constant form: D_h(u,v) <= C_j abs(u-v)^chi on K_j (use boundedness of D_h on K_j x K_j when abs(u-v) > eps)
-* `dfg19:thm1.7.holder#metric-to-euclid` [PROPOSED] — D_h-close implies Euclidean-close: D_h(u,v)<delta_j implies abs(u-v)<=eps_j, and then abs(u-v) <= D_h(u,v)^(1/chi'); radius form r_i < tilde r_i^chi'' with chi'' < 1/(xi(Q+2))
-* `dfg19:thm1.7.holder#reduce-normalized` [PROPOSED] — Reduction from h = GFF + continuous f (and arbitrary additive constant) to the whole-plane GFF normalised by h_1(0)=0, via D_{h+f}=e^{xi f} D_h
-* `eq:1.15#h-monotone` [PROPOSED] — The bound function h(s)=xi*s*(Q-xi*s+sqrt(4-2Q*xi*s+xi^2*s^2)) of (1.15) is increasing on [0,2/(xi*Q))
-* `eq:1.5` [PROPOSED] — Parameters Q_gamma, xi_gamma and the exponent d_gamma
-* `eq:1.8` [PROPOSED] — Hausdorff content (1.8) and Hausdorff dimension of a metric space
-* `eq:2.1` [PROPOSED] — The sets X^{alpha,zeta} of points with uniformly alpha-like circle averages
-* `eq:2.3` [PROPOSED] — The constants m_{alpha,zeta} and M_{alpha,zeta}
-* `ext:base-circleavg-version` [PROPOSED] — Jointly continuous circle-average version of a whole-plane GFF (base library, Kolmogorov-Centsov)
-* `ext:base-gff-existence` [PROPOSED] — Existence of a whole-plane GFF on a probability space (base library)
-* `ext:base-zero-one-ratshift` [PROPOSED] — Cameron-Martin zero-one law for centred Gaussian processes under rational shifts (base)
-* `ext:dfg19-lem3.19` [PROPOSED] — DFG+19 Lemma 3.19: diameter of small balls and squares
-* `ext:dfg19-lem3.21` [PROPOSED] — DFG+19 Lemma 3.21: distance across annuli
-* `ext:dfg19-prop3.1` [PROPOSED] — [DFG+19, Proposition 3.1]: lower tail for D_h-distance between two continua (base LQGMetric)
-* `ext:dfg19-prop3.18` [PROPOSED] — [DFG+19, Prop 3.18]: uniform bi-Holder estimate for D_h with polynomially high probability
-* `ext:dfg19-prop3.9` [PROPOSED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
-* `ext:dfg19-thm1.5` [PROPOSED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
-* `ext:dg18-dgamma` [PROPOSED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
-* `ext:ds11-circleavg-bm` [PROPOSED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
-* `ext:ds11-circleavg-cov` [PROPOSED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
-* `ext:ds11-circleavg-indep` [PROPOSED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
-* `ext:ds11-wpgff-affine-invariance` [PROPOSED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
-* `ext:dzz18-dgamma` [PROPOSED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
-* `ext:gm19c-thm1.2` [PROPOSED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
-* `ext:ig1-prop3.2` [PROPOSED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
-* `ext:ms17-prop2.8` [PROPOSED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-* `ext:standard-bm-tube` [PROPOSED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
-* `ext:standard-borel-cantelli` [PROPOSED] — Borel-Cantelli lemma
-* `ext:standard-frostman-borel` [PROPOSED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
-* `ext:standard-gaussian-mgf` [PROPOSED] — Gaussian moment generating function
-* `ext:standard-gaussian-moments` [PROPOSED] — Absolute moments of a centred Gaussian: E abs(N(0,s^2))^alpha = c_alpha s^alpha
-* `ext:standard-gaussian-tail` [PROPOSED] — Standard Gaussian tail bound
-* `ext:standard-girsanov-cm` [PROPOSED] — Girsanov / Cameron-Martin theorem for Brownian motion with drift
-* `ext:standard-hausdorff-measure` [PROPOSED] — Hausdorff measure and dimension basics (monotonicity, countable stability, dimension via measure)
-* `ext:standard-hewitt-savage` [PROPOSED] — Hewitt-Savage zero-one law
-* `ext:standard-holder-dim` [PROPOSED] — Hoelder/Lipschitz maps and Hausdorff dimension
-* `ext:standard-holder-inequality` [PROPOSED] — Hölder inequality
-* `ext:standard-kolmogorov-centsov` [PROPOSED] — Kolmogorov-Centsov continuity/chaining theorem
-* `ext:standard-mass-distribution` [PROPOSED] — Mass distribution principle
-* `ext:standard-paley-zygmund` [PROPOSED] — Paley-Zygmund inequality
-* `ext:standard-prokhorov` [PROPOSED] — Prokhorov theorem and Portmanteau theorem (tightness, weak compactness, lower semicontinuity)
-* `ghm15:def-perfect` [PROPOSED] — Perfect points: scales eps_n=1/n!, events E_{z,j}, F_{z,j}, E^n(z), squares S_n(z), sets D_n, D_n^*, and P^alpha(h,A)
-* `ghm15:lem3.13` [PROPOSED] — GHM Lemma 3.13: continuity modulus of the circle-average process
-* `ghm15:lem3.13#abscont-transfer` [PROPOSED] — Transfer from the zero-boundary GFF on B_rho(0) to the whole-plane GFF by mutual absolute continuity of the laws restricted to B_R(0)
-* `ghm15:lem3.13#exponent-matching` [PROPOSED] — From the Holder form of HMP (gamma, eps, zeta) to the GHM form C abs(Delta)^((1-r)/2)/eps^(1/2), and probability tending to 1 as C -> infinity
-* `ghm15:lem3.13#incr-moment` [PROPOSED] — Gaussian alpha-th moments of increments: E abs(h_r(z)-h_s(w))^alpha <= C (abs(Delta)/(r wedge s))^(alpha/2)
-* `ghm15:lem3.13#incr-var` [PROPOSED] — Whole-plane increment variance bound: Var(h_r(z)-h_s(w)) <= 2(abs(r-s)+abs(z-w))/min(r,s)
-* `ghm15:lem3.13#route-direct` [PROPOSED] — Lemma 3.13 for the whole-plane field directly, by modified Kolmogorov-Centsov on B_R x (0,1] with the whole-plane increment moments (no absolute continuity)
-* `ghm15:lem3.13#route-paper` [PROPOSED] — Lemma 3.13 via HMP Prop 2.1 (zero-boundary) plus absolute continuity (the paper route)
-* `ghm15:lem3.14` [PROPOSED] — GHM Lemma 3.14: shifted-centre tail for the circle average at nearby points
-* `ghm15:lem3.14#same-centre-bm` [PROPOSED] — At a fixed centre w, t -> h_{e^-t eps^(1-r)}(w) - h_{eps^(1-r)}(w) is standard BM, so abs(h_eps(w)-h_{eps^(1-r)}(w)) >= a log(1/eps) - C has probability << eps^(a^2/(2r))
-* `ghm15:lem3.14#shift-continuity` [PROPOSED] — On C~(C): abs(h_{eps^(1-r)}(z)-h_{eps^(1-r)}(w)) << 1 when abs(z-w)<=c eps
-* `ghm15:lem3.15` [PROPOSED] — GHM Lemma 3.15: spread of circle averages across nearby centres and scales delta, delta^(1-r)
-* `ghm15:lem3.15#interpolate` [PROPOSED] — Interpolation from the discrete scales zeta_n to all delta in (0,eps], with zeta_n = n^-q, q in (1,(1-r)/r), and union over n >= n_eps
-* `ghm15:lem3.15#net` [PROPOSED] — Finite net S_delta in B_R(0) of mesh delta^(1/(1-r)) with O(delta^(-2/(1-r))) points and replacement of arbitrary points by net points on C~(C)
-* `ghm15:lem3.15#pairfree-first-term` [PROPOSED] — Same-scale term: P(abs(h_delta(w)-h_delta(z)) >= (3/2) sqrt(10 r) log delta^-1 ... ) is superpolynomially small (variance <= 8)
-* `ghm15:lem3.15#pairfree-second-term` [PROPOSED] — Same-centre term: P(abs(h_delta(z)-h_{delta^(1-r)}(z)) >= a log delta^-1) << delta^(a^2/(2r)) with a = 3 sqrt(10 r), exponent 45 > 2/(1-r)
-* `ghm15:lem3.15#pairfree-split` [PROPOSED] — Pair-free triangle split: abs(h_delta(w)-h_{delta^(1-r)}(z)) <= abs(h_delta(w)-h_delta(z)) + abs(h_delta(z)-h_{delta^(1-r)}(z))
-* `ghm15:lem3.15#pairfree-union` [PROPOSED] — Pair-free union bound over the net S_delta (size delta^(-2/(1-r))) and net pairs: failure << delta; margin 45 vs 2/(1-r) <= 4
-* `ghm15:lem3.15#paper-union` [PROPOSED] — Union bound over pairs (z,w) in S_delta^2 with abs(z-w)<=6 delta, failure delta^5 each, total << delta (literal count)
-* `ghm15:lem3.15#route-pairfree` [PROPOSED] — Lemma 3.15 by the pair-free triangle split (adopted re-route, AUTO-16)
-* `ghm15:lem3.15#route-paper` [PROPOSED] — Lemma 3.15 by the literal union bound over net pairs (the paper route)
-* `ghm15:lem4.2` [PROPOSED] — GHM Lemma 4.2: zero-one law for the dimension of T^alpha cap A
-* `ghm15:lem4.2#cm-saturation` [PROPOSED] — Saturation: G* = union over rational combinations s of (G+s) is measurable, exactly invariant, P(G*)>=P(G)>0, hence P(G*)=1; and G* is contained in {dim >= b} up to a null set
-* `ghm15:lem4.2#cm-shift` [PROPOSED] — Shift invariance: for f in the Cameron-Martin directions (continuous), T^alpha(h+f) = T^alpha(h) because circleAverage(f; z, eps) -> f(z)
-* `ghm15:lem4.2#route-cm` [PROPOSED] — Zero-one law by the Cameron-Martin 0-1 law with shift saturation (adopted, AUTO-18)
-* `ghm15:lem4.2#route-paper` [PROPOSED] — Zero-one law by Hewitt-Savage on an orthonormal-basis expansion (the paper route)
-* `ghm15:lem4.5` [PROPOSED] — GHM Lemma 4.5 (= HMP one-point estimate): P(E^n(z)) >= eps_n^(alpha^2/2+o_n(1)) uniformly in z
-* `ghm15:lem4.5#cone-event` [PROPOSED] — Cone event: P(F_{z,n+1}) >= c > 0, with c uniform in n and z (BM stays in abs(B_t) <= t+1 for all t>=0)
-* `ghm15:lem4.5#product` [PROPOSED] — Independent-increments product: P(E^n(z)) = P(F_{n+1}) prod_{j<=n} P(E_{z,j}) >= eps_n^(alpha^2/2+o_n(1)), uniformly in z
-* `ghm15:lem4.6` [PROPOSED] — GHM Lemma 4.6 (= HMP Lemma 3.3): two-point estimate for perfect events
-* `ghm15:lem4.6#distance-form` [PROPOSED] — Distance form of the two-point estimate: ratio <= abs(z-w)^(-alpha^2/2+o(1)) with o(1) depending only on abs(z-w) (l determined by abs(z-w)_inf)
-* `ghm15:thm4.1.lower` [PROPOSED] — GHM Theorem 4.1, lower bound (PDF (1.11)): dim_H(X cap T^alpha) >= max(dim_H X - alpha^2/2, 0), for alpha in [-2,2], whole plane (AUTO-17)
-* `ghm15:thm4.1.lower#conclude` [PROPOSED] — Closure over rationals: for all rational d<dim A and b<d-alpha^2/2 the a.s. events intersect to give dim(T^alpha cap A) >= max(dim A - alpha^2/2, 0)
-* `ghm15:thm4.1.lower#energy-dim` [PROPOSED] — Energy method: nu(P^alpha)>0 and I_b(nu)<infinity imply dim_H P^alpha >= b ([Peres-Moerters Thm 4.27])
-* `ghm15:thm4.1.lower#frostman-energy` [PROPOSED] — Frostman measure on K' with mu(B(x,r)) <= C r^d, finite energy I_{d'}(mu) for d'<d, and the two-term splitting inequality (a+b<=d)
-* `ghm15:thm4.1.lower#moments` [PROPOSED] — Moments of nu_n: E nu_n(A)=1 (half-open squares), E nu_n(A)^2 <= K, E I_b(nu_n) <= K for b<d'-alpha^2/2
-* `ghm15:thm4.1.lower#positive-prob` [PROPOSED] — Positive probability of the lower bound: P(dim_H(T^alpha cap K') >= b) > 0
-* `ghm15:thm4.1.lower#reduce` [PROPOSED] — Reductions of the lower bound: compact K in A with H^d(K)>0 for rational d<dim A, dyadic square piece translated to [0,1]^2, sign flip for alpha<0, alpha=0 branch
-* `ghm15:version-unique` [PROPOSED] — Two jointly continuous versions of the circle-average process agree almost surely everywhere (uniqueness of the continuous modification)
-* `hmp10:lem3.2` [PROPOSED] — HMP Lemma 3.2: perfect thick points are thick points, pathwise (P(a) subset of thick set)
-* `hmp10:lem3.3` [PROPOSED] — HMP Lemma 3.3: two-point estimate for n-perfect events
-* `hmp10:lem3.3#annulus-indep` [PROPOSED] — Independence of Brownian increments over separated annuli (Markov property / covariance zero across separated annuli), joint for countable families
-* `hmp10:lem3.4` [PROPOSED] — HMP Lemma 3.4: weak-limit argument: positive probability of a finite-energy measure supported on the perfect points (the usual argument)
-* `hmp10:lemA.3` [PROPOSED] — HMP Lemma A.3: BM stays in a tube around a drifted line with probability >= C exp((mu sqrt T - mu^2 T)/2)
-* `hmp10:lemA.3#girsanov` [PROPOSED] — Girsanov tilt: P(E_T^mu) = E[exp(mu B(T) - mu^2 T/2) 1_{E_T^0}] >= exp((mu sqrt T - mu^2 T)/2) P(E_T^0, B(T) >= sqrt T/2)
-* `hmp10:lemA.3#tube-constant` [PROPOSED] — Scaling: P(E_T^0, B(T)>=sqrt T/2) = P(max_{[0,1]} abs(B)<=1, B(1)>=1/2) =: C > 0 independent of T
-* `hmp10:lemA.4` [PROPOSED] — HMP Lemma A.4: modified Kolmogorov-Centsov with logarithmic loss and scale-dependent Holder constant
-* `hmp10:lemA.4#chaining` [PROPOSED] — Dyadic chaining in the modified Kolmogorov-Centsov lemma (sup over R_n^T, K_i moment bound)
-* `hmp10:prop2.1` [PROPOSED] — HMP Prop 2.1: Holder modulus of the circle-average process with logarithmic loss (zero-boundary GFF)
-* `hmp10:prop2.1#moment-bound` [PROPOSED] — Moment bound for increments of the zero-boundary circle average: E abs(F(z,r)-F(w,s))^alpha <= C (abs(Delta)/(r wedge s))^(alpha/2)
-* `lem:2.1` [PROPOSED] — Lemma 2.1: existence of X^{alpha,zeta} with dimensions close to those of X cap T^alpha
-* `lem:2.1#countable-stability` [PROPOSED] — Countable stability of both dimensions applied to the union (2.2)
-* `lem:2.1#thick-cover` [PROPOSED] — Inclusion (2.2): X cap T^alpha is covered by the increasing union of X_n (eps-bar = 1/n)
-* `lem:2.2` [PROPOSED] — Lemma 2.2: circle averages near X^{alpha,zeta} lie in [m,M] log(1/r)
-* `lem:2.2#apply-lem2.3` [PROPOSED] — Application of Lemma 2.3 to B_1(X) with rho = zeta^2 giving (2.5)
-* `lem:2.2#combine` [PROPOSED] — Choice delta < delta_1^{1/(1-zeta^2)} and delta_2 and combination of (2.4), (2.5)
-* `lem:2.3` [PROPOSED] — Lemma 2.3: continuity of circle averages across nearby centres and scales ([GHM15, Lemma 3.15])
-* `lem:2.3#as-from-prob` [PROPOSED] — From probability tending to 1 (fixed rho, ball radius R) to almost sure existence of delta
-* `lem:2.4` [PROPOSED] — Lemma 2.4: moment estimate for the internal diameter, centred at any z
-* `lem:2.4#general-centre` [PROPOSED] — Transfer from centre 0 to general z by translation invariance and Axiom IV
-* `lem:2.4#instantiate` [PROPOSED] — Apply DFG+19 Prop 3.9 at z = 0 with c_r = r^{xi Q}
-* `lem:2.6` [PROPOSED] — Lemma 2.6: uniform lower bound for the D_h-distance between concentric circles
-* `lem:2.6#circleavg-continuity` [PROPOSED] — Circle-average continuity (2.21) from GHM15 Lemma 3.13 and HMP10 Proposition 2.1
-* `lem:2.6#conclude` [PROPOSED] — Combining (2.20) at z' with (2.22) to get (2.17)
-* `lem:2.6#lattice-union-bound` [PROPOSED] — Union bound over the lattice (r^2 Z^2 and n^{-2} Z^2) and over n >= 1/(2 eps): (2.19), (2.20)
-* `lem:2.6#select-lattice-annulus` [PROPOSED] — Choice of n and lattice point z', annulus inclusion, comparison (2.22)
-* `lem:2.7` [PROPOSED] — Lemma 2.7: superpolynomially likely lower bound for the distance between concentric annuli boundaries
-* `lem:2.7#general-centre` [PROPOSED] — Transfer to every centre z by translation invariance and Axiom IV (rate uniform in z)
-* `lem:2.7#instantiate` [PROPOSED] — Apply DFG+19 Prop 3.1 at z = 0 with c_r = r^{xi Q}, A = r^{-zeta}, K1, K2
-* `lem:3.1` [PROPOSED] — Moment bound for the quantum diameter of a Euclidean ball
-* `lem:3.1#holder` [PROPOSED] — Hölder step (3.4) removing e^{-xi h_1(z)}
-* `lem:3.1#independence` [PROPOSED] — Independence of h_1(z)-h_{2r}(z) and the rescaled internal metric
-* `lem:3.1#moment-scaled` [PROPOSED] — Moment bound (3.3) with the factor e^{-xi h_1(z)}
-* `lem:3.1#q-to-one` [PROPOSED] — Sending q -> 1 slowly with r -> 0
-* `lem:3.1#variance-bound` [PROPOSED] — Variance of h_1(z) bounded uniformly on compact K
-* `lem:4.1` [PROPOSED] — Lemma 4.1: number of dyadic squares with large quantum diameter
-* `lem:4.1#empty` [PROPOSED] — Empty-set case of Lemma 4.1 for s < ξ(Q-2)
-* `lem:4.1#markov-count` [PROPOSED] — Counting bound (4.1) by Markov's inequality
-* `lem:4.1#per-square` [PROPOSED] — Per-square probability bound (4.2) from DFG+19 Lemma 3.19
-* `lem:4.2` [PROPOSED] — Lemma 4.2: sets of small D_h-diameter meeting S in R_m lie in B_{4|S|}(S)
-* `lem:4.2#boundary-distance` [PROPOSED] — D_h(S', C \ B_{|S'|}(S')) = D_h(S', ∂B_{|S'|}(S'))
-* `lem:4.3` [PROPOSED] — Lemma 4.3: number of large squares of R_m
-* `lem:4.3#direct-combine` [PROPOSED] — Prop 3.1 at every centre combined with the Gaussian tail: P[S in R_m] <= 2^{-g(n)+o(m)}
-* `lem:4.3#direct-gaussian-tail` [PROPOSED] — Gaussian tail for h_{2^{-n}}(z) - h_1(0) uniformly in z in [0,1]^2
-* `lem:4.3#direct-geometry` [PROPOSED] — Geometry: D_h(S,∂B_{|S|}(S)) >= D_h(closedBall(z,3|S|/4), sphere(z,3|S|/2); ball(z,2|S|))
-* `lem:4.3#empty` [PROPOSED] — Empty-set case of Lemma 4.3 for t < ξ^{-1}(Q+2)^{-1}
-* `lem:4.3#markov-count` [PROPOSED] — Markov step (4.18) -> (4.16)
-* `lem:4.3#paper-apply-lem3.21` [PROPOSED] — Application of DFG+19 Lemma 3.21 at scale n=floor(tm), s=1/t
-* `lem:4.3#paper-axiomIV-extension` [PROPOSED] — Extension of (4.17) to all n <= tm by Axiom IV
-* `lem:4.3#prob-all-scales` [PROPOSED] — Probability bound (4.17) for all scales n <= tm
-* `lem:4.3#route-direct` [PROPOSED] — Direct route (AUTO-12): Prop 3.1 at every centre, geometry, Gaussian tail
-* `lem:4.3#route-paper` [PROPOSED] — Paper's route: DFG+19 Lemma 3.21 plus Axiom IV extension
-* `lem:4.3#sum-scales` [PROPOSED] — Summation over scales and squares: expectation bound (4.18)
-* `par:gamma-facts` [PROPOSED] — Parameter facts: Q>2, 0<xi<1, xi*Q<2, xi*(Q-2)>0, Q^2-4>=0
-* `par:sqrt83-values` [PROPOSED] — Parameter values at gamma=sqrt(8/3) with d=4: xi=1/sqrt6, Q=5/sqrt6, xi*Q=5/6
-* `prop:2.5` [PROPOSED] — Proposition 2.5: pathwise lower bound for quantum dimension of thick points
-* `prop:2.5#apply-lem2.2` [PROPOSED] — Application of Lemma 2.2 centred at z_i with Euclidean radius r_i, giving (2.28)
-* `prop:2.5#apply-lem2.6` [PROPOSED] — Application of Lemma 2.6 at centres z_i, radii r_i, combined with (2.27)
-* `prop:2.5#claim-2.23` [PROPOSED] — Claim (2.23): (xi(Q-m) + zeta) l >= dim^0_H X^{alpha,zeta} for every l above dim^gamma X^{alpha,zeta}
-* `prop:2.5#exponent-chain` [PROPOSED] — Exponent chain giving (2.26): sum of r_i^{(xi(Q-m)+zeta)l} < eps
-* `prop:2.5#holder-step` [PROPOSED] — Euclidean radii controlled by D_h radii through local Holder continuity of the identity map
-* `prop:2.5#limits` [PROPOSED] — Limits l to dim^gamma, zeta to 0 and application to X cap T^alpha
-* `prop:2.5#quantum-cover` [PROPOSED] — Cover of X^{alpha,zeta} by D_h balls, Euclidean radii r_i (2.25) and the bound (2.27)
-* `prop:2.5#reduce-bounded` [PROPOSED] — Reduction of Prop 2.5 to whole-plane GFF and X inside a deterministic bounded open set
-* `red:normalize` [PROPOSED] — Reduction to bounded deterministic X and whole-plane GFF normalized so that h_1(0) = 0
-* `rem:1.9` [PROPOSED] — Remark 1.9 (1.16): a.s. dim^0 X/(xi(Q+2)) <= dim^gamma X <= dim^0 X/(xi(Q-2)) for every Borel X
-* `rem:1.9#exponents-countable` [PROPOSED] — Hoelder exponents: take rational exponents so that local Hoelder continuity holds simultaneously a.s.
-* `rem:1.9#lower` [PROPOSED] — Lower bound in (1.16): the inverse map is locally Hoelder with exponent <1/(xi(Q+2)); apply to image set
-* `rem:1.9#upper` [PROPOSED] — Upper bound in (1.16): Hoelder image bound for the identity (C,Euclid)->(C,D_h), then exponent to xi(Q-2)
-* `thm:1.3` [PROPOSED] — Theorem 1.3: existence and uniqueness of the gamma-LQG metric (whole plane, re-export)
-* `thm:1.3#reexport` [PROPOSED] — Bridge from the cited GM19c statement to the frozen Thm 1.3 (R6 deviations)
-* `thm:1.4#indep-reduce` [PROPOSED] — R2 reduction: random independent X handled by applying the deterministic case for every omega-prime
-* `thm:1.4#lower-conclude` [PROPOSED] — Countable intersection over ell and the infimum: dim0 X >= F(dimγ X)
-* `thm:1.4#lower-content-to-dim` [PROPOSED] — From small covering sums to dimγ X <= ell
-* `thm:1.4#lower-cover` [PROPOSED] — Euclidean ball cover of X with small sum of r_i^x
-* `thm:1.4#lower-dgamma-bound` [PROPOSED] — A-priori bound dimγ X <= d_γ for bounded X
-* `thm:1.4#lower-expectation` [PROPOSED] — Expectation bound for the sum of ell-th powers of quantum diameters
-* `thm:1.4#lower-markov-bc` [PROPOSED] — Markov inequality and Borel-Cantelli over eps = 2^{-n}
-* `thm:1.4#lower-reduction` [PROPOSED] — Reduction of the lower bound for dim0 X to a.s. statements for each ell
-* `thm:1.4#proof` [PROPOSED] — Assembly of the proof of Theorem 1.4 (Section 3)
-* `thm:1.4#proof-lower` [PROPOSED] — Proof of Theorem 1.4, lower bound for dim0 X
-* `thm:1.4#proof-upper` [PROPOSED] — Proof of Theorem 1.4, upper bound for dim0 X
-* `thm:1.4#upper-invert` [PROPOSED] — Inversion of (3.1): upper bound dim0 X <= xi Q s - xi^2 s^2/2
-* `thm:1.4#upper-optimal-alpha` [PROPOSED] — Theorem 1.5 lower bound applied at the maximizing alpha*
-* `thm:1.4.det` [PROPOSED] — Theorem 1.4 (KPZ formula for the quantum dimension), deterministic Borel set
-* `thm:1.4.indep` [PROPOSED] — Theorem 1.4, random Borel set independent from h (R2 product form)
-* `thm:1.5#indep-reduce` [PROPOSED] — R2 reduction for Theorem 1.5: deterministic case for every omega-prime
-* `thm:1.5#proof` [PROPOSED] — Assembly of the proof of Theorem 1.5 (Section 2): upper and lower bounds
-* `thm:1.5#proof-lower` [PROPOSED] — Proof of Theorem 1.5, lower bound: Prop 2.5 plus the Euclidean thick-point dimension (1.11)
-* `thm:1.5#proof-upper` [PROPOSED] — Proof of Theorem 1.5, upper bound for the quantum dimension of X cap T^alpha
-* `thm:1.5#upper-cover-to-dim` [PROPOSED] — Claim (2.8) from (2.10) via Borel-Cantelli with eps = 2^{-k}
-* `thm:1.5#upper-euclid-cover` [PROPOSED] — Deterministic Euclidean covers (2.9) and the index set I^{alpha,zeta}
-* `thm:1.5#upper-exponent` [PROPOSED] — Combination of (2.13)-(2.15): the summand is below r_i^x and the sum is at most 2 eps
-* `thm:1.5#upper-first-moment` [PROPOSED] — First expectation (2.13) from Lemma 2.4
-* `thm:1.5#upper-independence` [PROPOSED] — Factorization (2.12): independence of h_{2r_i}(z_i) from the internal metric
-* `thm:1.5#upper-limit` [PROPOSED] — Limits l decreasing to the (2.7) bound and zeta to 0
-* `thm:1.5#upper-markov` [PROPOSED] — Markov inequality (2.11) on the truncated sum after discarding the bad event
-* `thm:1.5#upper-params` [PROPOSED] — Parameter choice: zeta small, l and x in (2.7)
-* `thm:1.5#upper-second-moment` [PROPOSED] — Second expectation (2.14) and Gaussian tail (2.15)
-* `thm:1.5#upper-tail-2.10` [PROPOSED] — Claim (2.10): P(sum over I^{alpha,zeta} of (sup D_h)^l > eps) < 2 eps
-* `thm:1.5.det` [PROPOSED] — Theorem 1.5 (quantum dimension of X intersect alpha-thick points), deterministic Borel set
-* `thm:1.5.indep` [PROPOSED] — Theorem 1.5, random Borel set independent from h (R2 product form)
-* `thm:1.8#bounds-monotone` [PROPOSED] — Monotonicity of the bounds in (1.14) and (1.15) (reduction input)
-* `thm:1.8#reduce-unit-square` [PROPOSED] — Reduction of Theorem 1.8 to U=C, normalized h, X in [0,1]^2
-* `thm:1.8.euclid` [PROPOSED] — Theorem 1.8 (1.15): worst-case upper bound for the Euclidean dimension
-* `thm:1.8.euclid#assign-squares` [PROPOSED] — Assigning squares S_A in R_{m_A} and Euclidean cover B_{4|S|}(S)
-* `thm:1.8.euclid#ball-cover` [PROPOSED] — Cover of X by D_h-balls with sum of diameters^ell <= 1 (4.23)
-* `thm:1.8.euclid#bc-closure` [PROPOSED] — Event (4.21) and Borel-Cantelli over m
-* `thm:1.8.euclid#class-sum` [PROPOSED] — Class-wise bound (4.26)-(4.27)
-* `thm:1.8.euclid#count-bound` [PROPOSED] — Count bound #(S ∩ R_m) <= 2^{ell(m+1)} (4.25)
-* `thm:1.8.euclid#cover-to-dimension` [PROPOSED] — From (4.24) to dim0 X <= x (Euclidean content)
-* `thm:1.8.euclid#dominant-term` [PROPOSED] — Dominant term and exponent (4.28)
-* `thm:1.8.euclid#limit-ell-x` [PROPOSED] — Limits ell -> dimγ X, x -> h(ell): (1.15) in the first branch
-* `thm:1.8.euclid#monotone` [PROPOSED] — Monotonicity of t -> 2t-(1-tξQ)^2/(2ξ^2 t)-xt on (0,1/(ξQ))
-* `thm:1.8.euclid#partition` [PROPOSED] — Parameter partition (4.19) and classes R_{m,k} (4.20)
-* `thm:1.8.euclid#proof` [PROPOSED] — Assembly of the proof of (1.15)
-* `thm:1.8.euclid#reduce-sum` [PROPOSED] — Reduction: WLOG dimγ X < 2/(ξQ), choice of ell and x (4.22)
-* `thm:1.8.euclid#sum-over-m` [PROPOSED] — Summation over m >= m_0: (4.29) and the claim (4.24)
-* `thm:1.8.euclid#worst-case` [PROPOSED] — Rearrangement: worst case is the largest side lengths
-* `thm:1.8.quantum` [PROPOSED] — Theorem 1.8 (1.14): worst-case upper bound for the quantum dimension
-* `thm:1.8.quantum#bc-closure` [PROPOSED] — Event (4.6) and Borel-Cantelli over n
-* `thm:1.8.quantum#choose-x-ell` [PROPOSED] — Choice of x and ell (4.7)
-* `thm:1.8.quantum#class-sum` [PROPOSED] — Class-wise bound (4.11)-(4.12) for the largest squares
-* `thm:1.8.quantum#count-bound` [PROPOSED] — Count bound #(S ∩ D_n) <= 2^{xn} (4.10)
-* `thm:1.8.quantum#cover-to-dimension` [PROPOSED] — From (4.9) to dimγ X <= ell (carrier change)
-* `thm:1.8.quantum#dgamma-branch` [PROPOSED] — Branch dim0 X >= 2-γ^2/2: the bound d_γ
-* `thm:1.8.quantum#dominant-term` [PROPOSED] — Dominant term and exponent (4.13)
-* `thm:1.8.quantum#dyadic-cover` [PROPOSED] — Dyadic cover S(n_0) with sum |S|^x <= 1 (4.8)
-* `thm:1.8.quantum#limit-x-ell` [PROPOSED] — Limits x -> dim0 X, ell -> bound: (1.14) in the first branch
-* `thm:1.8.quantum#partition` [PROPOSED] — Parameter partition (4.3) and classes D_{n,k} (4.4), (4.5)
-* `thm:1.8.quantum#proof` [PROPOSED] — Assembly of the proof of (1.14)
-* `thm:1.8.quantum#sum-over-n` [PROPOSED] — Summation over n >= n_0: (4.14) and the claim (4.9)
-* `thm:1.8.quantum#worst-case` [PROPOSED] — Rearrangement: worst case is the 2^{xn} squares of largest D_h-diameter
+* `ext:ds08-circleavg-cov-zero-boundary` [PROPOSED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
+* `ext:standard-bm-slln` [PROPOSED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
+* `hmp10:lemA.3#alpha-zero` [PROPOSED] — alpha = 0 tube bound: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c > 0 for T >= 1 (replaces Lemma A.3 when mu = 0)
 
 ### Dependency leaves in root closure
 
-* `asm:setting` [PROPOSED] — Standing setting: gamma-LQG metric D and field h (whole plane GFF plus a continuous function)
-* `def:1.1` [PROPOSED] — Definition 1.1: D-length of a curve, length space, internal metric, continuous metric
-* `def:Dn` [PROPOSED] — Dyadic squares D_n of side 2^{-n} in [0,1]^2
-* `eq:1.8` [PROPOSED] — Hausdorff content (1.8) and Hausdorff dimension of a metric space
-* `eq:2.3` [PROPOSED] — The constants m_{alpha,zeta} and M_{alpha,zeta}
-* `ext:base-circleavg-version` [PROPOSED] — Jointly continuous circle-average version of a whole-plane GFF (base library, Kolmogorov-Centsov)
-* `ext:base-gff-existence` [PROPOSED] — Existence of a whole-plane GFF on a probability space (base library)
-* `ext:base-zero-one-ratshift` [PROPOSED] — Cameron-Martin zero-one law for centred Gaussian processes under rational shifts (base)
-* `ext:dfg19-lem3.19` [PROPOSED] — DFG+19 Lemma 3.19: diameter of small balls and squares
-* `ext:dfg19-lem3.21` [PROPOSED] — DFG+19 Lemma 3.21: distance across annuli
-* `ext:dfg19-prop3.1` [PROPOSED] — [DFG+19, Proposition 3.1]: lower tail for D_h-distance between two continua (base LQGMetric)
-* `ext:dfg19-prop3.18` [PROPOSED] — [DFG+19, Prop 3.18]: uniform bi-Holder estimate for D_h with polynomially high probability
-* `ext:dfg19-prop3.9` [PROPOSED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
-* `ext:dfg19-thm1.5` [PROPOSED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
-* `ext:dg18-dgamma` [PROPOSED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
-* `ext:ds11-circleavg-bm` [PROPOSED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
-* `ext:ds11-circleavg-cov` [PROPOSED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
-* `ext:ds11-circleavg-indep` [PROPOSED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
-* `ext:ds11-wpgff-affine-invariance` [PROPOSED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
-* `ext:dzz18-dgamma` [PROPOSED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
-* `ext:gm19c-thm1.2` [PROPOSED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
-* `ext:ig1-prop3.2` [PROPOSED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
-* `ext:ms17-prop2.8` [PROPOSED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-* `ext:standard-bm-tube` [PROPOSED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
-* `ext:standard-borel-cantelli` [PROPOSED] — Borel-Cantelli lemma
-* `ext:standard-frostman-borel` [PROPOSED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
-* `ext:standard-gaussian-mgf` [PROPOSED] — Gaussian moment generating function
-* `ext:standard-gaussian-moments` [PROPOSED] — Absolute moments of a centred Gaussian: E abs(N(0,s^2))^alpha = c_alpha s^alpha
-* `ext:standard-gaussian-tail` [PROPOSED] — Standard Gaussian tail bound
-* `ext:standard-girsanov-cm` [PROPOSED] — Girsanov / Cameron-Martin theorem for Brownian motion with drift
-* `ext:standard-hausdorff-measure` [PROPOSED] — Hausdorff measure and dimension basics (monotonicity, countable stability, dimension via measure)
-* `ext:standard-hewitt-savage` [PROPOSED] — Hewitt-Savage zero-one law
-* `ext:standard-holder-dim` [PROPOSED] — Hoelder/Lipschitz maps and Hausdorff dimension
-* `ext:standard-holder-inequality` [PROPOSED] — Hölder inequality
-* `ext:standard-kolmogorov-centsov` [PROPOSED] — Kolmogorov-Centsov continuity/chaining theorem
-* `ext:standard-mass-distribution` [PROPOSED] — Mass distribution principle
-* `ext:standard-paley-zygmund` [PROPOSED] — Paley-Zygmund inequality
-* `ext:standard-prokhorov` [PROPOSED] — Prokhorov theorem and Portmanteau theorem (tightness, weak compactness, lower semicontinuity)
-* `ghm15:lem3.13#exponent-matching` [PROPOSED] — From the Holder form of HMP (gamma, eps, zeta) to the GHM form C abs(Delta)^((1-r)/2)/eps^(1/2), and probability tending to 1 as C -> infinity
-* `ghm15:lem3.15#pairfree-split` [PROPOSED] — Pair-free triangle split: abs(h_delta(w)-h_{delta^(1-r)}(z)) <= abs(h_delta(w)-h_delta(z)) + abs(h_delta(z)-h_{delta^(1-r)}(z))
+* `asm:setting` [REVIEWED] — Standing setting: gamma-LQG metric D and field h (whole plane GFF plus a continuous function)
+* `def:1.1` [REVIEWED] — Definition 1.1: D-length of a curve, length space, internal metric, continuous metric
+* `def:Dn` [REVIEWED] — Dyadic squares D_n of side 2^{-n} in [0,1]^2
+* `eq:1.8` [REVIEWED] — Hausdorff content (1.8) and Hausdorff dimension of a metric space
+* `eq:2.3` [REVIEWED] — The constants m_{alpha,zeta} and M_{alpha,zeta}
+* `ext:base-circleavg-version` [REVIEWED] — Jointly continuous circle-average version of a whole-plane GFF (base library, Kolmogorov-Centsov)
+* `ext:base-gff-existence` [REVIEWED] — Existence of a whole-plane GFF on a probability space (base library)
+* `ext:base-zero-one-ratshift` [REVIEWED] — Cameron-Martin zero-one law for centred Gaussian processes under rational shifts (base)
+* `ext:dfg19-lem3.19` [REVIEWED] — DFG+19 Lemma 3.19: diameter of small balls and squares
+* `ext:dfg19-lem3.21` [REVIEWED] — DFG+19 Lemma 3.21: distance across annuli
+* `ext:dfg19-prop3.1` [REVIEWED] — [DFG+19, Proposition 3.1]: lower tail for D_h-distance between two continua (base LQGMetric)
+* `ext:dfg19-prop3.18` [REVIEWED] — [DFG+19, Prop 3.18]: uniform bi-Holder estimate for D_h with polynomially high probability
+* `ext:dfg19-prop3.9` [REVIEWED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
+* `ext:dfg19-thm1.5` [REVIEWED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
+* `ext:dg18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
+* `ext:ds08-circleavg-cov-zero-boundary` [PROPOSED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
+* `ext:ds11-circleavg-bm` [REVIEWED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
+* `ext:ds11-circleavg-cov` [REVIEWED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
+* `ext:ds11-circleavg-indep` [REVIEWED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
+* `ext:ds11-wpgff-affine-invariance` [REVIEWED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
+* `ext:dzz18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
+* `ext:gm19c-thm1.2` [REVIEWED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
+* `ext:ig1-prop3.2` [REVIEWED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
+* `ext:ms17-prop2.8` [REVIEWED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
+* `ext:standard-bm-slln` [PROPOSED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
+* `ext:standard-bm-tube` [REVIEWED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
+* `ext:standard-borel-cantelli` [REVIEWED] — Borel-Cantelli lemma
+* `ext:standard-frostman-borel` [REVIEWED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
+* `ext:standard-gaussian-mgf` [REVIEWED] — Gaussian moment generating function
+* `ext:standard-gaussian-moments` [REVIEWED] — Absolute moments of a centred Gaussian: E abs(N(0,s^2))^alpha = c_alpha s^alpha
+* `ext:standard-gaussian-tail` [REVIEWED] — Standard Gaussian tail bound
+* `ext:standard-girsanov-cm` [REVIEWED] — Girsanov / Cameron-Martin theorem for Brownian motion with drift
+* `ext:standard-hausdorff-measure` [REVIEWED] — Hausdorff measure and dimension basics (monotonicity, countable stability, dimension via measure)
+* `ext:standard-hewitt-savage` [REVIEWED] — Hewitt-Savage zero-one law
+* `ext:standard-holder-dim` [REVIEWED] — Hoelder/Lipschitz maps and Hausdorff dimension
+* `ext:standard-holder-inequality` [REVIEWED] — Hölder inequality
+* `ext:standard-mass-distribution` [REVIEWED] — Mass distribution principle
+* `ext:standard-paley-zygmund` [REVIEWED] — Paley-Zygmund inequality
+* `ext:standard-prokhorov` [REVIEWED] — Prokhorov theorem and Portmanteau theorem (tightness, weak compactness, lower semicontinuity)
+* `ghm15:lem3.13#exponent-matching` [REVIEWED] — From the Holder form of HMP (gamma, eps, zeta) to the GHM form C abs(Delta)^((1-r)/2)/eps^(1/2), and probability tending to 1 as C -> infinity
+* `ghm15:lem3.15#pairfree-split` [REVIEWED] — Pair-free triangle split: abs(h_delta(w)-h_{delta^(1-r)}(z)) <= abs(h_delta(w)-h_delta(z)) + abs(h_delta(z)-h_{delta^(1-r)}(z))
+* `hmp10:lemA.4#chaining` [REVIEWED] — Dyadic chaining in the modified Kolmogorov-Centsov lemma (sup over R_n^T, K_i moment bound)
 
 ### Assumption boundary leaves
 
-* `asm:setting` [PROPOSED] — Standing setting: gamma-LQG metric D and field h (whole plane GFF plus a continuous function)
+* `asm:setting` [REVIEWED] — Standing setting: gamma-LQG metric D and field h (whole plane GFF plus a continuous function)
 
 ### External boundary leaves
 
-* `ext:base-circleavg-version` [PROPOSED] — Jointly continuous circle-average version of a whole-plane GFF (base library, Kolmogorov-Centsov)
-* `ext:base-gff-existence` [PROPOSED] — Existence of a whole-plane GFF on a probability space (base library)
-* `ext:base-zero-one-ratshift` [PROPOSED] — Cameron-Martin zero-one law for centred Gaussian processes under rational shifts (base)
-* `ext:dfg19-lem3.19` [PROPOSED] — DFG+19 Lemma 3.19: diameter of small balls and squares
-* `ext:dfg19-lem3.21` [PROPOSED] — DFG+19 Lemma 3.21: distance across annuli
-* `ext:dfg19-prop3.1` [PROPOSED] — [DFG+19, Proposition 3.1]: lower tail for D_h-distance between two continua (base LQGMetric)
-* `ext:dfg19-prop3.18` [PROPOSED] — [DFG+19, Prop 3.18]: uniform bi-Holder estimate for D_h with polynomially high probability
-* `ext:dfg19-prop3.9` [PROPOSED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
-* `ext:dfg19-thm1.5` [PROPOSED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
-* `ext:dg18-dgamma` [PROPOSED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
-* `ext:ds11-circleavg-bm` [PROPOSED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
-* `ext:ds11-circleavg-cov` [PROPOSED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
-* `ext:ds11-circleavg-indep` [PROPOSED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
-* `ext:ds11-wpgff-affine-invariance` [PROPOSED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
-* `ext:dzz18-dgamma` [PROPOSED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
-* `ext:gm19c-thm1.2` [PROPOSED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
-* `ext:ig1-prop3.2` [PROPOSED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
-* `ext:ms17-prop2.8` [PROPOSED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
-* `ext:standard-bm-tube` [PROPOSED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
-* `ext:standard-borel-cantelli` [PROPOSED] — Borel-Cantelli lemma
-* `ext:standard-frostman-borel` [PROPOSED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
-* `ext:standard-gaussian-mgf` [PROPOSED] — Gaussian moment generating function
-* `ext:standard-gaussian-moments` [PROPOSED] — Absolute moments of a centred Gaussian: E abs(N(0,s^2))^alpha = c_alpha s^alpha
-* `ext:standard-gaussian-tail` [PROPOSED] — Standard Gaussian tail bound
-* `ext:standard-girsanov-cm` [PROPOSED] — Girsanov / Cameron-Martin theorem for Brownian motion with drift
-* `ext:standard-hausdorff-measure` [PROPOSED] — Hausdorff measure and dimension basics (monotonicity, countable stability, dimension via measure)
-* `ext:standard-hewitt-savage` [PROPOSED] — Hewitt-Savage zero-one law
-* `ext:standard-holder-dim` [PROPOSED] — Hoelder/Lipschitz maps and Hausdorff dimension
-* `ext:standard-holder-inequality` [PROPOSED] — Hölder inequality
-* `ext:standard-kolmogorov-centsov` [PROPOSED] — Kolmogorov-Centsov continuity/chaining theorem
-* `ext:standard-mass-distribution` [PROPOSED] — Mass distribution principle
-* `ext:standard-paley-zygmund` [PROPOSED] — Paley-Zygmund inequality
-* `ext:standard-prokhorov` [PROPOSED] — Prokhorov theorem and Portmanteau theorem (tightness, weak compactness, lower semicontinuity)
+* `ext:base-circleavg-version` [REVIEWED] — Jointly continuous circle-average version of a whole-plane GFF (base library, Kolmogorov-Centsov)
+* `ext:base-gff-existence` [REVIEWED] — Existence of a whole-plane GFF on a probability space (base library)
+* `ext:base-zero-one-ratshift` [REVIEWED] — Cameron-Martin zero-one law for centred Gaussian processes under rational shifts (base)
+* `ext:dfg19-lem3.19` [REVIEWED] — DFG+19 Lemma 3.19: diameter of small balls and squares
+* `ext:dfg19-lem3.21` [REVIEWED] — DFG+19 Lemma 3.21: distance across annuli
+* `ext:dfg19-prop3.1` [REVIEWED] — [DFG+19, Proposition 3.1]: lower tail for D_h-distance between two continua (base LQGMetric)
+* `ext:dfg19-prop3.18` [REVIEWED] — [DFG+19, Prop 3.18]: uniform bi-Holder estimate for D_h with polynomially high probability
+* `ext:dfg19-prop3.9` [REVIEWED] — [DFG+19, Proposition 3.9]: moment bound for the sup of D_h over a ball (base LQGMetric)
+* `ext:dfg19-thm1.5` [REVIEWED] — [DFG+19, Thm 1.5]: scaling of the constants c_r (c_r = r^(xi Q) for the strong metric)
+* `ext:dg18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma (Ding-Gwynne, convergence of ball-growth exponent)
+* `ext:ds08-circleavg-cov-zero-boundary` [PROPOSED] — [DS08, discussion after Prop 3.1]: Green-function covariance of circle averages of a zero-boundary GFF on a bounded smooth domain U: E F(z,r)F(w,s) = (eta(z,r), -Delta^-1 eta(w,s)) with -Delta^-1 eta(z,r)(y) = -log max(r,abs(z-y)) - psi_r^z(y)
+* `ext:ds11-circleavg-bm` [REVIEWED] — [DS11, Section 3.1]: t -> h_{e^-t}(z) - h_1(z) is a standard linear Brownian motion (continuous version)
+* `ext:ds11-circleavg-cov` [REVIEWED] — [DS11, Section 3.1]: covariance of circle averages Cov(h_r(z),h_s(w)) = -log max(r,s,abs(z-w)) (+ normalisation constant)
+* `ext:ds11-circleavg-indep` [REVIEWED] — [DS11, Section 3.1]: circle average of the GFF is independent of the field minus its circle average inside the ball
+* `ext:ds11-wpgff-affine-invariance` [REVIEWED] — Translation and scale invariance of the whole-plane GFF modulo additive constants
+* `ext:dzz18-dgamma` [REVIEWED] — LQG dimension exponent d_gamma exists, d_gamma>2 (Ding-Zeitouni-Zhang)
+* `ext:gm19c-thm1.2` [REVIEWED] — Gwynne-Miller: existence and uniqueness of the gamma-LQG metric (whole plane)
+* `ext:ig1-prop3.2` [REVIEWED] — [IG1, Proposition 3.2]: mutual absolute continuity of whole-plane and zero-boundary GFF restricted to a smaller ball
+* `ext:ms17-prop2.8` [REVIEWED] — [MS17, Proposition 2.8]: Markov property of the whole-plane GFF
+* `ext:standard-bm-slln` [PROPOSED] — Strong law for Brownian motion: B_t/t -> 0 almost surely as t -> infinity
+* `ext:standard-bm-tube` [REVIEWED] — Positivity of Brownian motion tube and cone probabilities (support theorem)
+* `ext:standard-borel-cantelli` [REVIEWED] — Borel-Cantelli lemma
+* `ext:standard-frostman-borel` [REVIEWED] — Frostman lemma for Borel sets with Davies capacitability (compact subset of positive Hausdorff measure and a Frostman measure on it)
+* `ext:standard-gaussian-mgf` [REVIEWED] — Gaussian moment generating function
+* `ext:standard-gaussian-moments` [REVIEWED] — Absolute moments of a centred Gaussian: E abs(N(0,s^2))^alpha = c_alpha s^alpha
+* `ext:standard-gaussian-tail` [REVIEWED] — Standard Gaussian tail bound
+* `ext:standard-girsanov-cm` [REVIEWED] — Girsanov / Cameron-Martin theorem for Brownian motion with drift
+* `ext:standard-hausdorff-measure` [REVIEWED] — Hausdorff measure and dimension basics (monotonicity, countable stability, dimension via measure)
+* `ext:standard-hewitt-savage` [REVIEWED] — Hewitt-Savage zero-one law
+* `ext:standard-holder-dim` [REVIEWED] — Hoelder/Lipschitz maps and Hausdorff dimension
+* `ext:standard-holder-inequality` [REVIEWED] — Hölder inequality
+* `ext:standard-mass-distribution` [REVIEWED] — Mass distribution principle
+* `ext:standard-paley-zygmund` [REVIEWED] — Paley-Zygmund inequality
+* `ext:standard-prokhorov` [REVIEWED] — Prokhorov theorem and Portmanteau theorem (tightness, weak compactness, lower semicontinuity)
 
 ### Uncovered graph nodes
 
@@ -7471,61 +7279,69 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Explicit source gaps
 
-* `aux:dimQ-finite` [PROPOSED] — A.s. the quantum dimension of every subset of C is finite
-* `cor:1.6#select-root` [PROPOSED] — Select the smaller root: the KPZ equation (1.9) has two roots in s and a.s. dim^gamma_H X<=d_gamma excludes the larger
-* `def:Rm#covering` [PROPOSED] — Covering of [0,1]^2 by R_m (the 'tiling' claim)
-* `dfg19:thm1.7.holder#reduce-normalized` [PROPOSED] — Reduction from h = GFF + continuous f (and arbitrary additive constant) to the whole-plane GFF normalised by h_1(0)=0, via D_{h+f}=e^{xi f} D_h
-* `eq:1.15#h-monotone` [PROPOSED] — The bound function h(s)=xi*s*(Q-xi*s+sqrt(4-2Q*xi*s+xi^2*s^2)) of (1.15) is increasing on [0,2/(xi*Q))
-* `ghm15:lem3.13#abscont-transfer` [PROPOSED] — Transfer from the zero-boundary GFF on B_rho(0) to the whole-plane GFF by mutual absolute continuity of the laws restricted to B_R(0)
-* `ghm15:lem3.15#paper-union` [PROPOSED] — Union bound over pairs (z,w) in S_delta^2 with abs(z-w)<=6 delta, failure delta^5 each, total << delta (literal count)
-* `ghm15:lem3.15#route-paper` [PROPOSED] — Lemma 3.15 by the literal union bound over net pairs (the paper route)
-* `ghm15:lem4.2#route-paper` [PROPOSED] — Zero-one law by Hewitt-Savage on an orthonormal-basis expansion (the paper route)
-* `ghm15:thm4.1.lower` [PROPOSED] — GHM Theorem 4.1, lower bound (PDF (1.11)): dim_H(X cap T^alpha) >= max(dim_H X - alpha^2/2, 0), for alpha in [-2,2], whole plane (AUTO-17)
-* `ghm15:thm4.1.lower#energy-dim` [PROPOSED] — Energy method: nu(P^alpha)>0 and I_b(nu)<infinity imply dim_H P^alpha >= b ([Peres-Moerters Thm 4.27])
-* `ghm15:thm4.1.lower#reduce` [PROPOSED] — Reductions of the lower bound: compact K in A with H^d(K)>0 for rational d<dim A, dyadic square piece translated to [0,1]^2, sign flip for alpha<0, alpha=0 branch
-* `hmp10:lem3.3#annulus-indep` [PROPOSED] — Independence of Brownian increments over separated annuli (Markov property / covariance zero across separated annuli), joint for countable families
-* `hmp10:lem3.4` [PROPOSED] — HMP Lemma 3.4: weak-limit argument: positive probability of a finite-energy measure supported on the perfect points (the usual argument)
-* `lem:2.1#countable-stability` [PROPOSED] — Countable stability of both dimensions applied to the union (2.2)
-* `lem:2.3#as-from-prob` [PROPOSED] — From probability tending to 1 (fixed rho, ball radius R) to almost sure existence of delta
-* `lem:2.4#instantiate` [PROPOSED] — Apply DFG+19 Prop 3.9 at z = 0 with c_r = r^{xi Q}
-* `lem:2.6#circleavg-continuity` [PROPOSED] — Circle-average continuity (2.21) from GHM15 Lemma 3.13 and HMP10 Proposition 2.1
-* `lem:2.6#conclude` [PROPOSED] — Combining (2.20) at z' with (2.22) to get (2.17)
-* `lem:2.6#select-lattice-annulus` [PROPOSED] — Choice of n and lattice point z', annulus inclusion, comparison (2.22)
-* `lem:2.7#instantiate` [PROPOSED] — Apply DFG+19 Prop 3.1 at z = 0 with c_r = r^{xi Q}, A = r^{-zeta}, K1, K2
-* `lem:3.1#holder` [PROPOSED] — Hölder step (3.4) removing e^{-xi h_1(z)}
-* `lem:3.1#q-to-one` [PROPOSED] — Sending q -> 1 slowly with r -> 0
-* `lem:3.1#variance-bound` [PROPOSED] — Variance of h_1(z) bounded uniformly on compact K
-* `lem:4.1#per-square` [PROPOSED] — Per-square probability bound (4.2) from DFG+19 Lemma 3.19
-* `lem:4.2#boundary-distance` [PROPOSED] — D_h(S', C \ B_{|S'|}(S')) = D_h(S', ∂B_{|S'|}(S'))
-* `lem:4.3#paper-apply-lem3.21` [PROPOSED] — Application of DFG+19 Lemma 3.21 at scale n=floor(tm), s=1/t
-* `lem:4.3#paper-axiomIV-extension` [PROPOSED] — Extension of (4.17) to all n <= tm by Axiom IV
-* `lem:4.3#route-paper` [PROPOSED] — Paper's route: DFG+19 Lemma 3.21 plus Axiom IV extension
-* `par:gamma-facts` [PROPOSED] — Parameter facts: Q>2, 0<xi<1, xi*Q<2, xi*(Q-2)>0, Q^2-4>=0
-* `prop:2.5#claim-2.23` [PROPOSED] — Claim (2.23): (xi(Q-m) + zeta) l >= dim^0_H X^{alpha,zeta} for every l above dim^gamma X^{alpha,zeta}
-* `prop:2.5#exponent-chain` [PROPOSED] — Exponent chain giving (2.26): sum of r_i^{(xi(Q-m)+zeta)l} < eps
-* `prop:2.5#holder-step` [PROPOSED] — Euclidean radii controlled by D_h radii through local Holder continuity of the identity map
-* `prop:2.5#limits` [PROPOSED] — Limits l to dim^gamma, zeta to 0 and application to X cap T^alpha
-* `prop:2.5#quantum-cover` [PROPOSED] — Cover of X^{alpha,zeta} by D_h balls, Euclidean radii r_i (2.25) and the bound (2.27)
-* `prop:2.5#reduce-bounded` [PROPOSED] — Reduction of Prop 2.5 to whole-plane GFF and X inside a deterministic bounded open set
-* `red:normalize` [PROPOSED] — Reduction to bounded deterministic X and whole-plane GFF normalized so that h_1(0) = 0
-* `rem:1.9#exponents-countable` [PROPOSED] — Hoelder exponents: take rational exponents so that local Hoelder continuity holds simultaneously a.s.
-* `thm:1.4#lower-conclude` [PROPOSED] — Countable intersection over ell and the infimum: dim0 X >= F(dimγ X)
-* `thm:1.4#lower-dgamma-bound` [PROPOSED] — A-priori bound dimγ X <= d_γ for bounded X
-* `thm:1.4#lower-reduction` [PROPOSED] — Reduction of the lower bound for dim0 X to a.s. statements for each ell
-* `thm:1.4#upper-invert` [PROPOSED] — Inversion of (3.1): upper bound dim0 X <= xi Q s - xi^2 s^2/2
-* `thm:1.5#upper-cover-to-dim` [PROPOSED] — Claim (2.8) from (2.10) via Borel-Cantelli with eps = 2^{-k}
-* `thm:1.5#upper-euclid-cover` [PROPOSED] — Deterministic Euclidean covers (2.9) and the index set I^{alpha,zeta}
-* `thm:1.5#upper-independence` [PROPOSED] — Factorization (2.12): independence of h_{2r_i}(z_i) from the internal metric
-* `thm:1.5#upper-params` [PROPOSED] — Parameter choice: zeta small, l and x in (2.7)
-* `thm:1.5#upper-second-moment` [PROPOSED] — Second expectation (2.14) and Gaussian tail (2.15)
-* `thm:1.8#bounds-monotone` [PROPOSED] — Monotonicity of the bounds in (1.14) and (1.15) (reduction input)
-* `thm:1.8#reduce-unit-square` [PROPOSED] — Reduction of Theorem 1.8 to U=C, normalized h, X in [0,1]^2
-* `thm:1.8.euclid#bc-closure` [PROPOSED] — Event (4.21) and Borel-Cantelli over m
-* `thm:1.8.euclid#class-sum` [PROPOSED] — Class-wise bound (4.26)-(4.27)
-* `thm:1.8.euclid#count-bound` [PROPOSED] — Count bound #(S ∩ R_m) <= 2^{ell(m+1)} (4.25)
-* `thm:1.8.euclid#monotone` [PROPOSED] — Monotonicity of t -> 2t-(1-tξQ)^2/(2ξ^2 t)-xt on (0,1/(ξQ))
-* `thm:1.8.quantum#bc-closure` [PROPOSED] — Event (4.6) and Borel-Cantelli over n
-* `thm:1.8.quantum#class-sum` [PROPOSED] — Class-wise bound (4.11)-(4.12) for the largest squares
-* `thm:1.8.quantum#dgamma-branch` [PROPOSED] — Branch dim0 X >= 2-γ^2/2: the bound d_γ
-* `thm:1.8.quantum#dyadic-cover` [PROPOSED] — Dyadic cover S(n_0) with sum |S|^x <= 1 (4.8)
+* `aux:dimQ-finite` [REVIEWED] — A.s. the quantum dimension of every subset of C is finite
+* `cor:1.10#rect-dim` [REVIEWED] — A D_h-rectifiable curve has D_h-Hausdorff dimension at most 1 (the paper says 'is 1')
+* `cor:1.10#sqrt83-arith` [REVIEWED] — Evaluate h(1) at gamma=sqrt(8/3): (4+sqrt15)/6 (about 1.31216)
+* `cor:1.11#arith` [REVIEWED] — Evaluate h(2) at gamma=sqrt(8/3): (3+2*sqrt2)/3 (about 1.9428)
+* `cor:1.6#alpha-star` [REVIEWED] — Choice alpha*=Q-sqrt(Q^2-2 dim^0 X) lies in [0,gamma], is in [-2,2], and makes the max in (1.12) inactive
+* `cor:1.6#select-root` [REVIEWED] — Select the smaller root: the KPZ equation (1.9) has two roots in s and a.s. dim^gamma_H X<=d_gamma excludes the larger
+* `cor:1.7#apply-1.6` [REVIEWED] — Apply Cor 1.6 with X=C: dim^0 C=2, alpha*=gamma, so dim^gamma C = dim^gamma(C cap T^gamma)
+* `cor:1.7#value-d` [REVIEWED] — Evaluate (1.12) at X=C, alpha=gamma: dim^gamma T^gamma=(2-gamma^2/2)/(xi(Q-gamma))=gamma/xi=d_gamma
+* `def:Rm#covering` [REVIEWED] — Covering of [0,1]^2 by R_m (the 'tiling' claim)
+* `dfg19:thm1.7.holder#metric-to-euclid` [REVIEWED] — D_h-close implies Euclidean-close: D_h(u,v)<delta_j implies abs(u-v)<=eps_j, and then abs(u-v) <= D_h(u,v)^(1/chi'); radius form r_i < tilde r_i^chi'' with chi'' < 1/(xi(Q+2))
+* `dfg19:thm1.7.holder#reduce-normalized` [REVIEWED] — Reduction from h = GFF + continuous f (and arbitrary additive constant) to the whole-plane GFF normalised by h_1(0)=0, via D_{h+f}=e^{xi f} D_h
+* `eq:1.15#h-monotone` [REVIEWED] — The bound function h(s)=xi*s*(Q-xi*s+sqrt(4-2Q*xi*s+xi^2*s^2)) of (1.15) is increasing on [0,2/(xi*Q))
+* `ghm15:lem3.13#abscont-transfer` [REVIEWED] — Transfer from the zero-boundary GFF on B_rho(0) to the whole-plane GFF by mutual absolute continuity of the laws restricted to B_R(0)
+* `ghm15:lem3.15#paper-union` [REVIEWED] — Union bound over pairs (z,w) in S_delta^2 with abs(z-w)<=6 delta, failure delta^5 each, total << delta (literal count)
+* `ghm15:lem3.15#route-paper` [REVIEWED] — Lemma 3.15 by the literal union bound over net pairs (the paper route)
+* `ghm15:lem4.2#route-paper` [REVIEWED] — Zero-one law by Hewitt-Savage on an orthonormal-basis expansion (the paper route)
+* `ghm15:thm4.1.lower` [REVIEWED] — GHM Theorem 4.1, lower bound (PDF (1.11)): dim_H(X cap T^alpha) >= max(dim_H X - alpha^2/2, 0), for alpha in [-2,2], whole plane (AUTO-17)
+* `ghm15:thm4.1.lower#energy-dim` [REVIEWED] — Energy method: nu(P^alpha)>0 and I_b(nu)<infinity imply dim_H P^alpha >= b ([Peres-Moerters Thm 4.27])
+* `ghm15:thm4.1.lower#reduce` [REVIEWED] — Reductions of the lower bound: compact K in A with H^d(K)>0 for rational d<dim A, dyadic square piece translated to [0,1]^2, sign flip for alpha<0, alpha=0 branch
+* `hmp10:lem3.3#annulus-indep` [REVIEWED] — Independence of Brownian increments over separated annuli (Markov property / covariance zero across separated annuli), joint for countable families
+* `hmp10:lem3.4` [REVIEWED] — Weak-limit argument inside the proof of HMP Lemma 3.4: positive probability of a finite-energy measure supported on the perfect points (the usual argument cited by GHM L1445)
+* `hmp10:lemA.3#alpha-zero` [PROPOSED] — alpha = 0 tube bound: P(max_{0<=t<=T} abs(B(t)) <= sqrt T) >= c > 0 for T >= 1 (replaces Lemma A.3 when mu = 0)
+* `lem:2.1#countable-stability` [REVIEWED] — Countable stability of both dimensions applied to the union (2.2)
+* `lem:2.3#as-from-prob` [REVIEWED] — From probability tending to 1 (fixed rho, ball radius R) to almost sure existence of delta
+* `lem:2.4#instantiate` [REVIEWED] — Apply DFG+19 Prop 3.9 at z = 0 with c_r = r^{xi Q}
+* `lem:2.6#circleavg-continuity` [REVIEWED] — Circle-average continuity (2.21) from GHM15 Lemma 3.13 and HMP10 Proposition 2.1
+* `lem:2.6#conclude` [REVIEWED] — Combining (2.20) at z' with (2.22) to get (2.17)
+* `lem:2.6#select-lattice-annulus` [REVIEWED] — Choice of n and lattice point z', annulus inclusion, comparison (2.22)
+* `lem:2.7#instantiate` [REVIEWED] — Apply DFG+19 Prop 3.1 at z = 0 with c_r = r^{xi Q}, A = r^{-zeta}, K1, K2
+* `lem:3.1#holder` [REVIEWED] — Hölder step (3.4) removing e^{-xi h_1(z)}
+* `lem:3.1#q-to-one` [REVIEWED] — Sending q -> 1 slowly with r -> 0
+* `lem:3.1#variance-bound` [REVIEWED] — Variance of h_1(z) bounded uniformly on compact K
+* `lem:4.1#per-square` [REVIEWED] — Per-square probability bound (4.2) from DFG+19 Lemma 3.19
+* `lem:4.2#boundary-distance` [REVIEWED] — D_h(S', C \ B_{|S'|}(S')) = D_h(S', ∂B_{|S'|}(S'))
+* `lem:4.3#paper-apply-lem3.21` [REVIEWED] — Application of DFG+19 Lemma 3.21 at scale n=floor(tm), s=1/t
+* `lem:4.3#paper-axiomIV-extension` [REVIEWED] — Extension of (4.17) to all n <= tm by Axiom IV
+* `lem:4.3#route-paper` [REVIEWED] — Paper's route: DFG+19 Lemma 3.21 plus Axiom IV extension
+* `par:gamma-facts` [REVIEWED] — Parameter facts: Q>2, 0<xi<1, xi*Q<2, xi*(Q-2)>0, Q^2-4>=0
+* `prop:2.5#claim-2.23` [REVIEWED] — Claim (2.23): (xi(Q-m) + zeta) l >= dim^0_H X^{alpha,zeta} for every l above dim^gamma X^{alpha,zeta}
+* `prop:2.5#exponent-chain` [REVIEWED] — Exponent chain giving (2.26): sum of r_i^{(xi(Q-m)+zeta)l} < eps
+* `prop:2.5#holder-step` [REVIEWED] — Euclidean radii controlled by D_h radii through local Holder continuity of the identity map
+* `prop:2.5#limits` [REVIEWED] — Limits l to dim^gamma, zeta to 0 and application to X cap T^alpha
+* `prop:2.5#quantum-cover` [REVIEWED] — Cover of X^{alpha,zeta} by D_h balls, Euclidean radii r_i (2.25) and the bound (2.27)
+* `prop:2.5#reduce-bounded` [REVIEWED] — Reduction of Prop 2.5 to whole-plane GFF and X inside a deterministic bounded open set
+* `red:normalize` [REVIEWED] — Reduction to bounded deterministic X and whole-plane GFF normalized so that h_1(0) = 0
+* `rem:1.9#exponents-countable` [REVIEWED] — Hoelder exponents: take rational exponents so that local Hoelder continuity holds simultaneously a.s.
+* `thm:1.4#lower-conclude` [REVIEWED] — Countable intersection over ell and the infimum: dim0 X >= F(dimγ X)
+* `thm:1.4#lower-dgamma-bound` [REVIEWED] — A-priori bound dimγ X <= d_γ for bounded X
+* `thm:1.4#lower-reduction` [REVIEWED] — Reduction of the lower bound for dim0 X to a.s. statements for each ell
+* `thm:1.4#upper-invert` [REVIEWED] — Inversion of (3.1): upper bound dim0 X <= xi Q s - xi^2 s^2/2
+* `thm:1.5#upper-cover-to-dim` [REVIEWED] — Claim (2.8) from (2.10) via Borel-Cantelli with eps = 2^{-k}
+* `thm:1.5#upper-euclid-cover` [REVIEWED] — Deterministic Euclidean covers (2.9) and the index set I^{alpha,zeta}
+* `thm:1.5#upper-independence` [REVIEWED] — Factorization (2.12): independence of h_{2r_i}(z_i) from the internal metric
+* `thm:1.5#upper-params` [REVIEWED] — Parameter choice: zeta small, l and x in (2.7)
+* `thm:1.5#upper-second-moment` [REVIEWED] — Second expectation (2.14) and Gaussian tail (2.15)
+* `thm:1.8#bounds-monotone` [REVIEWED] — Monotonicity of the bounds in (1.14) and (1.15) (reduction input)
+* `thm:1.8#reduce-unit-square` [REVIEWED] — Reduction of Theorem 1.8 to U=C, normalized h, X in [0,1]^2
+* `thm:1.8.euclid#bc-closure` [REVIEWED] — Event (4.21) and Borel-Cantelli over m
+* `thm:1.8.euclid#class-sum` [REVIEWED] — Class-wise bound (4.26)-(4.27)
+* `thm:1.8.euclid#count-bound` [REVIEWED] — Count bound #(S ∩ R_m) <= 2^{ell(m+1)} (4.25)
+* `thm:1.8.euclid#monotone` [REVIEWED] — Monotonicity of t -> 2t-(1-tξQ)^2/(2ξ^2 t)-xt on (0,1/(ξQ))
+* `thm:1.8.quantum#bc-closure` [REVIEWED] — Event (4.6) and Borel-Cantelli over n
+* `thm:1.8.quantum#class-sum` [REVIEWED] — Class-wise bound (4.11)-(4.12) for the largest squares
+* `thm:1.8.quantum#dgamma-branch` [REVIEWED] — Branch dim0 X >= 2-γ^2/2: the bound d_γ
+* `thm:1.8.quantum#dyadic-cover` [REVIEWED] — Dyadic cover S(n_0) with sum |S|^x <= 1 (4.8)
 <!-- END PROOF DEPGRAPH GENERATED -->

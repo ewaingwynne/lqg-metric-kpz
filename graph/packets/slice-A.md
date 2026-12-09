@@ -20,9 +20,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -46,9 +46,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -72,9 +72,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -100,9 +100,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dzz18-dgamma | source/paper.txt#eq-1.5@L242-L242 | d_gamma>2 as the LQG dimension exponent is imported from [DG18, DZZ18, GHS17]
 EDGE: ext:dg18-dgamma | source/paper.txt#eq-1.5@L242-L242 | same exponent, [DG18] reference for the existence of d_gamma
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -126,9 +126,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: ASSUMED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -153,9 +153,9 @@ DEPS: eq:1.5
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.5 | source/paper.txt#eq-1.5@L239-L246 | uses Q=2/gamma+gamma/2 (>2 because gamma<2) and xi=gamma/d_gamma with d_gamma>2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -170,7 +170,7 @@ CONTRACT_ID: A.ext_standard_hausdorff_measure
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (X,d) metric space
 SOURCE_QUANTIFIERS: X, Delta
-SOURCE_CONCLUSION: H^Delta is an outer measure; dimension is monotone and countably stable; dim_H X = inf{Delta : H^Delta(X)=0}; dim_H C = 2
+SOURCE_CONCLUSION: H^Delta is an outer measure; dimension is monotone and countably stable; dim_H X = inf{Delta : H^Delta(X)=0}; dim_H C = 2; dim_H of an interval of R is 1 (<=1 suffices)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -179,9 +179,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -194,7 +194,7 @@ STATEMENT_SOURCE: external:standard#holder-dim
 PROOF_SOURCE: -
 CONTRACT_ID: A.ext_standard_holder_dim
 CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: f:(X,d)->(Y,d') locally Hoelder with exponent a in (0,1] on a set A
+SOURCE_HYPOTHESES: f:(X,d)->(Y,d') locally Hoelder with exponent a>0 on a set A
 SOURCE_QUANTIFIERS: f, A, a
 SOURCE_CONCLUSION: dim_H f(A) <= dim_H A / a (local version via countable stability)
 CONSTANT_SCOPE: none
@@ -205,9 +205,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -231,9 +231,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -257,9 +257,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -283,9 +283,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -309,9 +309,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -336,9 +336,9 @@ DEPS: ext:standard-hausdorff-measure
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#eq-1.8@L303-L309 | comparison of ball covers with covers by arbitrary sets: diam(B_r)<=2r and a set E_j is inside the ball B(x_j,diam E_j+eta_j); dimension = threshold of H^Delta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -364,9 +364,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.8 | source/paper.txt#dim-defs@L303-L309 | the Hausdorff dimension of (X,D_h) is defined from the content (1.8)
 EDGE: aux:ballcontent | source/paper.txt#dim-defs@L303-L309 | carrier change: the paper's ball-content dimension is represented by Mathlib dimH (AUTO-2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -391,9 +391,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L336-L338 | h is the whole-plane GFF plus continuous function whose circle averages h_eps(z) are used
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -419,9 +419,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L312-L314 | GFF plus a continuous function decomposition h=g+f (Definition 1.2)
 EDGE: ext:base-circleavg-version | source/paper.txt#eq-1.10@L336-L338 | continuous version H_g for the GFF part g
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -448,9 +448,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L312-L314 | h is a GFF plus a continuous function
 EDGE: ext:base-circleavg-version | source/paper.txt#eq-1.10@L336-L338 | GFF case
 EDGE: aux:circleAvgVersion#add-continuous | source/paper.txt#eq-1.10@L336-L338 | extend from the GFF part to g+f
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -475,9 +475,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#eq-1.10@L336-L338 | definition of version of h_eps(z)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -504,9 +504,9 @@ ROUTE_FOR: -
 EDGE: thm:1.3 | source/paper.txt#thm1.3@L284-L285 | existence of D (the existence half of Theorem 1.3)
 EDGE: ext:base-gff-existence | source/paper.txt#thm1.3@L284-L285 | the field h (take f=0)
 EDGE: aux:circleAvgVersion | source/paper.txt#eq-1.10@L336-L338 | version H for that h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -531,9 +531,9 @@ DEPS: ext:gm19c-thm1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:gm19c-thm1.2 | source/paper.txt#thm1.3@L286-L289 | the cited existence/uniqueness result
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -559,9 +559,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:gm19c-thm1.2 | source/paper.txt#thm1.3@L286-L289 | existence and uniqueness is the cited theorem
 EDGE: thm:1.3#reexport | source/paper.txt#thm1.3@L286-L294 | bridge to the base predicate (R6)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -589,9 +589,9 @@ EDGE: rem:1.9 | source/paper.txt#rem1.9@L471-L480 | apply the upper Hoelder dime
 EDGE: def:dimQ | source/paper.txt#dim-defs@L303-L314 | monotonicity of dimension: A subset of C
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#dim-defs@L303-L314 | monotonicity of Hausdorff dimension and dim_H C = 2
 EDGE: par:gamma-facts | source/paper.txt#rem1.9@L471-L480 | xi(Q-2)>0 so the bound is finite
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -616,9 +616,9 @@ DEPS: thm:1.4.det
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.4.det | source/paper.txt#thm1.4@L317-L326 | deterministic statement applied to the deterministic Borel set X(omega')
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -648,9 +648,9 @@ EDGE: aux:ballcontent | source/paper.txt#thm1.4@L312-L316 | dim^0_H X is the pap
 EDGE: par:gamma-facts | source/paper.txt#thm1.4@L322-L326 | xi,Q constants of (1.9)
 EDGE: thm:1.4#proof | source/paper.txt#sec3@L1004-L1093 | proof of Section 3 (upper bound for dim^0 from Theorem 1.5, lower bound for dim^0)
 EDGE: aux:dimQ-finite | source/paper.txt#thm1.4@L322-L326 | finiteness of dim^gamma_H X needed for the formula to be meaningful
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -660,7 +660,7 @@ NODE: thm:1.4.indep
 KIND: theorem
 TITLE: Theorem 1.4, random Borel set independent from h (R2 product form)
 STATEMENT_SOURCE: source/paper.txt#thm1.4@L322-L326
-PROOF_SOURCE: source/paper.txt#thm1.4@L322-L326
+PROOF_SOURCE: source/paper.txt#L317@L317-L321
 CONTRACT_ID: paper.thm_1_4_indep
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (Omega',P') probability space; X(omega') Borel for every omega'; h on (Omega,P) independent of X by the product structure; asm:setting
@@ -676,9 +676,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.4@L312-L326 | setting
 EDGE: thm:1.4#indep-reduce | source/paper.txt#thm1.4@L317-L326 | reduce to the deterministic case for each omega'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -703,9 +703,9 @@ DEPS: thm:1.5.det
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5.det | source/paper.txt#thm1.5@L355-L362 | deterministic statement applied to X(omega') for every omega'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -737,9 +737,9 @@ EDGE: par:gamma-facts | source/paper.txt#thm1.5@L355-L362 | Q-alpha>=Q-2>0 so th
 EDGE: aux:version-unique | source/paper.txt#thm1.5@L336-L338 | anchor holds for every version H while the proof of Section 2 uses one continuous version
 EDGE: aux:dimQ-finite | source/paper.txt#thm1.5@L355-L362 | finiteness conjunct of the anchor
 EDGE: thm:1.5#proof | source/paper.txt#sec2@L570-L1003 | upper bound (Section 2.2) and lower bound (Section 2.3)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -749,7 +749,7 @@ NODE: thm:1.5.indep
 KIND: theorem
 TITLE: Theorem 1.5, random Borel set independent from h (R2 product form)
 STATEMENT_SOURCE: source/paper.txt#thm1.5@L355-L362
-PROOF_SOURCE: source/paper.txt#thm1.5@L355-L362
+PROOF_SOURCE: source/paper.txt#L317@L317-L321
 CONTRACT_ID: paper.thm_1_5_indep
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: product space; X(omega') Borel; alpha in [-2,2]; H version; asm:setting
@@ -765,9 +765,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#thm1.5@L346-L362 | setting
 EDGE: thm:1.5#indep-reduce | source/paper.txt#thm1.5@L346-L362 | reduce to the deterministic case for each omega'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -793,13 +793,13 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: par:gamma-facts | source/paper.txt#cor1.6@L367-L370 | Q^2-2x>=Q^2-4>=0 and Q-alpha*>0
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.6@L367-L370 | dim^0_H X<=dim_H C=2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Closed-form check in S1 section 3 (Cor 1.6). The paper says 'immediate corollary'; this algebra is not displayed.
+NOTE: SOURCE_GAP: S1-G14 (the paper calls Cor 1.6 an 'immediate corollary' and does not display this algebra: radicand Q^2-2x >= Q^2-4 >= 0, alpha* in [0,gamma], x-alpha*^2/2 = alpha*(Q-alpha*) >= 0 so the max is inactive, alpha*/xi solves the KPZ quadratic). Closed-form check in S1 section 3 (Cor 1.6).
 
 NODE: cor:1.6#select-root
 KIND: step
@@ -816,19 +816,22 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.4#lower-dgamma-bound, par:gamma-facts, cor:1.6#alpha-star
+DEPS: thm:1.4#lower-dgamma-bound, red:normalize, ext:standard-hausdorff-measure, asm:setting, par:gamma-facts, cor:1.6#alpha-star
 ROUTES: -
 ROUTE_FOR: -
-EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#cor1.6@L365-L370 | a.s. dim^gamma_H X<=d_gamma for the Borel set X (the a-priori bound established in the proof of Thm 1.4)
+EDGE: thm:1.4#lower-dgamma-bound | source/paper.txt#cor1.6@L365-L370 | a.s. dim^gamma_H X<=d_gamma for bounded deterministic X with normalized h (the a-priori bound of the proof of Thm 1.4)
 EDGE: par:gamma-facts | source/paper.txt#cor1.6@L367-L370 | d_gamma=gamma/xi<Q/xi because gamma<2<Q
 EDGE: cor:1.6#alpha-star | source/paper.txt#cor1.6@L367-L370 | the two roots are alpha*/xi and (2Q-alpha*)/xi
-TOPOLOGY_STATUS: PROPOSED
+EDGE: red:normalize | source/paper.txt#cor1.6@L365-L370 | transfer of the bound from bounded X and normalized h to arbitrary Borel X and h = GFF plus continuous function
+EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.6@L365-L370 | countable stability: dim^gamma_H X = sup_n dim^gamma_H (X cap B_n(0)) <= d_gamma
+EDGE: asm:setting | source/paper.txt#cor1.6@L365-L370 | setting
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1-section-3 (paper calls Cor 1.6 immediate from Thms 1.4 and 1.5 but Theorem 1.4 as an equation determines s only up to two roots). The a.s. bound s<=d_gamma cannot come from Cor 1.7 (circular: Cor 1.7 uses Cor 1.6 with X=C); Writer: it comes from the a-priori bound thm:1.4#lower-dgamma-bound (slice C, AUTO-11), not from a root.
+NOTE: SOURCE_GAP: S1-section-3 / S2-P6 (the paper calls Cor 1.6 immediate from Thms 1.4 and 1.5, but (1.9) determines s = dim^gamma_H X only up to two roots; the a.s. bound s<=d_gamma for arbitrary Borel X cannot come from Cor 1.7, which is circular, so it comes from the a-priori bound thm:1.4#lower-dgamma-bound (slice C, AUTO-11, bounded normalized case) extended by red:normalize and countable stability).
 
 NODE: cor:1.6.det
 KIND: theorem
@@ -856,9 +859,9 @@ EDGE: thm:1.4.det | source/paper.txt#cor1.6@L365-L366 | 'immediate corollary of 
 EDGE: thm:1.5.det | source/paper.txt#cor1.6@L365-L366 | (1.12) at alpha=alpha* gives dim^gamma(X cap T^alpha*)
 EDGE: cor:1.6#alpha-star | source/paper.txt#cor1.6@L367-L370 | alpha* in [-2,2], max inactive, alpha*/xi solves KPZ
 EDGE: cor:1.6#select-root | source/paper.txt#cor1.6@L365-L370 | identify dim^gamma X with the root alpha*/xi
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -883,9 +886,9 @@ DEPS: cor:1.6.det
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:1.6.det | source/paper.txt#cor1.6@L365-L370 | deterministic statement applied to X(omega')
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -895,7 +898,7 @@ NODE: cor:1.6.indep
 KIND: theorem
 TITLE: Corollary 1.6, random Borel set independent from h (R2 product form)
 STATEMENT_SOURCE: source/paper.txt#cor1.6@L367-L370
-PROOF_SOURCE: source/paper.txt#cor1.6@L367-L370
+PROOF_SOURCE: source/paper.txt#L317@L317-L321
 CONTRACT_ID: paper.cor_1_6_indep
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: product space; X(omega') Borel; H version; asm:setting
@@ -911,9 +914,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.6@L365-L370 | setting
 EDGE: cor:1.6#indep-reduce | source/paper.txt#cor1.6@L365-L370 | reduction to deterministic case
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -940,13 +943,13 @@ ROUTE_FOR: -
 EDGE: cor:1.6.det | source/paper.txt#cor1.7@L372-L373 | Corollary 1.6 applied with X=U=C
 EDGE: par:gamma-facts | source/paper.txt#cor1.7@L372-L374 | sqrt(Q^2-4)=2/gamma-gamma/2 uses gamma<=2
 EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.7@L372-L374 | dim_H C=2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Paper's one-line argument (L372-L374) leaves this algebra undisplayed; checked in S1 section 3.
+NOTE: SOURCE_GAP: S1-G14 (the paper's one-line argument at L372-L374 leaves undisplayed that alpha*(2)=Q-sqrt(Q^2-4)=Q-(2/gamma-gamma/2)=gamma, using gamma<2); checked in S1 section 3.
 
 NODE: cor:1.7#value-d
 KIND: step
@@ -963,19 +966,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.5.det, par:gamma-facts, cor:1.7#apply-1.6
+DEPS: thm:1.5.det, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.5.det | source/paper.txt#cor1.7@L372-L375 | (1.12) with X=C and alpha=gamma
-EDGE: par:gamma-facts | source/paper.txt#cor1.7@L372-L375 | Q-gamma=2*(4-gamma^2)/(2*gamma)>0 and (2-gamma^2/2)*2*gamma/(4-gamma^2)=gamma
-EDGE: cor:1.7#apply-1.6 | source/paper.txt#cor1.7@L372-L375 | transfer the value from T^gamma to the whole plane
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#cor1.7@L372-L375 | Q-gamma=(4-gamma^2)/(2*gamma)>0 and (2-gamma^2/2)*2*gamma/(4-gamma^2)=gamma
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S1 section 3 (Cor 1.7). NOTE: EXTRACTION_SPEC lists (1.11) with X=C as an input of Cor 1.7; the paper text L372-L375 uses only Cor 1.6 (and Thm 1.5 via the value gamma/xi); I did not add an edge to ghm15:thm4.1.lower (it is already below thm:1.5.det). Orchestrator to confirm.
+NOTE: SOURCE_GAP: S1-G14 (closed-form evaluation of (1.12) at X=C, alpha=gamma, not displayed in the paper; checked in S1 section 3). EXTRACTION_SPEC lists (1.11) with X=C as an input of Cor 1.7; the paper's argument (L372-L375) uses only Cor 1.6 and (1.12), so no edge to ghm15:thm4.1.lower is added (it is below thm:1.5.det).
 
 NODE: cor:1.7
 KIND: theorem
@@ -1000,9 +1002,9 @@ EDGE: def:thickPts | source/paper.txt#cor1.7@L375-L375 | T_h^gamma
 EDGE: def:dimQ | source/paper.txt#cor1.7@L375-L375 | quantum dimension
 EDGE: cor:1.7#apply-1.6 | source/paper.txt#cor1.7@L372-L374 | dim^gamma C equals dim^gamma T^gamma
 EDGE: cor:1.7#value-d | source/paper.txt#cor1.7@L372-L375 | common value d_gamma
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1031,9 +1033,9 @@ EDGE: def:dimQ | source/paper.txt#thm1.8@L405-L425 | quantum dimension
 EDGE: aux:ballcontent | source/paper.txt#thm1.8@L405-L425 | Euclidean dimension via dimH
 EDGE: par:gamma-facts | source/paper.txt#thm1.8@L405-L425 | real square roots and positive denominators in (1.14)
 EDGE: thm:1.8.quantum#proof | source/paper.txt#sec4@L1148-L1260 | proof of (1.14)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1062,9 +1064,9 @@ EDGE: def:dimQ | source/paper.txt#thm1.8@L426-L440 | quantum dimension
 EDGE: aux:ballcontent | source/paper.txt#thm1.8@L426-L440 | Euclidean dimension via dimH
 EDGE: par:gamma-facts | source/paper.txt#thm1.8@L426-L440 | radicand positivity and thresholds in (1.15)
 EDGE: thm:1.8.euclid#proof | source/paper.txt#sec4@L1326-L1457 | proof of (1.15)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1089,10 +1091,10 @@ DEPS: dfg19:thm1.7.holder, par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: dfg19:thm1.7.holder | source/paper.txt#rem1.9@L471-L477 | the cited bi-Hoelder statement, existence halves
-EDGE: par:gamma-facts | source/paper.txt#rem1.9@L471-L477 | xi(Q-2)>0 and the exponents are in (0,1]
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:gamma-facts | source/paper.txt#rem1.9@L471-L477 | xi(Q-2)>0 and 1/(xi(Q+2))>0, so the exponent ranges are nonempty (no restriction to exponents <=1 is needed, see ext:standard-holder-dim)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1119,9 +1121,9 @@ ROUTE_FOR: -
 EDGE: rem:1.9#exponents-countable | source/paper.txt#rem1.9@L476-L477 | simultaneous local Hoelder exponents
 EDGE: ext:standard-holder-dim | source/paper.txt#rem1.9@L476-L480 | dim f(X) <= dim X / a for locally a-Hoelder f
 EDGE: def:dimQ | source/paper.txt#rem1.9@L476-L480 | carrier change: dimQ X is the dimension of the image of X in (C,D_h)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1148,9 +1150,9 @@ ROUTE_FOR: -
 EDGE: rem:1.9#exponents-countable | source/paper.txt#rem1.9@L476-L477 | simultaneous local Hoelder exponents for the inverse
 EDGE: ext:standard-holder-dim | source/paper.txt#rem1.9@L476-L480 | Hoelder-image bound applied to the inverse map on D_h(X)
 EDGE: def:dimQ | source/paper.txt#rem1.9@L476-L480 | carrier change between (C,D_h) and (C,Euclid)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1179,9 +1181,9 @@ EDGE: def:dimQ | source/paper.txt#rem1.9@L471-L480 | quantum dimension
 EDGE: aux:ballcontent | source/paper.txt#rem1.9@L471-L480 | Euclidean dimension via dimH
 EDGE: rem:1.9#upper | source/paper.txt#rem1.9@L476-L480 | upper half
 EDGE: rem:1.9#lower | source/paper.txt#rem1.9@L476-L480 | lower half
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1206,9 +1208,9 @@ DEPS: par:gamma-facts
 ROUTES: -
 ROUTE_FOR: -
 EDGE: par:gamma-facts | source/paper.txt#thm1.8@L426-L440 | radicand 4-2Q*xi*s+xi^2*s^2>0 for s<2/(xi*Q); signs of Q and xi
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1233,9 +1235,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L490-L497 | D_h is a continuous metric: D_h-topology equals the Euclidean topology (carrier change)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1256,20 +1258,21 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:1.1, def:dimQ, ext:standard-holder-dim, asm:setting
+DEPS: def:1.1, def:dimQ, ext:standard-holder-dim, ext:standard-hausdorff-measure, asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:1.1 | source/paper.txt#cor1.10@L497-L498 | D_h-length of a curve and D_h-rectifiable
 EDGE: def:dimQ | source/paper.txt#cor1.10@L497-L498 | dimension in the metric space (X,D_h)
 EDGE: ext:standard-holder-dim | source/paper.txt#cor1.10@L497-L498 | Lipschitz images do not raise dimension
 EDGE: asm:setting | source/paper.txt#cor1.10@L497-L498 | D_h a length-type metric with finite values
-TOPOLOGY_STATUS: PROPOSED
+EDGE: ext:standard-hausdorff-measure | source/paper.txt#cor1.10@L497-L498 | the Euclidean dimension of the parameter interval [0,len] is <= 1
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: G13 (S1): arc-length reparametrization and Lipschitz image; the paper's one-line proof asserts the dimension 'is 1' (only <=1 is needed; constant paths have dimension 0).
+NOTE: SOURCE_GAP: S1-G13 (the paper's one-line proof asserts that the D_h-Hausdorff dimension of a rectifiable curve 'is 1'; the arc-length reparametrization as a 1-Lipschitz surjection [0,len] -> image and the Lipschitz-image dimension bound are made explicit here; only <=1 is needed, constant paths have dimension 0).
 
 NODE: cor:1.10#apply-1.15
 KIND: step
@@ -1294,9 +1297,9 @@ EDGE: cor:1.10#rect-dim | source/paper.txt#cor1.10@L497-L498 | s<=1
 EDGE: cor:1.10#image-borel | source/paper.txt#cor1.10@L497-L498 | image is Borel so Theorem 1.8 applies
 EDGE: eq:1.15#h-monotone | source/paper.txt#cor1.10@L497-L498 | h(s)<=h(1) for s<=1
 EDGE: par:gamma-facts | source/paper.txt#cor1.10@L497-L498 | xi*Q<2 gives 1<2/(xi*Q); radicand xi^2-2Q*xi+4>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1324,9 +1327,9 @@ EDGE: asm:setting | source/paper.txt#cor1.10@L490-L496 | setting
 EDGE: def:1.1 | source/paper.txt#cor1.10@L490-L496 | D_h-length and rectifiable
 EDGE: aux:ballcontent | source/paper.txt#cor1.10@L490-L496 | Euclidean dimension via dimH
 EDGE: cor:1.10#apply-1.15 | source/paper.txt#cor1.10@L497-L498 | the proof
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1351,9 +1354,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L490-L496 | D_h finite continuous metric on C
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1380,9 +1383,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L490-L496 | setting
 EDGE: cor:1.10.rectifiable | source/paper.txt#cor1.10@L490-L496 | geodesics are rectifiable
 EDGE: cor:1.10#geodesic-rectifiable | source/paper.txt#cor1.10@L490-L496 | finite length
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1407,9 +1410,9 @@ DEPS: eq:1.5
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.5 | source/paper.txt#cor1.10@L503-L506 | definitions of Q and xi evaluated at gamma=sqrt(8/3)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1430,18 +1433,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: par:sqrt83-values, cor:1.10.rectifiable
+DEPS: par:sqrt83-values
 ROUTES: -
 ROUTE_FOR: -
-EDGE: par:sqrt83-values | source/paper.txt#cor1.10@L503-L506 | the parameter values
-EDGE: cor:1.10.rectifiable | source/paper.txt#cor1.10@L503-L506 | bound (1.17) at the specialised parameters
-TOPOLOGY_STATUS: PROPOSED
+EDGE: par:sqrt83-values | source/paper.txt#cor1.10@L503-L506 | the parameter values xi=1/sqrt6, Q=5/sqrt6 substituted into xi*(Q-xi+sqrt(xi^2-2*Q*xi+4))
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Arithmetic checked in S1 section 3. Overlaps the pre-marked exposition range L503-L512 only for the frozen range L503-L506.
+NOTE: SOURCE_GAP: S1-G14 (arithmetic (4+sqrt15)/6 stated at L504-L506 without display; checked in S1 section 3). Overlaps the pre-marked exposition range L503-L512 only for the frozen range L503-L506.
 
 NODE: cor:1.10.sqrt83
 KIND: theorem
@@ -1464,9 +1466,9 @@ ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.10@L503-L506 | setting at gamma=sqrt(8/3)
 EDGE: cor:1.10.rectifiable | source/paper.txt#cor1.10@L503-L506 | general bound (1.17)
 EDGE: cor:1.10#sqrt83-arith | source/paper.txt#cor1.10@L503-L506 | evaluate (1.17) at xi=1/sqrt6, Q=5/sqrt6
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1491,9 +1493,9 @@ DEPS: asm:setting
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.11@L523-L527 | D_h continuous metric so the open set U exists
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1521,9 +1523,9 @@ EDGE: thm:1.8.euclid | source/paper.txt#cor1.11@L520-L527 | 'from this and Theor
 EDGE: cor:1.11#boundary-borel | source/paper.txt#cor1.11@L520-L527 | X Borel
 EDGE: eq:1.15#h-monotone | source/paper.txt#cor1.11@L520-L527 | h(s)<=h(2) for s<=2
 EDGE: par:sqrt83-values | source/paper.txt#cor1.11@L520-L527 | xi*Q=5/6 so 2<12/5
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1548,13 +1550,13 @@ DEPS: par:sqrt83-values
 ROUTES: -
 ROUTE_FOR: -
 EDGE: par:sqrt83-values | source/paper.txt#cor1.11@L523-L527 | the parameter values
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Arithmetic checked in S1 section 3; the Mathematica comment at tex:L527 uses the inverse form and is consistent.
+NOTE: SOURCE_GAP: S1-G14 (the value (3+2 sqrt2)/3 is stated at L528 without display; arithmetic checked in S1 section 3; the Mathematica comment at tex:L527 uses the inverse form and is consistent).
 
 NODE: cor:1.11
 KIND: theorem
@@ -1571,16 +1573,17 @@ FROZEN_FILE: LQGMetricKPZ/Frozen/Anchors/cor_1_11_of_dGamma.lean
 FROZEN_DECL: LQGMetricKPZ.cor_1_11_of_dGamma
 FROZEN_ANCHOR_ID: thm.cor_1_11_of_dGamma.v1
 FROZEN_ABI_SHA256: 2fb4a74ed6b76e1edd8d826d79e5a8eb230b3ad376066495969b6652115ce588
-DEPS: asm:setting, def:dimQ, cor:1.11#apply-1.15, cor:1.11#arith
+DEPS: asm:setting, def:dimQ, aux:ballcontent, cor:1.11#apply-1.15, cor:1.11#arith
 ROUTES: -
 ROUTE_FOR: -
 EDGE: asm:setting | source/paper.txt#cor1.11@L523-L527 | setting at gamma=sqrt(8/3)
 EDGE: def:dimQ | source/paper.txt#cor1.11@L520-L527 | quantum dimension of the boundary
 EDGE: cor:1.11#apply-1.15 | source/paper.txt#cor1.11@L520-L527 | Theorem 1.8 bound
 EDGE: cor:1.11#arith | source/paper.txt#cor1.11@L523-L527 | value h(2)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: aux:ballcontent | source/paper.txt#cor1.11@L523-L527 | Euclidean dimension of the boundary via dimH (AUTO-2)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1593,693 +1596,721 @@ KIND: heading
 SOURCE: source/paper.txt#heading-L200@L200-L200
 DISPOSITION: EXCLUDED
 REASON: section heading, no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L201:GM19c
 KIND: citation
 SOURCE: source/paper.txt#cite-L201-GM19c@L201-L201
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution; no proof in the corpus uses its content (the axiom list and construction are replaced by asm:setting and ext:gm19c-thm1.2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L206:GM19b
 KIND: citation
 SOURCE: source/paper.txt#cite-L206-GM19b@L206-L206
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution; no proof in the corpus uses its content (general-domain axioms; R1 fixes U=C)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L206:GM19c
 KIND: citation
 SOURCE: source/paper.txt#cite-L206-GM19c@L206-L206
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution; no proof in the corpus uses its content (whole-plane axiom list; content modelled in asm:setting)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:definition:1.1
 KIND: definition
 SOURCE: source/paper.txt#definition-1.1@L210-L210
 DISPOSITION: NODE def:1.1
 REASON: Definition 1.1 (length, length space, internal metric, continuous metric) is the single definition node def:1.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.4
 KIND: display
 SOURCE: source/paper.txt#eq-1.4@L227-L227
 DISPOSITION: NODE def:1.1
 REASON: display (1.4) internal metric is a bullet of Definition 1.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.5
 KIND: display
 SOURCE: source/paper.txt#eq-1.5@L239-L239
 DISPOSITION: NODE eq:1.5, par:gamma-facts
 REASON: display (1.5) defines Q,xi; the derived parameter facts used tacitly are par:gamma-facts
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L242:DG18
 KIND: citation
 SOURCE: source/paper.txt#cite-L242-DG18@L242-L242
 DISPOSITION: NODE ext:dg18-dgamma, ext:dzz18-dgamma
 REASON: d_gamma>2 is imported from [DG18, DZZ18, GHS17]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L246:DDDF19
 KIND: citation
 SOURCE: source/paper.txt#cite-L246-DDDF19@L246-L246
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution; no proof in the corpus uses its content (explicit construction is not needed: only the axiomatic definition is used, paper.txt L201-L203)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L246:DG16
 KIND: citation
 SOURCE: source/paper.txt#cite-L246-DG16@L246-L246
 DISPOSITION: EXCLUDED
 REASON: historical remark that the metric is built from e^{xi h} (footnote reference); no proof uses it
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:definition:1.2
 KIND: definition
 SOURCE: source/paper.txt#definition-1.2@L248-L248
 DISPOSITION: NODE asm:setting
 REASON: Definition 1.2 (the gamma-LQG metric axioms I-IV) is the standing setting asm:setting (R1, R6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.6
 KIND: display
 SOURCE: source/paper.txt#eq-1.6@L271-L271
 DISPOSITION: NODE asm:setting
 REASON: Weyl scaling display is part of Axiom III, hence of asm:setting
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.7
 KIND: display
 SOURCE: source/paper.txt#eq-1.7@L280-L280
 DISPOSITION: NODE asm:setting
 REASON: conformal coordinate change display is part of Axiom IV, hence of asm:setting
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L282:DDDF19
 KIND: citation
 SOURCE: source/paper.txt#cite-L282-DDDF19@L282-L282
 DISPOSITION: EXCLUDED
 REASON: citation used only for attribution; no proof in the corpus uses its content (list of works behind Theorem 1.3; the usable content is ext:gm19c-thm1.2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.3
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.3@L284-L284
 DISPOSITION: NODE thm:1.3, thm:1.3#reexport, ext:gm19c-thm1.2
 REASON: Theorem 1.3 statement root, R6 bridge step and the cited external theorem
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L286:GM19c
 KIND: citation
 SOURCE: source/paper.txt#cite-L286-GM19c@L286-L286
 DISPOSITION: NODE ext:gm19c-thm1.2
 REASON: [GM19c, Theorem 1.2] is the external leaf of Theorem 1.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L290:GM19c
 KIND: citation
 SOURCE: source/paper.txt#cite-L290-GM19c@L290-L290
 DISPOSITION: EXCLUDED
 REASON: [GM19c, Remark 1.5] transfers D_h to general domains U; outside R1 (U=C) and used by no root
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L293:GM19b
 KIND: citation
 SOURCE: source/paper.txt#cite-L293-GM19b@L293-L293
 DISPOSITION: EXCLUDED
 REASON: [GM19b, Theorem 1.1] (Axiom IV for general conformal maps) is outside R1 (U=C); no proof uses it
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:heading:L302
 KIND: heading
 SOURCE: source/paper.txt#heading-L302@L302-L302
 DISPOSITION: EXCLUDED
 REASON: section heading, no mathematical content
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.8
 KIND: display
 SOURCE: source/paper.txt#eq-1.8@L307-L307
 DISPOSITION: NODE eq:1.8, aux:ballcontent
 REASON: display (1.8) is the Hausdorff content definition; bridge to dimH is aux:ballcontent (AUTO-2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.4
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.4@L322-L322
 DISPOSITION: NODE thm:1.4.det, thm:1.4.indep, thm:1.4#indep-reduce, aux:dimQ-finite
 REASON: statement split into deterministic and random (R2) anchors; the proof (Section 3) is thm:1.4#proof (slice C)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.9
 KIND: display
 SOURCE: source/paper.txt#eq-1.9@L325-L325
 DISPOSITION: NODE thm:1.4.det, thm:1.4.indep
 REASON: display (1.9) is the conclusion of Theorem 1.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L332:MS15
 KIND: citation
 SOURCE: source/paper.txt#cite-L332-MS15@L332-L332
 DISPOSITION: EXCLUDED
 REASON: comparison with the KPZ formula (1.2) and [MS16a] (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L334:MS16a
 KIND: citation
 SOURCE: source/paper.txt#cite-L334-MS16a@L334-L334
 DISPOSITION: EXCLUDED
 REASON: comparison with the KPZ formula (1.2) and [MS16a] (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L337:DS11
 KIND: citation
 SOURCE: source/paper.txt#cite-L337-DS11@L337-L337
 DISPOSITION: EXCLUDED
 REASON: reference for basic properties of circle averages; the used properties enter through ext:ds11-circleavg-indep (slice B) and ext:base-circleavg-version
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L340:HMP10
 KIND: citation
 SOURCE: source/paper.txt#cite-L340-HMP10@L340-L340
 DISPOSITION: EXCLUDED
 REASON: attribution of the definition of thick points; the definition itself is def:thickPts; HMP10 lemmas used in the proofs are slice E
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.10
 KIND: display
 SOURCE: source/paper.txt#eq-1.10@L342-L342
 DISPOSITION: NODE def:thickPts, aux:circleAvgVersion, aux:circleAvgVersion#add-continuous, aux:version-unique
 REASON: display (1.10) is the thick-point definition; AUTO-3 version, existence and uniqueness of versions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L345:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite-L345-GHM15@L345-L345
 DISPOSITION: NODE ghm15:thm4.1.lower
 REASON: [GHM15, Theorem 4.1] is the Euclidean thick-point dimension (1.11), owned by slice E (lower bound only, AUTO-17)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.11
 KIND: display
 SOURCE: source/paper.txt#eq-1.11@L350-L350
 DISPOSITION: NODE ghm15:thm4.1.lower
 REASON: display (1.11) is the Euclidean thick-point dimension; node owned by slice E
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.5
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.5@L355-L355
 DISPOSITION: NODE thm:1.5.det, thm:1.5.indep, thm:1.5#indep-reduce
 REASON: statement split into deterministic and random (R2) anchors; proof is thm:1.5#proof (slice B)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.12
 KIND: display
 SOURCE: source/paper.txt#eq-1.12@L361-L361
 DISPOSITION: NODE thm:1.5.det, thm:1.5.indep
 REASON: display (1.12) is the conclusion of Theorem 1.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:corollary:1.6
 KIND: corollary
 SOURCE: source/paper.txt#corollary-1.6@L367-L367
 DISPOSITION: NODE cor:1.6.det, cor:1.6.indep, cor:1.6#alpha-star, cor:1.6#select-root, cor:1.6#indep-reduce
 REASON: Corollary 1.6 anchors and derivation steps
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.13
 KIND: display
 SOURCE: source/paper.txt#eq-1.13@L370-L370
 DISPOSITION: NODE cor:1.6.det, cor:1.6.indep
 REASON: display (1.13) is the conclusion of Corollary 1.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:corollary:1.7
 KIND: corollary
 SOURCE: source/paper.txt#corollary-1.7@L375-L375
 DISPOSITION: NODE cor:1.7, cor:1.7#apply-1.6, cor:1.7#value-d
 REASON: Corollary 1.7 anchor and derivation steps
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L379:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite-L379-GHM15@L379-L379
 DISPOSITION: EXCLUDED
 REASON: footnote 4: [GHM15, Thm 4.1] is for a zero-boundary GFF and the whole-plane case follows by local absolute continuity; AUTO-17 proves the whole-plane statement directly in ghm15:thm4.1.lower, so the footnote is not a dependency
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:figure:1
 KIND: display
 SOURCE: source/paper.txt#figure-1@L387-L387
 DISPOSITION: EXCLUDED
 REASON: Figure 1 and caption (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L397:Kah85
 KIND: citation
 SOURCE: source/paper.txt#cite-L397-Kah85@L397-L397
 DISPOSITION: EXCLUDED
 REASON: remark on full-dimension thick points (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L398:DS11
 KIND: citation
 SOURCE: source/paper.txt#cite-L398-DS11@L398-L398
 DISPOSITION: EXCLUDED
 REASON: remark on full-dimension thick points (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L402:MS16d
 KIND: citation
 SOURCE: source/paper.txt#cite-L402-MS16d@L402-L402
 DISPOSITION: EXCLUDED
 REASON: motivation for Theorem 1.8 (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:theorem:1.8
 KIND: theorem
 SOURCE: source/paper.txt#theorem-1.8@L405-L405
 DISPOSITION: NODE thm:1.8.quantum, thm:1.8.euclid
 REASON: statement split into (1.14) and (1.15) anchors (AUTO-14); proofs are thm:1.8.quantum#proof and thm:1.8.euclid#proof (slice C)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.14
 KIND: display
 SOURCE: source/paper.txt#eq-1.14@L418-L418
 DISPOSITION: NODE thm:1.8.quantum
 REASON: display (1.14)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.15
 KIND: display
 SOURCE: source/paper.txt#eq-1.15@L439-L439
 DISPOSITION: NODE thm:1.8.euclid, eq:1.15#h-monotone
 REASON: display (1.15); the monotonicity of its bound function is used by Cor 1.10 and 1.11
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L449:HMP10
 KIND: citation
 SOURCE: source/paper.txt#cite-L449-HMP10@L449-L449
 DISPOSITION: EXCLUDED
 REASON: optimality discussion and comparison with [Aru15] (exposition; no proof uses it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L463:Aru15
 KIND: citation
 SOURCE: source/paper.txt#cite-L463-Aru15@L463-L463
 DISPOSITION: EXCLUDED
 REASON: optimality discussion and comparison with [Aru15] (exposition; no proof uses it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L465:MS16c
 KIND: citation
 SOURCE: source/paper.txt#cite-L465-MS16c@L465-L465
 DISPOSITION: EXCLUDED
 REASON: optimality discussion and comparison with [Aru15] (exposition; no proof uses it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L467:Aru15
 KIND: citation
 SOURCE: source/paper.txt#cite-L467-Aru15@L467-L467
 DISPOSITION: EXCLUDED
 REASON: optimality discussion and comparison with [Aru15] (exposition; no proof uses it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L468:Aru15
 KIND: citation
 SOURCE: source/paper.txt#cite-L468-Aru15@L468-L468
 DISPOSITION: EXCLUDED
 REASON: optimality discussion and comparison with [Aru15] (exposition; no proof uses it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:remark:1.9
 KIND: claim
 SOURCE: source/paper.txt#remark-1.9@L471-L471
 DISPOSITION: NODE rem:1.9, rem:1.9#exponents-countable, rem:1.9#upper, rem:1.9#lower, dfg19:thm1.7.holder
 REASON: Remark 1.9: anchor (1.16), derivation steps and the cited Hoelder theorem (slice E)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.16
 KIND: display
 SOURCE: source/paper.txt#eq-1.16@L478-L478
 DISPOSITION: NODE rem:1.9
 REASON: display (1.16) is the conclusion of Remark 1.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L487:MQ18
 KIND: citation
 SOURCE: source/paper.txt#cite-L487-MQ18@L487-L487
 DISPOSITION: EXCLUDED
 REASON: motivation for Corollary 1.10 (exposition)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:corollary:1.10
 KIND: corollary
 SOURCE: source/paper.txt#corollary-1.10@L490-L490
 DISPOSITION: NODE cor:1.10.rectifiable, cor:1.10.geodesic, cor:1.10#geodesic-rectifiable
 REASON: Corollary 1.10 split into rectifiable and geodesic anchors (AUTO-6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:eq:1.17
 KIND: display
 SOURCE: source/paper.txt#eq-1.17@L492-L492
 DISPOSITION: NODE cor:1.10.rectifiable, cor:1.10.geodesic
 REASON: display (1.17) is the bound in Corollary 1.10
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:proof:L497
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L497@L497-L497
 DISPOSITION: NODE cor:1.10#rect-dim, cor:1.10#image-borel, cor:1.10#apply-1.15, eq:1.15#h-monotone
 REASON: one-line proof expanded: rectifiable curve dimension <=1, Borel image, application of (1.15), monotonicity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L501:GP19
 KIND: citation
 SOURCE: source/paper.txt#cite-L501-GP19@L501-L501
 DISPOSITION: EXCLUDED
 REASON: comparison of the bound (1.17) with [GP19, Corollary 2.7] (exposition; no proof uses it)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L503:GP19
 KIND: citation
 SOURCE: source/paper.txt#cite-L503-GP19@L503-L503
 DISPOSITION: EXCLUDED
 REASON: comparison with [GP19] and plug-in remark (exposition; the sqrt(8/3) value is root cor_1_10_sqrt83_of_dGamma)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L511:DG18
 KIND: citation
 SOURCE: source/paper.txt#cite-L511-DG18@L511-L511
 DISPOSITION: EXCLUDED
 REASON: comparison with [GP19] and plug-in remark (exposition; the sqrt(8/3) value is root cor_1_10_sqrt83_of_dGamma)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L520:MS15
 KIND: citation
 SOURCE: source/paper.txt#cite-L520-MS15@L520-L520
 DISPOSITION: EXCLUDED
 REASON: Brownian-disk identification of complementary components; by R3 its consequence is a hypothesis of cor:1.11, not a node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L520:Bet15
 KIND: citation
 SOURCE: source/paper.txt#cite-L520-Bet15@L520-L520
 DISPOSITION: EXCLUDED
 REASON: [Bet15, Theorem 3] (quantum dimension of disk boundary at most 2); by R3 its consequence is a hypothesis of cor:1.11, not a node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:corollary:1.11
 KIND: corollary
 SOURCE: source/paper.txt#corollary-1.11@L523-L523
 DISPOSITION: NODE cor:1.11, cor:1.11#boundary-borel, cor:1.11#apply-1.15, cor:1.11#arith, par:sqrt83-values
 REASON: Corollary 1.11 anchor and derivation steps (R3, R7)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:remark:1.12
 KIND: claim
 SOURCE: source/paper.txt#remark-1.12@L529-L529
 DISPOSITION: EXCLUDED
 REASON: Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md section 2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L529:Gwy19
 KIND: citation
 SOURCE: source/paper.txt#cite-L529-Gwy19@L529-L529
 DISPOSITION: EXCLUDED
 REASON: Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md section 2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L532:Gwy19
 KIND: citation
 SOURCE: source/paper.txt#cite-L532-Gwy19@L532-L532
 DISPOSITION: EXCLUDED
 REASON: Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md section 2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L539:MS16d
 KIND: citation
 SOURCE: source/paper.txt#cite-L539-MS16d@L539-L539
 DISPOSITION: EXCLUDED
 REASON: Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md section 2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:heading:L545
 KIND: heading
 SOURCE: source/paper.txt#heading-L545@L545-L545
 DISPOSITION: EXCLUDED
 REASON: section 1.4 outline and notation (notation is tracked in CONVENTIONS)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L548:GHM15
 KIND: citation
 SOURCE: source/paper.txt#cite-L548-GHM15@L548-L548
 DISPOSITION: EXCLUDED
 REASON: section 1.4 outline and notation (notation is tracked in CONVENTIONS)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:cite:L558:Bet15
 KIND: citation
 SOURCE: source/paper.txt#cite-L558-Bet15@L558-L558
 DISPOSITION: EXCLUDED
-REASON: section 1.4 outline and notation (notation is tracked in CONVENTIONS)
-COVERAGE_STATUS: PROPOSED
+REASON: footnote 5 (L557-L561): [Bet15, Theorem 3] gives quantum dimension 2 w.r.t. the internal metric, hence at most 2 w.r.t. D_h; by R3 its consequence is a hypothesis of cor:1.11 (dim^gamma of the boundary <= 2), not a node
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L303:dimension-defs
 KIND: definition
 SOURCE: source/paper.txt#L303@L303-L314
 DISPOSITION: NODE def:dimQ, eq:1.8, aux:ballcontent
 REASON: definitions of Euclidean and quantum dimension (unlabeled paragraph after (1.8)); carrier change to dimH is aux:ballcontent
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L317:random-independent-X
 KIND: claim
 SOURCE: source/paper.txt#L317@L317-L321
 DISPOSITION: NODE thm:1.4#indep-reduce, thm:1.5#indep-reduce, cor:1.6#indep-reduce
 REASON: 'random Borel set independent from h is equivalent to deterministic': R2 product-space reduction
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L329:kpz-matching
 KIND: claim
 SOURCE: source/paper.txt#L329@L329-L335
 DISPOSITION: EXCLUDED
 REASON: observation matching (1.9) with (1.2) and the sqrt(8/3) comparison (exposition; pre-marked L329-L335)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L336:circleavg-notation
 KIND: definition
 SOURCE: source/paper.txt#L336@L336-L338
 DISPOSITION: NODE aux:circleAvgVersion, aux:circleAvgVersion#add-continuous, aux:version-unique, def:thickPts
 REASON: notation h_eps(z) for circle averages: AUTO-3 version, existence and a.s. uniqueness
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L372:cor1.7-proof
 KIND: proof-region
 SOURCE: source/paper.txt#L372@L372-L374
 DISPOSITION: NODE cor:1.7#apply-1.6, cor:1.7#value-d
 REASON: derivation of Cor 1.7 from Cor 1.6 with X=U and identification of d_gamma
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L448:optimality-claims
 KIND: claim
 SOURCE: source/paper.txt#L448@L448-L457
 DISPOSITION: EXCLUDED
 REASON: optimality of the bounds of Theorem 1.8 for X=T^alpha (exposition, pre-marked L448-L470; feeds no root)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L481:strictness
 KIND: claim
 SOURCE: source/paper.txt#L481@L481-L484
 DISPOSITION: EXCLUDED
 REASON: 'the bounds of Theorem 1.8 are strictly better than (1.16) except in degenerate cases' (comparison; feeds no current root; verified in S1 section 3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L485:geodesic-motivation
 KIND: claim
 SOURCE: source/paper.txt#L485@L485-L489
 DISPOSITION: EXCLUDED
 REASON: expository remark on geodesics and the MQ18 dimension bound (pre-marked L485-L489)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L503:sqrt83-value
 KIND: claim
 SOURCE: source/paper.txt#L503@L503-L506
 DISPOSITION: NODE cor:1.10.sqrt83, cor:1.10#sqrt83-arith, par:sqrt83-values
 REASON: the value (4+sqrt15)/6 for gamma=sqrt(8/3) is the root cor_1_10_sqrt83_of_dGamma (frozen range L503-L506 overlaps the pre-marked exposition range L503-L512, which only excludes the surrounding comparison with GP19)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L513:ball-boundary-bound
 KIND: claim
 SOURCE: source/paper.txt#L513@L513-L522
 DISPOSITION: NODE cor:1.11#apply-1.15
 REASON: derivation of a non-trivial bound for boundary components 'from this and Theorem 1.8'; the quantum-dimension fact from Bet15 is an R3 hypothesis
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-A/sonnet
 
 ITEM: inv:L546:outline
 KIND: claim
 SOURCE: source/paper.txt#L546@L546-L552
 DISPOSITION: EXCLUDED
 REASON: section outline (pre-marked L545-L569)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
+REVIEWER: reviewer-A/sonnet
+
+ITEM: inv:L557:footnote-5
+KIND: claim
+SOURCE: source/paper.txt#L557@L557-L561
+DISPOSITION: EXCLUDED
+REASON: footnote 5 to Cor 1.11 (internal-metric quantum dimension 2 implies dimension at most 2 w.r.t. D_h; lower bound unwritten): by R3 this is the hypothesis dim^gamma(boundary) <= 2 of cor:1.11, not a node; the pre-marked range L545-L569 does not cover it as an outline item
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
 REVIEWER: -
+
+ITEM: inv:L553:notation
+KIND: definition
+SOURCE: source/paper.txt#L553@L553-L556
+DISPOSITION: EXCLUDED
+REASON: Section 1.4 basic notation (N, discrete intervals, O and o, neighbourhoods B_r(X), L565-L567); notation is tracked in CONVENTIONS (pre-marked L545-L569); no proof depends on it as a claim
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
+REVIEWER: -
+
+ITEM: inv:L295:constant-choice
+KIND: claim
+SOURCE: source/paper.txt#L295@L295-L301
+DISPOSITION: EXCLUDED
+REASON: the gamma-LQG metric is fixed only up to a deterministic multiplicative constant, chosen arbitrarily; 'the choice will not play any role'. Covered by asm:setting (D is any strong gamma-LQG metric) and by the constant quantifier of thm:1.3; no proof uses a normalization
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
+REVIEWER: -
+
 
 ## Report
 
