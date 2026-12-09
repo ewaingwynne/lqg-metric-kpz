@@ -8,7 +8,7 @@ import LQGMetricKPZ.Infrastructure.Energy.Measurability
 `E energy_b(ν_n) ≤ M`, a Paley–Zygmund argument gives events `G_n` of probability
 `≥ (8(M+1))⁻¹`; the event `G = limsup G_n` (measurable, positive probability) is the exported event.
 On `G`, a subsequence of the normalised `ν_n` converges weakly (`Energy.Limit`) to a probability
-measure charging `⋂ F j` fully with finite energy.
+measure charging `⋂ j, F j ω` fully with finite energy.
 -/
 
 open MeasureTheory ENNReal NNReal Filter Topology
@@ -128,21 +128,21 @@ lemma meas_ge_le_inv {f : Ω → ℝ≥0∞} (hf : Measurable f) {m s : ℝ≥0}
 /-- **Weak-limit lemma** (G-A7, "the usual argument"; HMP Lemma 3.4 / GHM §3.4 steps 7-8).
 
 `ν n ω` are random finite measures on `ℂ`, measurable in `ω` (for the Giry σ-algebra), supported in
-the compact `K`, with `ν n ω` supported in the closed set `F j` for `n ≥ j`, `E[ν n ℂ] = 1`,
+the compact `K`, with `ν n ω` supported in the closed set `F j ω` (random closed sets) for `n ≥ j`, `E[ν n ℂ] = 1`,
 `E[(ν n ℂ)²] ≤ M` and `E[energy b (ν n)] ≤ M`.  Then there is a measurable event `G` with
 `P G ≥ (8 (M+1))⁻¹ > 0` such that for every `ω ∈ G` there is a probability measure `ν'` supported
-on `K`, with `ν' (⋂ j, F j) = 1` and finite `b`-energy.  (`G` is `limsup_n {1/2 < ν n ℂ < 16(M+1),
+on `K`, with `ν' (⋂ j, F j ω) = 1` and finite `b`-energy.  (`G` is `limsup_n {1/2 < ν n ℂ < 16(M+1),
 energy b (ν n) < 16 (M+1)²}`.) -/
-theorem exists_event_weak_limit {K : Set ℂ} (hK : IsCompact K) {F : ℕ → Set ℂ}
-    (hF : ∀ j, IsClosed (F j)) {b : ℝ} (hb : 0 < b) {M : ℝ≥0}
+theorem exists_event_weak_limit {K : Set ℂ} (hK : IsCompact K) {F : ℕ → Ω → Set ℂ}
+    (hF : ∀ j ω, IsClosed (F j ω)) {b : ℝ} (hb : 0 < b) {M : ℝ≥0}
     (ν : ℕ → Ω → Measure ℂ) (hfin : ∀ n ω, IsFiniteMeasure (ν n ω))
     (hmeas : ∀ n, Measurable (ν n)) (hsuppK : ∀ n ω, ν n ω Kᶜ = 0)
-    (hsuppF : ∀ j n ω, j ≤ n → ν n ω (F j)ᶜ = 0)
+    (hsuppF : ∀ j n ω, j ≤ n → ν n ω (F j ω)ᶜ = 0)
     (hmean : ∀ n, ∫⁻ ω, ν n ω Set.univ ∂P = 1)
     (hsq : ∀ n, ∫⁻ ω, (ν n ω Set.univ) ^ 2 ∂P ≤ M)
     (hen : ∀ n, ∫⁻ ω, energy b (ν n ω) ∂P ≤ M) :
     ∃ G : Set Ω, MeasurableSet G ∧ ((8 : ℝ≥0∞) * ((M + 1 : ℝ≥0) : ℝ≥0∞))⁻¹ ≤ P G ∧
-      ∀ ω ∈ G, ∃ π : Measure ℂ, IsProbabilityMeasure π ∧ π Kᶜ = 0 ∧ π (⋂ j, F j) = 1 ∧
+      ∀ ω ∈ G, ∃ π : Measure ℂ, IsProbabilityMeasure π ∧ π Kᶜ = 0 ∧ π (⋂ j, F j ω) = 1 ∧
         energy b π < ⊤ := by
   set M₁ : ℝ≥0 := M + 1 with hM₁
   have hM₁0 : 0 < M₁ := by positivity
@@ -253,11 +253,11 @@ theorem exists_event_weak_limit {K : Set ℂ} (hK : IsCompact K) {F : ℕ → Se
         _ = 4 * ((M₁ : ℝ≥0∞) * L) := by norm_num
     have hμK : ∀ k, μ k Kᶜ = 0 := fun k => by
       simp [μ, hsuppK]
-    have hμF : ∀ j, ∀ᶠ k in atTop, μ k (F j)ᶜ = 0 := fun j => by
+    have hμF : ∀ j, ∀ᶠ k in atTop, μ k (F j ω)ᶜ = 0 := fun j => by
       filter_upwards [eventually_ge_atTop j] with k hk
       simp [μ, hsuppF j (φ k) ω ((hk.trans (hφ.id_le k)))]
     obtain ⟨π, hπ, hπK, hπF, hπE⟩ :=
-      exists_weakLimit_measure_energy hK hF hb (E := 4 * ((M₁ : ℝ≥0∞) * L)) μ hμ hμK hμE hμF
+      exists_weakLimit_measure_energy hK (fun j => hF j ω) hb (E := 4 * ((M₁ : ℝ≥0∞) * L)) μ hμ hμK hμE hμF
     refine ⟨π, hπ, hπK, hπF, lt_of_le_of_lt hπE ?_⟩
     exact ENNReal.mul_lt_top (by simp) (ENNReal.mul_lt_top (by simp) (by simp))
 
