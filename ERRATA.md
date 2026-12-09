@@ -16,6 +16,14 @@
 
 ## AUTO decisions (retroactive veto)
 
+- **R5 (2026-12-09, M1+M2 packet).** The statement surface `review/plans/M2-surface-draft.lean.txt`
+  (sha256 e54af23fc42ad794c4876e36db4f0ec385ce9423f87c2a65e9b0734bb1835354; 2 definitions + 18 theorems) is
+  approved as is (`review/approvals/M1-M2.md`).
+- **R6 (2026-12-09, S1-Q1).** `thm_1_3` re-exports the base `theorem12_proved` for `IsStrongLQGMetric`; the two
+  differences from Def 1.2 (no rotations in Axiom IV; locality as measurability) are recorded as a deviation.
+- **R7 (2026-12-09, S1-Q6).** Cor 1.11 uses the closed ball `{w : D_h(z,w) ≤ s}`: components of `{s < D_h(z,·)}`,
+  boundary `frontier C`.
+
 - **AUTO-1.** Adopt the base pins (Lean v4.34.0-rc2, Mathlib a4c8ef0a) and a non-module layout
   (the base is not a module project); frozen-anchor checker runs with `--allow-non-module`.
 - **AUTO-2.** Dimensions via Mathlib `dimH`, with a proved lemma that the paper's ball-content
@@ -76,3 +84,5 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
 - **AUTO-18 (S3-Q5, 0–1 law, T1–T8, P1–P13).** Brownian tube positivity re-proved if the base closure is heavy;
   0–1 law via the base `QuantumZipper.ZeroOneCM.measure_preimage_eq_zero_or_one_of_ratShift`; (2.21) restricted
   to a bounded ball; half-open squares in ν_n; other local repairs as listed in `review/source-audit/S3.md`.
+- **AUTO-19 (BC).** The AUTO-2 bridge `ballDim_eq_dimH` carries `[Nonempty X]`. On an empty space no ball cover
+  indexed by ℕ exists, so the paper's content is `⊤`. The anchors apply it to `D.Space = ℂ` and to `ℂ`.
