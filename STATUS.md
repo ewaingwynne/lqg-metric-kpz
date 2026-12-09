@@ -1,6 +1,7 @@
 # Status
 
-Milestone: **M4 (proofs)** — M0–M3 done; surface frozen 2026-12-09 (tag `surface-v1`); dependency graph published
+Milestone: M9 complete (2026-12-09).
+**COMPLETE: all 18 theorem anchors and 2 definitions SEALED, PROVED and audited (AU-1..AU-7b); fresh-clone rebuild and full gate pass; tag `verified-full-build`. See RESULTS.md.**
 2026-12-09 (tag `depgraph-v1`: 251 nodes, 574 edges, 33 externals, 8 routes, 69 SOURCE_GAP notes, 298 coverage
 items of which 79 EXCLUDED; slice reviews A/B/C/E + global review `graph/reviews/global.review.md`, full gate passes).
 M4: `thm_1_3`, `hypotheses_satisfiable`, `exists_circleAvgVersion` SEALED and PROVED (fresh audits AU-1, AU-2: ACCEPT;
