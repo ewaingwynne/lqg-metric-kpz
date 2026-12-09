@@ -4,7 +4,7 @@ Milestone: **M4 (proofs)** — M0–M3 done; surface frozen 2026-12-09 (tag `sur
 2026-12-09 (tag `depgraph-v1`: 251 nodes, 574 edges, 33 externals, 8 routes, 69 SOURCE_GAP notes, 298 coverage
 items of which 79 EXCLUDED; slice reviews A/B/C/E + global review `graph/reviews/global.review.md`, full gate passes).
 M4: `thm_1_3`, `hypotheses_satisfiable`, `exists_circleAvgVersion` SEALED and PROVED (fresh audits AU-1, AU-2: ACCEPT;
-standard axioms). `remark_1_9` SEALED and PROVED (packet RN: Weyl/normalization reduction; audit AU-3 ACCEPT). `thm_1_8_quantum`, `thm_1_8_euclid` SEALED and PROVED (W1, W2, K1; audit AU-4 ACCEPT). Internal: GHM 3.13 (G1), GHM 3.15 + Lemma 2.3 (G2), Lemma 3.1 + Thm 1.4 lower half + dim^γ ℂ ≤ d_γ (K1). Running: T1 (perfect-point estimates).
+standard axioms). `remark_1_9` SEALED and PROVED (packet RN: Weyl/normalization reduction; audit AU-3 ACCEPT). `thm_1_8_quantum`, `thm_1_8_euclid` SEALED and PROVED (W1, W2, K1; audit AU-4 ACCEPT). Internal: GHM 3.13 (G1), GHM 3.15 + Lemma 2.3 (G2), Lemma 3.1 + Thm 1.4 lower half + dim^γ ℂ ≤ d_γ (K1). Cor 1.10 (3 anchors) and Cor 1.11 SEALED and PROVED (C1; audit AU-5 ACCEPT). T1 part 1, T2 landed; running: T1b (one/two-point estimates).
 
 - Toolchain v4.34.0-rc2 installed; Lake dependency `lean-formalizations` @ d9e0f7d resolved; Mathlib
   oleans from cache. Base closure (`LQGMetric.Assembly.MainFinal`) BUILT 2026-12-08 (7,549 jobs,
@@ -27,7 +27,7 @@ standard axioms). `remark_1_9` SEALED and PROVED (packet RN: Weyl/normalization 
 - M1 source audit S1 done (`review/source-audit/S1.md`, AUTO-3..7); S2 done (`review/source-audit/S2.md`,
   AUTO-8..13); S3 (GHM15 §3.4/§4, HMP10) running.
 
-DRAFT_ANCHORS: 12 (LQGMetricKPZ/Frozen/Anchors/*.lean except thm_1_3, hypotheses_satisfiable, exists_circleAvgVersion, remark_1_9, thm_1_8_quantum, thm_1_8_euclid)
+DRAFT_ANCHORS: 8 (LQGMetricKPZ/Frozen/Anchors/: thm_1_4_det, thm_1_4_indep, thm_1_5_det, thm_1_5_indep, cor_1_6_det, cor_1_6_indep, cor_1_7, prop_2_5)
 UNREGISTERED_SORRIES: 0
 DRAFT_IMPORT_VIOLATIONS: 0
-SEALED_THIS_TURN: 2 (LQGMetricKPZ.thm_1_8_quantum, LQGMetricKPZ.thm_1_8_euclid)
+SEALED_THIS_TURN: 4 (LQGMetricKPZ.cor_1_10_rectifiable, cor_1_10_geodesic, cor_1_10_sqrt83_of_dGamma, cor_1_11_of_dGamma)
