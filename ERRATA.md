@@ -100,3 +100,8 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
 - **AUTO-23 (global U4).** The proof of Lemma 2.2 applies Lemma 2.3 with ρ = ζ², which needs ζ < 1/√2 (Lemma 2.3
   holds for ρ < 1/2, AUTO-16). Lemma 2.2 is an internal step, not a frozen anchor, and only ζ → 0 is used, so
   its graph node carries ζ ∈ (0, 1/√2) (S1-P6a). No frozen statement is affected.
+- **AUTO-24 (G1, re-route keeping the statement).** GHM15 Lemma 3.13 (`ghm15:lem3.13`) is proved without HMP10
+  Prop 2.1 / Lemma A.4: Kolmogorov–Čentsov with the moment bound on the Hölder constant
+  (`countable_kolmogorov_chentsov`, dependency `BrownianMotion/Continuity/`) on unit blocks of each rescaled scale
+  band, plus Borel–Cantelli over the bands. Proved for the whole-plane GFF directly (no absolute-continuity transfer
+  from the zero-boundary field). `LQGMetricKPZ.Internal.circleAvg_modulus_ae` / `circleAvg_modulus_prob`.
