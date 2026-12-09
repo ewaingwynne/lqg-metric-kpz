@@ -30,7 +30,7 @@ theorem prop_2_5 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → ContM
       dimH (X ∩ thickPts (fun ε z => H ε z ω) α) / ENNReal.ofReal (xiGamma γ * (Q γ - α)) ≤
         dimQ (D (h ω)) (X ∩ thickPts (fun ε z => H ε z ω) α) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.prop_2_5 hγ0 hγ2 hD P hh hH hα
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -477,7 +477,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.prop_2_5",
         "export": "LQGMetricKPZ.Internal.prop_2_5"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "cf94ae2620e6f7062034420b918462b8cade20d56b94714d01a751384f3ea510",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
