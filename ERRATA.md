@@ -109,3 +109,10 @@ Recorded in PLAN.md §7 (M1); to be confirmed by the M1 source audits.
   AUTO-16 pair-free route: modulus exponent β = 1/3 (G1), net of mesh δ^{3/2}/2, same-centre BM tail 2δ⁵, and the
   scale grid ζ(j,i) = 2^{−j} + i·4^{−j} instead of ζ_n = n^{−q}. The route works for every r ∈ (0,1); the
   conclusion (ρ ∈ (0,1/2), constant 3√(10ρ)) is unchanged. `LQGMetricKPZ.Internal.lem23_circleAvg_continuity`.
+- **AUTO-26 (K2, re-route keeping the statement).** Prop 2.5 proved without the circle-average continuity estimate
+  (2.21) and without DFGPS Thm 1.7: covering balls are centred in the set, the lattice scale 1/n is chosen from the
+  Euclidean radius ρ (ρ/3 ≤ 1/n ≤ ρ/2, spacing 1/(8n)) so Lemma 2.2 applies at the lattice point itself, and
+  "D_h-small ⇒ Euclid-small" comes from compactness plus the length-space crossing. Lemma 2.7 uses the base annulus
+  B̄_{3s/4} → ∂B_{3s/2} in B_{2s} (another instance of DFGPS Prop 3.1) instead of ∂B_{7r/8}, ∂B_{5r/8}; Lemma 2.1 is
+  used in its sup form (S1 P4/P10). Graph nodes `lem:2.6#circleavg-continuity` and `prop:2.5#holder-step` are not
+  consumed on this route; the anchor statement is unchanged. `LQGMetricKPZ.Internal.prop_2_5`.
