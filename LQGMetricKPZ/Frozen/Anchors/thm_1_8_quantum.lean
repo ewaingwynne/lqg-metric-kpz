@@ -30,7 +30,7 @@ theorem thm_1_8_quantum {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC �
           (xiGamma γ * (Q γ - Real.sqrt (4 - 2 * (dimH X).toReal))))) ∧
       (ENNReal.ofReal (2 - γ ^ 2 / 2) ≤ dimH X → dimQ (D (h ω)) X ≤ ENNReal.ofReal (dGamma γ)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_8_quantum hγ0 hγ2 hD P hh
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

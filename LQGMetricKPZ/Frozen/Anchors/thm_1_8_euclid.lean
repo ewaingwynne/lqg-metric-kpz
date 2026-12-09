@@ -32,7 +32,7 @@ theorem thm_1_8_euclid {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC →
             + xiGamma γ ^ 2 * (dimQ (D (h ω)) X).toReal ^ 2)))) ∧
       (ENNReal.ofReal (2 / (xiGamma γ * Q γ)) ≤ dimQ (D (h ω)) X → dimH X ≤ 2) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.thm_1_8_euclid hγ0 hγ2 hD P hh
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

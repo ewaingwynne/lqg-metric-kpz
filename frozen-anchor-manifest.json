@@ -781,7 +781,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_8_euclid",
         "export": "LQGMetricKPZ.Internal.thm_1_8_euclid"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "d6c3406b9c4ab8425bd36bf142cb2a6cabb25d7ed141a2c7c31e21f0db7c2a38",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -824,7 +824,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.thm_1_8_quantum",
         "export": "LQGMetricKPZ.Internal.thm_1_8_quantum"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "9237e8e7aa081439de259c2f7f8c02a8a95c3225627bbda75520534d3fd08195",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
