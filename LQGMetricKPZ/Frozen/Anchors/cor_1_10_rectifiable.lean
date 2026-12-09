@@ -28,7 +28,7 @@ theorem cor_1_10_rectifiable {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : Dis
       dimH (η '' Icc a b) ≤ ENNReal.ofReal (xiGamma γ * (Q γ - xiGamma γ +
         Real.sqrt (xiGamma γ ^ 2 - 2 * Q γ * xiGamma γ + 4))) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.cor_1_10_rectifiable hγ0 hγ2 hD P hh
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

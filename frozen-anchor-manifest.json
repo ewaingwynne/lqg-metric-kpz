@@ -94,7 +94,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_10_geodesic",
         "export": "LQGMetricKPZ.Internal.cor_1_10_geodesic"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "5159eadfbb6468903374d736648e3ccd6f941891f68526b9924017ad9487fcd5",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -132,7 +132,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_10_rectifiable",
         "export": "LQGMetricKPZ.Internal.cor_1_10_rectifiable"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "724bdf11b96f22a742dfe003ca3ee808a0dc4926a0db6198725b50838d92082a",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -170,7 +170,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_10_sqrt83_of_dGamma",
         "export": "LQGMetricKPZ.Internal.cor_1_10_sqrt83_of_dGamma"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "4e52bbe6272398083dc9a55e092463b8716da9dfb83f85f8596187a4458bbb47",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
@@ -213,7 +213,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.cor_1_11_of_dGamma",
         "export": "LQGMetricKPZ.Internal.cor_1_11_of_dGamma"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "3b113f4f1b2ac05572792d4f43e617c58f2fa053228de8a74f42102154632c32",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {

@@ -31,7 +31,7 @@ theorem cor_1_11_of_dGamma (hd : dGamma (Real.sqrt (8 / 3)) = 4)
       dimH (frontier (connectedComponentIn {u | s < (D (h ω)).1 (z, u)} w)) ≤
         ENNReal.ofReal ((3 + 2 * Real.sqrt 2) / 3) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.cor_1_11_of_dGamma hd hD P hh z hs
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -29,7 +29,7 @@ theorem cor_1_10_sqrt83_of_dGamma (hd : dGamma (Real.sqrt (8 / 3)) = 4)
       (D (h ω)).len η a b ≠ ⊤ →
       dimH (η '' Icc a b) ≤ ENNReal.ofReal ((4 + Real.sqrt 15) / 6) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.cor_1_10_sqrt83_of_dGamma hd hD P hh
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
