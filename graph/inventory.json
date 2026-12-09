@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "inv:heading:L200",
+  "kind": "heading",
+  "start": 200,
+  "end": 200,
+  "note": "1.2 The definition of the LQG metric",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L201:GM19c",
+  "kind": "citation",
+  "start": 201,
+  "end": 201,
+  "note": "[GM19c]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L206:GM19b",
+  "kind": "citation",
+  "start": 206,
+  "end": 206,
+  "note": "[GM19b]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L206:GM19c",
+  "kind": "citation",
+  "start": 206,
+  "end": 206,
+  "note": "[GM19c]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:definition:1.1",
+  "kind": "definition",
+  "start": 210,
+  "end": 210,
+  "note": "Definition 1.1. Let (X, D) be a metric space.",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.4",
+  "kind": "display",
+  "start": 227,
+  "end": 227,
+  "note": "1.4",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.5",
+  "kind": "display",
+  "start": 239,
+  "end": 239,
+  "note": "1.5",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L242:DG18",
+  "kind": "citation",
+  "start": 242,
+  "end": 242,
+  "note": "[DG18, DZZ18, GHS17]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L246:DDDF19",
+  "kind": "citation",
+  "start": 246,
+  "end": 246,
+  "note": "[DDDF19, DFG+ 19, GM19c]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L246:DG16",
+  "kind": "citation",
+  "start": 246,
+  "end": 246,
+  "note": "[DG16, Footnote 2]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:definition:1.2",
+  "kind": "definition",
+  "start": 248,
+  "end": 248,
+  "note": "Definition 1.2 (The LQG metric). For an open set U ⊂ C, let D0 (U ) be the space of distri",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.6",
+  "kind": "display",
+  "start": 271,
+  "end": 271,
+  "note": "1.6",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.7",
+  "kind": "display",
+  "start": 280,
+  "end": 280,
+  "note": "1.7",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L282:DDDF19",
+  "kind": "citation",
+  "start": 282,
+  "end": 282,
+  "note": "[DDDF19, GM19d, DFG+ 19, GM19a, GM19c, GM19b]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:1.3",
+  "kind": "theorem",
+  "start": 284,
+  "end": 284,
+  "note": "Theorem 1.3. For each γ ∈ (0, 2), a γ-LQG metric exists and is unique up to a deterministi",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L286:GM19c",
+  "kind": "citation",
+  "start": 286,
+  "end": 286,
+  "note": "[GM19c, Theorem 1.2]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L290:GM19c",
+  "kind": "citation",
+  "start": 290,
+  "end": 290,
+  "note": "[GM19c, Remark 1.5]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L293:GM19b",
+  "kind": "citation",
+  "start": 293,
+  "end": 293,
+  "note": "[GM19b, Theorem 1.1]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L302",
+  "kind": "heading",
+  "start": 302,
+  "end": 302,
+  "note": "1.3 Main results",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.8",
+  "kind": "display",
+  "start": 307,
+  "end": 307,
+  "note": "1.8",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:1.4",
+  "kind": "theorem",
+  "start": 322,
+  "end": 322,
+  "note": "Theorem 1.4. Let X ⊂ U be a deterministic Borel set or a random Borel set independent from",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.9",
+  "kind": "display",
+  "start": 325,
+  "end": 325,
+  "note": "1.9",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L332:MS15",
+  "kind": "citation",
+  "start": 332,
+  "end": 332,
+  "note": "[MS15, MS16a, MS16b]",
+  "slice": "A",
+  "excluded": "comparison with the KPZ formula (1.2) and [MS16a] (exposition)"
+ },
+ {
+  "id": "inv:cite:L334:MS16a",
+  "kind": "citation",
+  "start": 334,
+  "end": 334,
+  "note": "[MS16a, Problem 9.5]",
+  "slice": "A",
+  "excluded": "comparison with the KPZ formula (1.2) and [MS16a] (exposition)"
+ },
+ {
+  "id": "inv:cite:L337:DS11",
+  "kind": "citation",
+  "start": 337,
+  "end": 337,
+  "note": "[DS11, Section 3.1]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L340:HMP10",
+  "kind": "citation",
+  "start": 340,
+  "end": 340,
+  "note": "[HMP10]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.10",
+  "kind": "display",
+  "start": 342,
+  "end": 342,
+  "note": "1.10",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L345:GHM15",
+  "kind": "citation",
+  "start": 345,
+  "end": 345,
+  "note": "[GHM15, Theorem 4.1]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.11",
+  "kind": "display",
+  "start": 350,
+  "end": 350,
+  "note": "1.11",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:theorem:1.5",
+  "kind": "theorem",
+  "start": 355,
+  "end": 355,
+  "note": "Theorem 1.5. Let X ⊂ U be a deterministic Borel set or a random Borel set independent from",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.12",
+  "kind": "display",
+  "start": 361,
+  "end": 361,
+  "note": "1.12",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:corollary:1.6",
+  "kind": "corollary",
+  "start": 367,
+  "end": 367,
+  "note": "Corollary 1.6. Let X ⊂ U be a deterministic Borel set or a random Borel set independent fr",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.13",
+  "kind": "display",
+  "start": 370,
+  "end": 370,
+  "note": "1.13",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:corollary:1.7",
+  "kind": "corollary",
+  "start": 375,
+  "end": 375,
+  "note": "Corollary 1.7. Almost surely, dimγH (U ) = dimγH Thγ = dγ .",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L379:GHM15",
+  "kind": "citation",
+  "start": 379,
+  "end": 379,
+  "note": "[GHM15, Theorem 4.1]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:figure:1",
+  "kind": "figure",
+  "start": 387,
+  "end": 387,
+  "note": "Figure 1: Graphs of the bounds of Theorem 1.8 in the case γ = 8/3 (for which dγ = 4). The",
+  "slice": "A",
+  "excluded": "Figure 1 and caption (exposition)"
+ },
+ {
+  "id": "inv:cite:L397:Kah85",
+  "kind": "citation",
+  "start": 397,
+  "end": 397,
+  "note": "[Kah85]",
+  "slice": "A",
+  "excluded": "remark on full-dimension thick points (exposition)"
+ },
+ {
+  "id": "inv:cite:L398:DS11",
+  "kind": "citation",
+  "start": 398,
+  "end": 398,
+  "note": "[DS11, Section 3.3]",
+  "slice": "A",
+  "excluded": "remark on full-dimension thick points (exposition)"
+ },
+ {
+  "id": "inv:cite:L402:MS16d",
+  "kind": "citation",
+  "start": 402,
+  "end": 402,
+  "note": "[MS16d]",
+  "slice": "A",
+  "excluded": "motivation for Theorem 1.8 (exposition)"
+ },
+ {
+  "id": "inv:theorem:1.8",
+  "kind": "theorem",
+  "start": 405,
+  "end": 405,
+  "note": "Theorem 1.8. Almost surely, for every Borel set X ⊂ U one has",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.14",
+  "kind": "display",
+  "start": 418,
+  "end": 418,
+  "note": "1.14",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.15",
+  "kind": "display",
+  "start": 439,
+  "end": 439,
+  "note": "1.15",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L449:HMP10",
+  "kind": "citation",
+  "start": 449,
+  "end": 449,
+  "note": "[HMP10]",
+  "slice": "A",
+  "excluded": "optimality discussion and comparison with [Aru15] (exposition; no proof uses it)"
+ },
+ {
+  "id": "inv:cite:L463:Aru15",
+  "kind": "citation",
+  "start": 463,
+  "end": 463,
+  "note": "[Aru15]",
+  "slice": "A",
+  "excluded": "optimality discussion and comparison with [Aru15] (exposition; no proof uses it)"
+ },
+ {
+  "id": "inv:cite:L465:MS16c",
+  "kind": "citation",
+  "start": 465,
+  "end": 465,
+  "note": "[MS16c]",
+  "slice": "A",
+  "excluded": "optimality discussion and comparison with [Aru15] (exposition; no proof uses it)"
+ },
+ {
+  "id": "inv:cite:L467:Aru15",
+  "kind": "citation",
+  "start": 467,
+  "end": 467,
+  "note": "[Aru15]",
+  "slice": "A",
+  "excluded": "optimality discussion and comparison with [Aru15] (exposition; no proof uses it)"
+ },
+ {
+  "id": "inv:cite:L468:Aru15",
+  "kind": "citation",
+  "start": 468,
+  "end": 468,
+  "note": "[Aru15, Question 7.4]",
+  "slice": "A",
+  "excluded": "optimality discussion and comparison with [Aru15] (exposition; no proof uses it)"
+ },
+ {
+  "id": "inv:remark:1.9",
+  "kind": "remark",
+  "start": 471,
+  "end": 471,
+  "note": "Remark 1.9. It is shown in [DFG+ 19, Theorem 1.7] that Dh is a.s. locally bi-Hölder conti",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.16",
+  "kind": "display",
+  "start": 478,
+  "end": 478,
+  "note": "1.16",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L487:MQ18",
+  "kind": "citation",
+  "start": 487,
+  "end": 487,
+  "note": "[MQ18]",
+  "slice": "A",
+  "excluded": "motivation for Corollary 1.10 (exposition)"
+ },
+ {
+  "id": "inv:corollary:1.10",
+  "kind": "corollary",
+  "start": 490,
+  "end": 490,
+  "note": "Corollary 1.10. Almost surely, the Euclidean Hausdorff dimension of every Dh -geodesic is ",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:1.17",
+  "kind": "display",
+  "start": 492,
+  "end": 492,
+  "note": "1.17",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L497",
+  "kind": "proof-region",
+  "start": 497,
+  "end": 497,
+  "note": "Proof. The Dh -Hausdorff dimension of a Dh -rectifiable curve is 1, so the result follows ",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L501:GP19",
+  "kind": "citation",
+  "start": 501,
+  "end": 501,
+  "note": "[GP19, Corollary 2.7]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L503:GP19",
+  "kind": "citation",
+  "start": 503,
+  "end": 503,
+  "note": "[GP19, Corollary 2.7]",
+  "slice": "A",
+  "excluded": "comparison with [GP19] and plug-in remark (exposition; the √(8/3) value is root cor_1_10_sqrt83_of_dGamma)"
+ },
+ {
+  "id": "inv:cite:L511:DG18",
+  "kind": "citation",
+  "start": 511,
+  "end": 511,
+  "note": "[DG18, GP19, Ang19]",
+  "slice": "A",
+  "excluded": "comparison with [GP19] and plug-in remark (exposition; the √(8/3) value is root cor_1_10_sqrt83_of_dGamma)"
+ },
+ {
+  "id": "inv:cite:L520:MS15",
+  "kind": "citation",
+  "start": 520,
+  "end": 520,
+  "note": "[MS15, LG19]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L520:Bet15",
+  "kind": "citation",
+  "start": 520,
+  "end": 520,
+  "note": "[Bet15, Theorem 3]",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:corollary:1.11",
+  "kind": "corollary",
+  "start": 523,
+  "end": 523,
+  "note": "Corollary 1.11. Let γ = 8/3 and fix z ∈ C and s > 0. Almost surely, the Euclidean",
+  "slice": "A",
+  "excluded": null
+ },
+ {
+  "id": "inv:remark:1.12",
+  "kind": "remark",
+  "start": 529,
+  "end": 529,
+  "note": "Remark 1.12. The more recent paper [Gwy19] computes the essential supremum of the Euclidea",
+  "slice": "A",
+  "excluded": "Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md §2)"
+ },
+ {
+  "id": "inv:cite:L529:Gwy19",
+  "kind": "citation",
+  "start": 529,
+  "end": 529,
+  "note": "[Gwy19]",
+  "slice": "A",
+  "excluded": "Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md §2)"
+ },
+ {
+  "id": "inv:cite:L532:Gwy19",
+  "kind": "citation",
+  "start": 532,
+  "end": 532,
+  "note": "[Gwy19]",
+  "slice": "A",
+  "excluded": "Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md §2)"
+ },
+ {
+  "id": "inv:cite:L539:MS16d",
+  "kind": "citation",
+  "start": 539,
+  "end": 539,
+  "note": "[MS16d]",
+  "slice": "A",
+  "excluded": "Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md §2)"
+ },
+ {
+  "id": "inv:heading:L545",
+  "kind": "heading",
+  "start": 545,
+  "end": 545,
+  "note": "1.4 Outline and basic notation",
+  "slice": "A",
+  "excluded": "§1.4 outline and notation (notation is tracked in CONVENTIONS)"
+ },
+ {
+  "id": "inv:cite:L548:GHM15",
+  "kind": "citation",
+  "start": 548,
+  "end": 548,
+  "note": "[GHM15, Section 5]",
+  "slice": "A",
+  "excluded": "§1.4 outline and notation (notation is tracked in CONVENTIONS)"
+ },
+ {
+  "id": "inv:cite:L558:Bet15",
+  "kind": "citation",
+  "start": 558,
+  "end": 558,
+  "note": "[Bet15, Theorem 3]",
+  "slice": "A",
+  "excluded": "§1.4 outline and notation (notation is tracked in CONVENTIONS)"
+ },
+ {
+  "id": "inv:heading:L570",
+  "kind": "heading",
+  "start": 570,
+  "end": 570,
+  "note": "2 Quantum dimension of the α-thick points",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L573",
+  "kind": "heading",
+  "start": 573,
+  "end": 573,
+  "note": "2.1 Estimates for the circle average process",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L575:GHM15",
+  "kind": "citation",
+  "start": 575,
+  "end": 575,
+  "note": "[GHM15]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L579:GHM15",
+  "kind": "citation",
+  "start": 579,
+  "end": 579,
+  "note": "[GHM15, Lemma 4.3]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.1",
+  "kind": "lemma",
+  "start": 582,
+  "end": 582,
+  "note": "Lemma 2.1. Let α ∈ R and ζ > 0. Almost surely, for each bounded Borel set X ⊂ C there exis",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.1",
+  "kind": "display",
+  "start": 586,
+  "end": 586,
+  "note": "2.1",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L592",
+  "kind": "proof-region",
+  "start": 592,
+  "end": 592,
+  "note": "Proof of Lemma 2.1. By definition,",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.2",
+  "kind": "display",
+  "start": 596,
+  "end": 596,
+  "note": "2.2",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.2",
+  "kind": "lemma",
+  "start": 606,
+  "end": 606,
+  "note": "Lemma 2.2. Let α ∈ R and ζ ∈ (0, 1). Almost surely, for each bounded Borel set X ⊂ C, ther",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.3",
+  "kind": "display",
+  "start": 614,
+  "end": 614,
+  "note": "2.3",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L618:GHM15",
+  "kind": "citation",
+  "start": 618,
+  "end": 618,
+  "note": "[GHM15, Lemma 3.15]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.3",
+  "kind": "lemma",
+  "start": 620,
+  "end": 620,
+  "note": "Lemma 2.3 ([GHM15]). Almost surely, for each bounded Borel set X ⊂ C and each ρ ∈ (0, 1/2)",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L620:GHM15",
+  "kind": "citation",
+  "start": 620,
+  "end": 620,
+  "note": "[GHM15]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L627",
+  "kind": "proof-region",
+  "start": 627,
+  "end": 627,
+  "note": "Proof of Lemma 2.2. By Lemma 2.1, it is a.s. the case that for each bounded Borel set X ⊂ ",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.4",
+  "kind": "display",
+  "start": 631,
+  "end": 631,
+  "note": "2.4",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L649",
+  "kind": "heading",
+  "start": 649,
+  "end": 649,
+  "note": "2.2 Upper bound for quantum dimension",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L654:MS17",
+  "kind": "citation",
+  "start": 654,
+  "end": 654,
+  "note": "[MS17, Proposition 2.8]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.4",
+  "kind": "lemma",
+  "start": 663,
+  "end": 663,
+  "note": "Lemma 2.4. For each p ∈ (0, 4dγ /γ 2 ) and each z ∈ C, we have",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.6",
+  "kind": "display",
+  "start": 665,
+  "end": 665,
+  "note": "2.6",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L673",
+  "kind": "proof-region",
+  "start": 673,
+  "end": 673,
+  "note": "Proof. The estimate for z = 0 is [DFG+ 19, Proposition 3.9] with cr = rξQ , U = B2 (0), an",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L679",
+  "kind": "proof-region",
+  "start": 679,
+  "end": 679,
+  "note": "Proof of Theorem 1.5, upper bound. Let ζ > 0 and define the set X α,ζ as in (2.1). Also le",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.7",
+  "kind": "display",
+  "start": 690,
+  "end": 690,
+  "note": "2.7",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.8",
+  "kind": "display",
+  "start": 699,
+  "end": 699,
+  "note": "2.8",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.9",
+  "kind": "display",
+  "start": 711,
+  "end": 711,
+  "note": "2.9",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.10",
+  "kind": "display",
+  "start": 723,
+  "end": 723,
+  "note": "2.10",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.11",
+  "kind": "display",
+  "start": 770,
+  "end": 770,
+  "note": "2.11",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.12",
+  "kind": "display",
+  "start": 780,
+  "end": 780,
+  "note": "2.12",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L787:DS11",
+  "kind": "citation",
+  "start": 787,
+  "end": 787,
+  "note": "[DS11, Section 3.1]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.13",
+  "kind": "display",
+  "start": 806,
+  "end": 806,
+  "note": "2.13",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.14",
+  "kind": "display",
+  "start": 815,
+  "end": 815,
+  "note": "2.14",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.15",
+  "kind": "display",
+  "start": 830,
+  "end": 830,
+  "note": "2.15",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L847",
+  "kind": "heading",
+  "start": 847,
+  "end": 847,
+  "note": "2.3 Lower bound for quantum dimension",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proposition:2.5",
+  "kind": "proposition",
+  "start": 851,
+  "end": 851,
+  "note": "Proposition 2.5. Assume that we are in the setting of Theorem 1.5. Almost surely, for ever",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.16",
+  "kind": "display",
+  "start": 854,
+  "end": 854,
+  "note": "2.16",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.6",
+  "kind": "lemma",
+  "start": 865,
+  "end": 865,
+  "note": "Lemma 2.6. Let U ⊂ C be a bounded open set and let ζ > 0. It holds with probability tendin",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.17",
+  "kind": "display",
+  "start": 870,
+  "end": 870,
+  "note": "2.17",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:2.7",
+  "kind": "lemma",
+  "start": 876,
+  "end": 876,
+  "note": "Lemma 2.7. For each ζ > 0 and each z ∈ C, it holds with superpolynomially high probability",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.18",
+  "kind": "display",
+  "start": 881,
+  "end": 881,
+  "note": "2.18",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L885",
+  "kind": "proof-region",
+  "start": 885,
+  "end": 885,
+  "note": "Proof. The estimate for z = 0 is an application of [DFG+ 19, Proposition 3.1] with cr = rξ",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L889",
+  "kind": "proof-region",
+  "start": 889,
+  "end": 889,
+  "note": "Proof of Lemma 2.6. By Lemma 2.7 and a union bound, it holds with superpolynomially high",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.19",
+  "kind": "display",
+  "start": 893,
+  "end": 893,
+  "note": "2.19",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.20",
+  "kind": "display",
+  "start": 903,
+  "end": 903,
+  "note": "2.20",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L904:GHM15",
+  "kind": "citation",
+  "start": 904,
+  "end": 904,
+  "note": "[GHM15, Lemma 3.13]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L905:HMP10",
+  "kind": "citation",
+  "start": 905,
+  "end": 905,
+  "note": "[HMP10, Proposition 2.1]",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.22",
+  "kind": "display",
+  "start": 916,
+  "end": 916,
+  "note": "2.22",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L928",
+  "kind": "proof-region",
+  "start": 928,
+  "end": 928,
+  "note": "Proof of Theorem 1.5, lower bound. As noted above, we can assume without loss of generalit",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.23",
+  "kind": "display",
+  "start": 936,
+  "end": 936,
+  "note": "2.23",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.24",
+  "kind": "display",
+  "start": 945,
+  "end": 945,
+  "note": "2.24",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.25",
+  "kind": "display",
+  "start": 949,
+  "end": 949,
+  "note": "2.25",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.26",
+  "kind": "display",
+  "start": 958,
+  "end": 958,
+  "note": "2.26",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.27",
+  "kind": "display",
+  "start": 964,
+  "end": 964,
+  "note": "2.27",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:2.28",
+  "kind": "display",
+  "start": 982,
+  "end": 982,
+  "note": "2.28",
+  "slice": "B",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1004",
+  "kind": "heading",
+  "start": 1004,
+  "end": 1004,
+  "note": "3 Proof of the KPZ formula for sets independent from h",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1009",
+  "kind": "proof-region",
+  "start": 1009,
+  "end": 1009,
+  "note": "Proof of Theorem 1.4,qupper bound. The lower bound on dimγH (X ∩ Thα ) in Theorem 1.5 is m",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.1",
+  "kind": "display",
+  "start": 1015,
+  "end": 1015,
+  "note": "3.1",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:3.1",
+  "kind": "lemma",
+  "start": 1020,
+  "end": 1020,
+  "note": "Lemma 3.1. Let p ∈ 0, 4dγ /γ 2 . For each compact set K ⊂ C, each z ∈ K,",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.2",
+  "kind": "display",
+  "start": 1025,
+  "end": 1025,
+  "note": "3.2",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1029",
+  "kind": "proof-region",
+  "start": 1029,
+  "end": 1029,
+  "note": "Proof. For z ∈ C, the random variable h1 (z)−h2r (z) is centered Gaussian with variance lo",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:cite:L1030:DS11",
+  "kind": "citation",
+  "start": 1030,
+  "end": 1030,
+  "note": "[DS11, Section 3.1]",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.3",
+  "kind": "display",
+  "start": 1044,
+  "end": 1044,
+  "note": "3.3",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:3.4",
+  "kind": "display",
+  "start": 1061,
+  "end": 1061,
+  "note": "3.4",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1067",
+  "kind": "proof-region",
+  "start": 1067,
+  "end": 1067,
+  "note": "Proof of Theorem 1.4, lower bound. Proving the lower bound on dim0H X in (1.9) is equivale",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1094",
+  "kind": "heading",
+  "start": 1094,
+  "end": 1094,
+  "note": "4 Proof of the worst-case KPZ formula",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1104",
+  "kind": "heading",
+  "start": 1104,
+  "end": 1104,
+  "note": "4.1 Upper bound for quantum dimension",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.1",
+  "kind": "lemma",
+  "start": 1116,
+  "end": 1116,
+  "note": "Lemma 4.1. For each s ∈ (0, ξQ) and each ζ ∈ (0, 1), there exists α = α(s, ζ) > 0 such tha",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.1",
+  "kind": "display",
+  "start": 1124,
+  "end": 1124,
+  "note": "4.1",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1133",
+  "kind": "proof-region",
+  "start": 1133,
+  "end": 1133,
+  "note": "Proof. By [DFG+ 19, Lemma 3.19] (applied with r = 1 and K = [0, 1]2 ), for each fixed S ∈ ",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.2",
+  "kind": "display",
+  "start": 1140,
+  "end": 1140,
+  "note": "4.2",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1148",
+  "kind": "proof-region",
+  "start": 1148,
+  "end": 1148,
+  "note": "Proof of (1.14). Step 1: setup. Fix a small parameter ζ ∈ (0, 1) (which we will eventually",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.3",
+  "kind": "display",
+  "start": 1151,
+  "end": 1151,
+  "note": "4.3",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.4",
+  "kind": "display",
+  "start": 1160,
+  "end": 1160,
+  "note": "4.4",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.5",
+  "kind": "display",
+  "start": 1165,
+  "end": 1165,
+  "note": "4.5",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.6",
+  "kind": "display",
+  "start": 1174,
+  "end": 1174,
+  "note": "4.6",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.7",
+  "kind": "display",
+  "start": 1184,
+  "end": 1184,
+  "note": "4.7",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.8",
+  "kind": "display",
+  "start": 1191,
+  "end": 1191,
+  "note": "4.8",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.9",
+  "kind": "display",
+  "start": 1200,
+  "end": 1200,
+  "note": "4.9",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.10",
+  "kind": "display",
+  "start": 1207,
+  "end": 1207,
+  "note": "4.10",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.11",
+  "kind": "display",
+  "start": 1214,
+  "end": 1214,
+  "note": "4.11",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.12",
+  "kind": "display",
+  "start": 1225,
+  "end": 1225,
+  "note": "4.12",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.13",
+  "kind": "display",
+  "start": 1246,
+  "end": 1246,
+  "note": "4.13",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.14",
+  "kind": "display",
+  "start": 1255,
+  "end": 1255,
+  "note": "4.14",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:heading:L1261",
+  "kind": "heading",
+  "start": 1261,
+  "end": 1261,
+  "note": "4.2 Upper bound for Euclidean dimension",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.15",
+  "kind": "display",
+  "start": 1284,
+  "end": 1284,
+  "note": "4.15",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.2",
+  "kind": "lemma",
+  "start": 1287,
+  "end": 1287,
+  "note": "Lemma 4.2. If S ∈ Rm and A ⊂ C is a set of Dh -diameter at most 2−m which intersects S, th",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1289",
+  "kind": "proof-region",
+  "start": 1289,
+  "end": 1289,
+  "note": "Proof. The set A must intersect S 0 , so since Dh S 0 , C \\ B|S 0 | (S 0 ) = Dh S 0 , ∂B|S",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:lemma:4.3",
+  "kind": "lemma",
+  "start": 1294,
+  "end": 1294,
+  "note": "Lemma 4.3. For each t ∈ (0, 1/(ξQ)) and each ζ ∈ (0, 1), there exists α = α(t, ζ) > 0 such",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.16",
+  "kind": "display",
+  "start": 1301,
+  "end": 1301,
+  "note": "4.16",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1304",
+  "kind": "proof-region",
+  "start": 1304,
+  "end": 1304,
+  "note": "Proof. The same proof as in [DFG+ 19, Lemma 3.21] (applied with r = 1, ε = 2−btmc , and s ",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.17",
+  "kind": "display",
+  "start": 1312,
+  "end": 1312,
+  "note": "4.17",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.18",
+  "kind": "display",
+  "start": 1320,
+  "end": 1320,
+  "note": "4.18",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:proof:L1326",
+  "kind": "proof-region",
+  "start": 1326,
+  "end": 1326,
+  "note": "Proof of (1.15). Step 1: setup. Fix a small parameter ζ ∈ (0, 1) (which we will eventually",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.19",
+  "kind": "display",
+  "start": 1329,
+  "end": 1329,
+  "note": "4.19",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.20",
+  "kind": "display",
+  "start": 1339,
+  "end": 1339,
+  "note": "4.20",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.21",
+  "kind": "display",
+  "start": 1351,
+  "end": 1351,
+  "note": "4.21",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.22",
+  "kind": "display",
+  "start": 1360,
+  "end": 1360,
+  "note": "4.22",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.23",
+  "kind": "display",
+  "start": 1368,
+  "end": 1368,
+  "note": "4.23",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.24",
+  "kind": "display",
+  "start": 1382,
+  "end": 1382,
+  "note": "4.24",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.25",
+  "kind": "display",
+  "start": 1399,
+  "end": 1399,
+  "note": "4.25",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.27",
+  "kind": "display",
+  "start": 1418,
+  "end": 1418,
+  "note": "4.27",
+  "slice": "C",
+  "excluded": null
+ },
+ {
+  "id": "inv:eq:4.29",
+  "kind": "display",
+  "start": 1448,
+  "end": 1448,
+  "note": "4.29",
+  "slice": "C",
+  "excluded": null
+ }
+]

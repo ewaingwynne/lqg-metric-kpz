@@ -14,17 +14,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "source/paper.txt"
-FIRST, LAST = 104, 5764  # §1 through Appendix B; the references start at L5765
-# (slice, first line, last line); Appendix A belongs to slice C, Appendix B to slice A
-SLICES = [("A", 104, 1552), ("B", 1553, 2373), ("C", 2374, 3536), ("D", 3537, 4569), ("E", 4570, 5222),
-          ("C", 5223, 5733), ("A", 5734, 5764)]
-EXCLUDED_RANGES = [(104, 199, "§1 opening overview (exposition; ruling R2)"),
-                   (460, 468, "Remark 1.8 (comparison with [BG25]; ruling R2)"),
-                   (594, 599, "edge-count remark after Cor 1.11 (ruling R2)"),
-                   (945, 1033, "§1.6 directed γ-LQG metric, Conjectures 1.15-1.17 (ruling R2)"),
-                   (1698, 1707, "Remark 4.4 (ruling R2)"),
-                   (2350, 2357, "Remark 4.9 (ruling R2)"),
-                   (5198, 5222, "Remark 8.3 (causal maps; ruling R2)")]
+FIRST, LAST = 200, 1457  # §1.2 through §4; §1.1 overview is L52-L199, the references start at L1458
+# (slice, first line, last line); slice E (cited GHM15/HMP10 inputs) has no paper.txt range
+SLICES = [("A", 200, 569), ("B", 570, 1003), ("C", 1004, 1457)]
+EXCLUDED_RANGES = [(329, 335, "comparison with the KPZ formula (1.2) and [MS16a] (exposition)"),
+                   (387, 395, "Figure 1 and caption (exposition)"),
+                   (396, 398, "remark on full-dimension thick points (exposition)"),
+                   (399, 404, "motivation for Theorem 1.8 (exposition)"),
+                   (448, 470, "optimality discussion and comparison with [Aru15] (exposition; no proof uses it)"),
+                   (485, 489, "motivation for Corollary 1.10 (exposition)"),
+                   (503, 512, "comparison with [GP19] and plug-in remark (exposition; the √(8/3) value is root cor_1_10_sqrt83_of_dGamma)"),
+                   (529, 544, "Remark 1.12 [Gwy19] and the QLE discussion (excluded in PLAN.md §2)"),
+                   (545, 569, "§1.4 outline and notation (notation is tracked in CONVENTIONS)")]
 
 def slice_of(n):
     for s, a, b in SLICES:
