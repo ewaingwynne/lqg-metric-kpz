@@ -28,7 +28,7 @@ theorem remark_1_9 {γ : ℝ} (hγ0 : 0 < γ) (hγ2 : γ < 2) {D : DistC → Con
       dimH X / ENNReal.ofReal (xiGamma γ * (Q γ + 2)) ≤ dimQ (D (h ω)) X ∧
       dimQ (D (h ω)) X ≤ dimH X / ENNReal.ofReal (xiGamma γ * (Q γ - 2)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact LQGMetricKPZ.Internal.remark_1_9 hγ0 hγ2 hD P hh
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

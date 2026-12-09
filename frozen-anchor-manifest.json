@@ -520,7 +520,7 @@
         "module": "LQGMetricKPZ.Internal.Anchors.remark_1_9",
         "export": "LQGMetricKPZ.Internal.remark_1_9"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "e6ce39c13f331df8ad1d8a7eea668f82bbe3c15d7456772d68210915835ba734",
       "suffix_sha256": "1629cb831e5c77d7303b73b810841617220e8726a69f4411b33d6028c63fd2d8",
       "draft_allowlist": {
